@@ -23,505 +23,8 @@
   },
   "items": [
     {
-      "id": "carhartt-104264",
-      "name": "Carhartt Relaxed Fit Heavyweight T-Shirt (No Pocket)",
-      "url": "https://www.carhartt.com/product/104264/relaxed-fit-heavyweight-short-sleeve-t-shirt",
-      "price": "~$20",
-      "tier": "under25",
-      "category": "wear",
-      "categoryLabel": "Wear & Sleep",
-      "specs": [
-        { "label": "Style", "value": "No chest pocket (Style #104264 or no-pocket tee)" },
-        { "label": "Size", "value": "XL (Relaxed Fit) or Large (L) in Loose Fit" },
-        { "label": "Color", "value": "Black, Charcoal, or Dark Olive / Peat" }
-      ],
-      "note": "Heavyweight Carhartt tee — no chest pocket."
-    },
-    {
-      "id": "carhartt-a18",
-      "name": "Carhartt Knit Cuffed Beanie (A18)",
-      "url": "https://www.carhartt.com/product/A18/iconic-a18-watch-cap-beanie",
-      "price": "~$20",
-      "tier": "under25",
-      "category": "wear",
-      "categoryLabel": "Wear & Sleep",
-      "specs": [
-        { "label": "Size", "value": "One Size" },
-        { "label": "Color", "value": "Black, Charcoal Heather, or Carhartt Brown" }
-      ],
-      "note": "Classic everyday winter beanie."
-    },
-    {
-      "id": "mission-darkness-faraday",
-      "name": "Mission Darkness Faraday Bag for Phones",
-      "url": "https://mosequipment.com/collections/faraday-bags",
-      "price": "~$20–$25",
-      "tier": "under25",
-      "category": "tech",
-      "categoryLabel": "Open Tech & Compute",
-      "specs": [
-        { "label": "Style", "value": "Non-Window" },
-        { "label": "Size", "value": "Phone Size" },
-        { "label": "Color", "value": "Black" }
-      ],
-      "note": "Signal-blocking privacy pouch."
-    },
-    {
-      "id": "anker-240w-cable",
-      "name": "Anker 240W Bio-Braided USB-C Cable (2-Pack)",
-      "url": "https://www.anker.com/products/a82e2-240w-usb-c-to-usb-c-cable",
-      "price": "~$18–$22",
-      "tier": "under25",
-      "category": "tech",
-      "categoryLabel": "Open Tech & Compute",
-      "specs": [
-        { "label": "Length", "value": "6 ft" },
-        { "label": "Color", "value": "Black" },
-        { "label": "Type", "value": "USB-C to USB-C (240W)" }
-      ],
-      "note": "High-wattage braided charging cables."
-    },
-    {
-      "id": "wurkkos-fc11c",
-      "name": "Wurkkos FC11C USB-C Flashlight",
-      "url": "https://wurkkos.com/products/wurkkos-fc11c-nichia-519a-buck-circuit-flashlight",
-      "price": "~$24–$30",
-      "tier": "under25",
-      "category": "tools",
-      "categoryLabel": "Tools & Repair",
-      "specs": [
-        { "label": "LED", "value": "Nichia 519A 4000K (or 5000K)" },
-        { "label": "Body", "value": "Black" },
-        { "label": "Bundle", "value": "With 18650 battery included" }
-      ],
-      "note": "Compact, high-CRI USB-C EDC flashlight."
-    },
-    {
-      "id": "thermal-grizzly-kryonaut",
-      "name": "Thermal Grizzly Kryonaut (5.5g)",
-      "url": "https://www.thermal-grizzly.com/en/kryonaut/s-tg-k",
-      "price": "~$15–$22",
-      "tier": "under25",
-      "category": "tech",
-      "categoryLabel": "Open Tech & Compute",
-      "specs": [
-        { "label": "Size", "value": "5.5g syringe" }
-      ],
-      "note": "High-performance thermal paste for GPU compute repasting."
-    },
-    {
-      "id": "meat-church-holy-cow",
-      "name": "Meat Church Holy Cow BBQ Rub",
-      "url": "https://www.meatchurch.com/collections/bbq-rub/products/holy-cow-rub",
-      "price": "~$10–$15",
-      "tier": "under25",
-      "category": "food",
-      "categoryLabel": "BBQ & Ramen",
-      "specs": [
-        { "label": "Size", "value": "12 oz shaker" },
-        { "label": "Flavor", "value": "Holy Cow (or Holy Gospel)" }
-      ],
-      "note": "Texas-style brisket & beef smoking rub."
-    },
-    {
-      "id": "pink-butcher-paper",
-      "name": "Franklin BBQ Pink Butcher Paper Roll",
-      "url": "https://shop.franklinbbq.com/products/franklin-barbecue-pink-butcher-paper",
-      "price": "~$20–$25",
-      "tier": "under25",
-      "category": "food",
-      "categoryLabel": "BBQ & Ramen",
-      "specs": [
-        { "label": "Width", "value": "18-inch roll" },
-        { "label": "Type", "value": "Food-grade unwaxed pink paper" }
-      ],
-      "note": "Essential Texas-crutch wrap for brisket smoking."
-    },
-    {
-      "id": "sonax-alcantara",
-      "name": "Sonax Alcantara & Upholstery Cleaner",
-      "url": "https://www.amazon.com/s?k=Sonax+Alcantara+Cleaner",
-      "price": "~$19–$20",
-      "tier": "under25",
-      "category": "auto-gym",
-      "categoryLabel": "WRX & Gym",
-      "specs": [
-        { "label": "Size", "value": "250 ml" }
-      ],
-      "note": "Safe foam cleaner for 2024 Subaru WRX TR Recaro Alcantara seats."
-    },
-    {
-      "id": "griots-ceramic-speed-shine",
-      "name": "Griot's Garage Ceramic Speed Shine",
-      "url": "https://www.griotsgarage.com/ceramic-speed-shine/",
-      "price": "~$20–$25",
-      "tier": "under25",
-      "category": "auto-gym",
-      "categoryLabel": "WRX & Gym",
-      "specs": [
-        { "label": "Size", "value": "22 oz spray bottle" }
-      ],
-      "note": "SiO2 spray detailer for keeping 2024 WRX TR paint slick."
-    },
-    {
-      "id": "gymreapers-wrist-wraps",
-      "name": "Gymreapers 18\" Wrist Wraps",
-      "url": "https://www.gymreapers.com/products/wrist-wraps",
-      "price": "~$20",
-      "tier": "under25",
-      "category": "auto-gym",
-      "categoryLabel": "WRX & Gym",
-      "specs": [
-        { "label": "Length", "value": "18-inch" },
-        { "label": "Color", "value": "Black / Black" }
-      ],
-      "note": "Wrist support for heavy barbell & kettlebell presses."
-    },
-    {
-      "id": "gymreapers-lifting-straps",
-      "name": "Gymreapers Lifting Straps",
-      "url": "https://www.gymreapers.com/products/gymreapers-weightlifting-straps",
-      "price": "~$15–$20",
-      "tier": "under25",
-      "category": "auto-gym",
-      "categoryLabel": "WRX & Gym",
-      "specs": [
-        { "label": "Style", "value": "Padded Cotton" },
-        { "label": "Color", "value": "Black" }
-      ],
-      "note": "Grip support for heavy barbell pulls & deadlifts."
-    },
-    {
-      "id": "boss-fight-chrono-trigger",
-      "name": "Boss Fight Books: Chrono Trigger",
-      "url": "https://bossfightbooks.com/products/chrono-trigger-by-michael-p-williams",
-      "price": "~$15",
-      "tier": "under25",
-      "category": "fandom",
-      "categoryLabel": "Gaming & Anime",
-      "specs": [
-        { "label": "Format", "value": "Paperback (Vol. 2 by Michael P. Williams)" }
-      ],
-      "note": "Deep-dive book on Chrono Trigger's design & translation."
-    },
-    {
-      "id": "destiny-grimoire-anthology",
-      "name": "Destiny Grimoire Anthology",
-      "url": "https://www.abramsbooks.com/product/destiny-grimoire-anthology-vol-vii_9781957721149/",
-      "price": "~$20–$25",
-      "tier": "under25",
-      "category": "fandom",
-      "categoryLabel": "Gaming & Anime",
-      "specs": [
-        { "label": "Format", "value": "Hardcover (any volume, Vol. I–VII)" }
-      ],
-      "note": "Official hardcover Bungie lore compendium for Destiny 2."
-    },
-    {
-      "id": "pinecil-v2",
-      "name": "Pinecil V2 Smart Mini Soldering Iron",
-      "url": "https://pine64.com/product/pinecil-smart-mini-portable-soldering-iron/",
-      "price": "~$26",
-      "tier": "under50",
-      "category": "tech",
-      "categoryLabel": "Open Tech & Compute",
-      "specs": [
-        { "label": "Version", "value": "V2 (USB-C / RISC-V)" },
-        { "label": "Tip", "value": "Standard ST-B2 tip" }
-      ],
-      "note": "Open-source portable USB-C soldering iron."
-    },
-    {
-      "id": "yubikey-c-nfc",
-      "name": "YubiKey Security Key C NFC (by Yubico)",
-      "url": "https://www.yubico.com/product/security-key-c-nfc-by-yubico-black/",
-      "price": "~$29",
-      "tier": "under50",
-      "category": "tech",
-      "categoryLabel": "Open Tech & Compute",
-      "specs": [
-        { "label": "Connector", "value": "USB-C + NFC" },
-        { "label": "Color", "value": "Black" }
-      ],
-      "note": "Hardware 2FA / passkey security key."
-    },
-    {
-      "id": "plugable-usbc-meter",
-      "name": "Plugable USB-C Voltage & Amperage Power Meter",
-      "url": "https://plugable.com/products/usbc-vameter3",
-      "price": "~$30",
-      "tier": "under50",
-      "category": "tech",
-      "categoryLabel": "Open Tech & Compute",
-      "specs": [
-        { "label": "Model", "value": "USBC-VAMETER3 (inline, up to 240W)" }
-      ],
-      "note": "Measures live voltage/wattage for chargers and hardware projects."
-    },
-    {
-      "id": "arctic-p12-pwm-pst-5pack",
-      "name": "ARCTIC P12 PWM PST (5-Pack)",
-      "url": "https://www.arctic.de/us/P12-PWM-PST/ACFAN00137A",
-      "price": "~$28–$31",
-      "tier": "under50",
-      "category": "tech",
-      "categoryLabel": "Open Tech & Compute",
-      "specs": [
-        { "label": "Size", "value": "120mm (5-Pack Value Pack)" },
-        { "label": "Connector", "value": "4-pin PWM PST (daisy-chain)" },
-        { "label": "Color", "value": "Black" }
-      ],
-      "note": "Matches SilverStone cases & ARCTIC fan setup."
-    },
-    {
-      "id": "razer-gigantus-v2-xxl",
-      "name": "Razer Gigantus V2 Desk Mat (XXL)",
-      "url": "https://www.razer.com/gaming-mouse-mats/razer-gigantus-v2",
-      "price": "~$30",
-      "tier": "under50",
-      "category": "tech",
-      "categoryLabel": "Open Tech & Compute",
-      "specs": [
-        { "label": "Size", "value": "XXL (940 × 410 mm)" },
-        { "label": "Color", "value": "Black" }
-      ],
-      "note": "Soft micro-weave desk mat matching Razer accessories."
-    },
-    {
-      "id": "nanokvm-lite",
-      "name": "Sipeed NanoKVM Lite",
-      "url": "https://wiki.sipeed.com/hardware/en/kvm/NanoKVM/introduction.html",
-      "price": "~$25–$40",
-      "tier": "under50",
-      "category": "tech",
-      "categoryLabel": "Open Tech & Compute",
-      "specs": [
-        { "label": "Edition", "value": "Lite" }
-      ],
-      "note": "Tiny open-source RISC-V IP-KVM for headless homelab boxes."
-    },
-    {
-      "id": "sensecap-t1000-e",
-      "name": "Seeed Studio SenseCAP Card Tracker T1000-E",
-      "url": "https://www.seeedstudio.com/SenseCAP-Card-Tracker-T1000-E-for-Meshtastic-p-5913.html",
-      "price": "~$40–$45",
-      "tier": "under50",
-      "category": "tech",
-      "categoryLabel": "Open Tech & Compute",
-      "specs": [
-        { "label": "Frequency", "value": "US 915 MHz" },
-        { "label": "Firmware", "value": "Meshtastic pre-flashed" }
-      ],
-      "note": "Pocket-sized off-grid open-source LoRa mesh radio."
-    },
-    {
-      "id": "rtl-sdr-v4",
-      "name": "RTL-SDR Blog V4 Dongle",
-      "url": "https://www.rtl-sdr.com/buy-rtl-sdr-dvb-t-dongles/",
-      "price": "~$40–$45",
-      "tier": "under50",
-      "category": "tech",
-      "categoryLabel": "Open Tech & Compute",
-      "specs": [
-        { "label": "Option", "value": "V4 Dongle Only (SMA — keeps under $50)" }
-      ],
-      "note": "Software-defined radio USB receiver for RF tinkering."
-    },
-    {
-      "id": "ifixit-essential",
-      "name": "iFixit Essential Electronics Toolkit",
-      "url": "https://www.ifixit.com/products/essential-electronics-toolkit",
-      "price": "~$30",
-      "tier": "under50",
-      "category": "tools",
-      "categoryLabel": "Tools & Repair",
-      "specs": [
-        { "label": "Kit", "value": "Standard 16-bit kit" }
-      ],
-      "note": "Compact electronics repair kit (driver, pry tools, tweezers)."
-    },
-    {
-      "id": "ifixit-mako",
-      "name": "iFixit Mako Driver Kit (64-Bit)",
-      "url": "https://www.ifixit.com/products/mako-driver-kit-64-precision-bits",
-      "price": "~$35–$40",
-      "tier": "under50",
-      "category": "tools",
-      "categoryLabel": "Tools & Repair",
-      "specs": [
-        { "label": "Kit", "value": "64-bit precision driver set" }
-      ],
-      "note": "Comprehensive precision screwdriver bit set."
-    },
-    {
-      "id": "knipex-cobra-xs",
-      "name": "Knipex Cobra XS Water Pump Pliers",
-      "url": "https://www.knipex-tools.com/products/pipe-wrenches-and-water-pump-pliers/knipex-cobra-water-pump-pliers/cobra-xs/8700100",
-      "price": "~$32–$35",
-      "tier": "under50",
-      "category": "tools",
-      "categoryLabel": "Tools & Repair",
-      "specs": [
-        { "label": "Model", "value": "87 00 100 (4-inch / 100mm, bare steel)" }
-      ],
-      "note": "Pocket-sized German-made locking grip pliers."
-    },
-    {
-      "id": "franklin-barbecue-book",
-      "name": "Franklin Barbecue: A Meat-Smoking Manifesto",
-      "url": "https://www.penguinrandomhouse.com/books/237722/franklin-barbecue-by-aaron-franklin-and-jordan-mackay/",
-      "price": "~$22–$33",
-      "tier": "under50",
-      "category": "food",
-      "categoryLabel": "BBQ & Ramen",
-      "specs": [
-        { "label": "Format", "value": "Hardcover" }
-      ],
-      "note": "Classic beginner-to-pro brisket & meat-smoking guide."
-    },
-    {
-      "id": "thermoworks-thermopop-2",
-      "name": "ThermoWorks ThermoPop 2",
-      "url": "https://www.thermoworks.com/products/thermopop-2",
-      "price": "~$35",
-      "tier": "under50",
-      "category": "food",
-      "categoryLabel": "BBQ & Ramen",
-      "specs": [
-        { "label": "Color", "value": "Black" },
-        { "label": "Spec", "value": "Waterproof 2–3s instant-read thermometer" }
-      ],
-      "note": "Accurate instant-read probe for brisket & meat smoking."
-    },
-    {
-      "id": "ichiran-ramen-kit",
-      "name": "Ichiran Take-Home Tonkotsu Ramen Kit",
-      "url": "https://shop.ichiranusa.com/products/official-ichiran-take-home-ramen-kit",
-      "price": "~$29",
-      "tier": "under50",
-      "category": "food",
-      "categoryLabel": "BBQ & Ramen",
-      "specs": [
-        { "label": "Pack", "value": "3-serving box (or 5-pack imported)" },
-        { "label": "Style", "value": "Hakata Straight Noodles + Red Dry Sauce" }
-      ],
-      "note": "Authentic Fukuoka-style tonkotsu ramen at home."
-    },
-    {
-      "id": "japanese-ramen-bowl-set",
-      "name": "Japanese Ceramic Ramen Bowl Set (2-Pack)",
-      "url": "https://www.miyacompany.com/collections/ramen-bowls",
-      "price": "~$25–$35",
-      "tier": "under50",
-      "category": "food",
-      "categoryLabel": "BBQ & Ramen",
-      "specs": [
-        { "label": "Size", "value": "Large (34–40 oz deep bowls)" },
-        { "label": "Color", "value": "Matte Black / Dark Glaze" },
-        { "label": "Includes", "value": "2 bowls, chopsticks & spoons" }
-      ],
-      "note": "Deep restaurant-style ceramic ramen bowls."
-    },
-    {
-      "id": "sailor-moon-eternal-vol1",
-      "name": "Sailor Moon Eternal Edition (Vol. 1)",
-      "url": "https://kodansha.us/series/pretty-guardian-sailor-moon-eternal-edition/",
-      "price": "~$25–$28",
-      "tier": "under50",
-      "category": "fandom",
-      "categoryLabel": "Gaming & Anime",
-      "specs": [
-        { "label": "Edition", "value": "Eternal Edition Print (English), Vol. 1" }
-      ],
-      "note": "Large-format collector's edition manga."
-    },
-    {
-      "id": "dragon-ball-figure-rise",
-      "name": "Bandai Figure-rise Standard Dragon Ball Model Kit",
-      "url": "https://www.bigbadtoystore.com/Search?SearchText=Figure-rise+Standard+Dragon+Ball",
-      "price": "~$28–$35",
-      "tier": "under50",
-      "category": "fandom",
-      "categoryLabel": "Gaming & Anime",
-      "specs": [
-        { "label": "Character", "value": "Goku, Vegeta, Trunks, or Cell" },
-        { "label": "Line", "value": "Figure-rise Standard (snap-fit kit)" }
-      ],
-      "note": "Buildable Dragon Ball poseable figure kit."
-    },
-    {
-      "id": "metroid-amiibo",
-      "name": "Nintendo Metroid amiibo",
-      "url": "https://www.nintendo.com/us/amiibo/",
-      "price": "~$20–$30",
-      "tier": "under50",
-      "category": "fandom",
-      "categoryLabel": "Gaming & Anime",
-      "specs": [
-        { "label": "Character", "value": "Samus (Metroid Dread or Metroid Prime 4)" }
-      ],
-      "note": "Collectible Metroid desk figure."
-    },
-    {
-      "id": "manta-sleep-original",
-      "name": "Manta Sleep Mask (Original)",
-      "url": "https://mantasleep.com/products/manta-sleep-mask",
-      "price": "~$39",
-      "tier": "under50",
-      "category": "wear",
-      "categoryLabel": "Wear & Sleep",
-      "specs": [
-        { "label": "Model", "value": "Original" },
-        { "label": "Color", "value": "Black, adjustable strap" }
-      ],
-      "note": "100% blackout zero-eye-pressure sleep mask."
-    },
-    {
-      "id": "arcade-a2-belt",
-      "name": "Arcade A2 Stretch Belt (Atlas / Cartographer)",
-      "url": "https://arcadebelts.com/collections/adventure-stretch-belts",
-      "price": "~$35–$40",
-      "tier": "under50",
-      "category": "wear",
-      "categoryLabel": "Wear & Sleep",
-      "specs": [
-        { "label": "Size", "value": "Standard / One Size (fits up to 40\" waist)" },
-        { "label": "Color", "value": "Black, Charcoal, or Dark Olive" },
-        { "label": "Buckle", "value": "A2 buckle" }
-      ],
-      "note": "Low-profile metal-free stretch everyday belt."
-    },
-    {
-      "id": "champion-powerblend-joggers",
-      "name": "Champion Powerblend Fleece Joggers",
-      "url": "https://www.champion.com/products/champion-powerblend-joggers-script-logo-black",
-      "price": "~$30–$45",
-      "tier": "under50",
-      "category": "wear",
-      "categoryLabel": "Wear & Sleep",
-      "specs": [
-        { "label": "Size", "value": "Men's Large (L)" },
-        { "label": "Color", "value": "Black or Granite Heather / Charcoal" }
-      ],
-      "note": "Comfortable everyday loungewear."
-    },
-    {
-      "id": "darn-tough-socks",
-      "name": "Darn Tough Merino Wool Socks",
-      "url": "https://darntough.com/collections/men",
-      "price": "~$25–$28",
-      "tier": "under50",
-      "category": "wear",
-      "categoryLabel": "Wear & Sleep",
-      "specs": [
-        { "label": "Style", "value": "Men's Crew or Micro Crew, Cushion" },
-        { "label": "Color", "value": "Black, Charcoal, or Dark Olive" },
-        { "label": "Size", "value": "Check shoe size (L: 10–12, XL: 12.5–14.5)" }
-      ],
-      "note": "Lifetime-guaranteed merino wool socks."
-    },
-    {
       "id": "mack-weldon-trunks",
+      "source": "mine",
       "name": "Mack Weldon Trunks (18-Hour Jersey / AIRKNITx)",
       "url": "https://mackweldon.com/collections/trunks",
       "price": "~$28–$34 / pair",
@@ -537,6 +40,7 @@
     },
     {
       "id": "ten-thousand-interval",
+      "source": "mine",
       "name": "Ten Thousand Interval Short (7-inch)",
       "url": "https://www.tenthousand.cc/products/interval-short?variant=44075575509079",
       "price": "$98",
@@ -550,6 +54,730 @@
         { "label": "Liner", "value": "Lined" }
       ],
       "note": "Performance training shorts (exact variant pre-selected in link)."
+    },
+    {
+      "id": "carhartt-104264",
+      "source": "suggested",
+      "name": "Carhartt Relaxed Fit Heavyweight T-Shirt (No Pocket)",
+      "url": "https://www.carhartt.com/product/104264/relaxed-fit-heavyweight-short-sleeve-t-shirt",
+      "price": "~$20",
+      "tier": "under25",
+      "category": "wear",
+      "categoryLabel": "Wear & Sleep",
+      "specs": [
+        { "label": "Style", "value": "No chest pocket (Style #104264 or no-pocket tee)" },
+        { "label": "Size", "value": "XL (Relaxed Fit) or Large (L) in Loose Fit" },
+        { "label": "Color", "value": "Black, Charcoal, or Dark Olive / Peat" }
+      ],
+      "note": "Heavyweight Carhartt tee — no chest pocket."
+    },
+    {
+      "id": "carhartt-a18",
+      "source": "suggested",
+      "name": "Carhartt Knit Cuffed Beanie (A18)",
+      "url": "https://www.carhartt.com/product/A18/iconic-a18-watch-cap-beanie",
+      "price": "~$20",
+      "tier": "under25",
+      "category": "wear",
+      "categoryLabel": "Wear & Sleep",
+      "specs": [
+        { "label": "Size", "value": "One Size" },
+        { "label": "Color", "value": "Black, Charcoal Heather, or Carhartt Brown" }
+      ],
+      "note": "Classic everyday winter beanie."
+    },
+    {
+      "id": "mission-darkness-faraday",
+      "source": "suggested",
+      "name": "Mission Darkness Faraday Bag for Phones",
+      "url": "https://mosequipment.com/collections/faraday-bags",
+      "price": "~$20–$25",
+      "tier": "under25",
+      "category": "tech",
+      "categoryLabel": "Open Tech & Compute",
+      "specs": [
+        { "label": "Style", "value": "Non-Window" },
+        { "label": "Size", "value": "Phone Size" },
+        { "label": "Color", "value": "Black" }
+      ],
+      "note": "Signal-blocking privacy pouch."
+    },
+    {
+      "id": "anker-240w-cable",
+      "source": "suggested",
+      "name": "Anker 240W Bio-Braided USB-C Cable (2-Pack)",
+      "url": "https://www.anker.com/products/a82e2-240w-usb-c-to-usb-c-cable",
+      "price": "~$18–$22",
+      "tier": "under25",
+      "category": "tech",
+      "categoryLabel": "Open Tech & Compute",
+      "specs": [
+        { "label": "Length", "value": "6 ft" },
+        { "label": "Color", "value": "Black" },
+        { "label": "Type", "value": "USB-C to USB-C (240W)" }
+      ],
+      "note": "High-wattage braided charging cables."
+    },
+    {
+      "id": "thermal-grizzly-kryonaut",
+      "source": "suggested",
+      "name": "Thermal Grizzly Kryonaut (5.5g)",
+      "url": "https://www.thermal-grizzly.com/en/kryonaut/s-tg-k",
+      "price": "~$15–$22",
+      "tier": "under25",
+      "category": "tech",
+      "categoryLabel": "Open Tech & Compute",
+      "specs": [
+        { "label": "Size", "value": "5.5g syringe" }
+      ],
+      "note": "High-performance thermal paste for GPU compute repasting."
+    },
+    {
+      "id": "arctic-mx6-8g",
+      "source": "suggested",
+      "name": "ARCTIC MX-6 Thermal Compound (8g)",
+      "url": "https://www.arctic.de/us/MX-6/ACTCP00081A",
+      "price": "~$13–$19",
+      "tier": "under25",
+      "category": "tech",
+      "categoryLabel": "Open Tech & Compute",
+      "specs": [
+        { "label": "Size", "value": "8g syringe (ACTCP00081A)" }
+      ],
+      "note": "Non-conductive high-viscosity paste for GPUs & compute rigs."
+    },
+    {
+      "id": "gpu-anti-sag-bracket",
+      "source": "suggested",
+      "name": "Aluminum GPU Anti-Sag Support Bracket",
+      "url": "https://www.amazon.com/s?k=GPU+Support+Bracket+Aluminum+Black",
+      "price": "~$10–$15",
+      "tier": "under25",
+      "category": "tech",
+      "categoryLabel": "Open Tech & Compute",
+      "specs": [
+        { "label": "Material", "value": "Anodized Aluminum" },
+        { "label": "Color", "value": "Black" }
+      ],
+      "note": "Telescoping stand to keep heavy GPUs level in SilverStone cases."
+    },
+    {
+      "id": "meat-church-holy-cow",
+      "source": "suggested",
+      "name": "Meat Church Holy Cow BBQ Rub",
+      "url": "https://www.meatchurch.com/collections/bbq-rub/products/holy-cow-rub",
+      "price": "~$10–$15",
+      "tier": "under25",
+      "category": "food",
+      "categoryLabel": "BBQ & Ramen",
+      "specs": [
+        { "label": "Size", "value": "12 oz shaker" },
+        { "label": "Flavor", "value": "Holy Cow (or Holy Gospel)" }
+      ],
+      "note": "Texas-style brisket & beef smoking rub."
+    },
+    {
+      "id": "pink-butcher-paper",
+      "source": "suggested",
+      "name": "Franklin BBQ Pink Butcher Paper Roll",
+      "url": "https://shop.franklinbbq.com/products/franklin-barbecue-pink-butcher-paper",
+      "price": "~$20–$25",
+      "tier": "under25",
+      "category": "food",
+      "categoryLabel": "BBQ & Ramen",
+      "specs": [
+        { "label": "Width", "value": "18-inch roll" },
+        { "label": "Type", "value": "Food-grade unwaxed pink paper" }
+      ],
+      "note": "Essential Texas-crutch wrap for brisket smoking."
+    },
+    {
+      "id": "lodge-cast-iron-10",
+      "source": "suggested",
+      "name": "Lodge 10.25\" Pre-Seasoned Cast Iron Skillet",
+      "url": "https://www.amazon.com/s?k=Lodge+10.25+Inch+Cast+Iron+Skillet",
+      "price": "~$20–$25",
+      "tier": "under25",
+      "category": "food",
+      "categoryLabel": "BBQ & Ramen",
+      "specs": [
+        { "label": "Size", "value": "10.25-inch (Classic)" }
+      ],
+      "note": "Versatile skillet for searing steaks, smash burgers & ramen toppings."
+    },
+    {
+      "id": "bbq-smoking-gloves",
+      "source": "suggested",
+      "name": "Heat-Resistant BBQ Gloves + Cotton Liners",
+      "url": "https://www.amazon.com/s?k=BBQ+Smoking+Gloves+Black+Nitrile+Cotton+Liners+Large",
+      "price": "~$18–$25",
+      "tier": "under25",
+      "category": "food",
+      "categoryLabel": "BBQ & Ramen",
+      "specs": [
+        { "label": "Size", "value": "Large / XL" },
+        { "label": "Style", "value": "Black nitrile shells + reusable cotton liners" }
+      ],
+      "note": "For handling hot briskets and pulled pork right off the smoker."
+    },
+    {
+      "id": "momofuku-chili-crunch",
+      "source": "suggested",
+      "name": "Momofuku Chili Crunch",
+      "url": "https://www.amazon.com/s?k=Momofuku+Chili+Crunch",
+      "price": "~$13–$15",
+      "tier": "under25",
+      "category": "food",
+      "categoryLabel": "BBQ & Ramen",
+      "specs": [
+        { "label": "Flavor", "value": "Original (or Extra Spicy)" },
+        { "label": "Size", "value": "5.3 oz jar" }
+      ],
+      "note": "Crispy chili oil condiment — killer upgrade for ramen bowls."
+    },
+    {
+      "id": "lets-make-ramen-book",
+      "source": "suggested",
+      "name": "Let's Make Ramen!: A Comic Book Cookbook",
+      "url": "https://www.amazon.com/s?k=Lets+Make+Ramen+Comic+Book+Cookbook",
+      "price": "~$17–$22",
+      "tier": "under25",
+      "category": "food",
+      "categoryLabel": "BBQ & Ramen",
+      "specs": [
+        { "label": "Format", "value": "Paperback / Hardcover (by Hugh Amano)" }
+      ],
+      "note": "Illustrated guide to broths, tare, noodles & chashu."
+    },
+    {
+      "id": "sonax-alcantara",
+      "source": "suggested",
+      "name": "Sonax Alcantara & Upholstery Cleaner",
+      "url": "https://www.amazon.com/s?k=Sonax+Alcantara+Cleaner",
+      "price": "~$19–$20",
+      "tier": "under25",
+      "category": "auto-gym",
+      "categoryLabel": "WRX & Gym",
+      "specs": [
+        { "label": "Size", "value": "250 ml" }
+      ],
+      "note": "Safe foam cleaner for 2024 Subaru WRX TR Recaro Alcantara seats."
+    },
+    {
+      "id": "griots-ceramic-speed-shine",
+      "source": "suggested",
+      "name": "Griot's Garage Ceramic Speed Shine",
+      "url": "https://www.griotsgarage.com/ceramic-speed-shine/",
+      "price": "~$20–$25",
+      "tier": "under25",
+      "category": "auto-gym",
+      "categoryLabel": "WRX & Gym",
+      "specs": [
+        { "label": "Size", "value": "22 oz spray bottle" }
+      ],
+      "note": "SiO2 spray detailer for keeping 2024 WRX TR paint slick."
+    },
+    {
+      "id": "rag-company-eagle-500",
+      "source": "suggested",
+      "name": "The Rag Company Eagle Edgeless 500 Towels (4-Pack)",
+      "url": "https://www.amazon.com/s?k=The+Rag+Company+Eagle+Edgeless+500",
+      "price": "~$21–$24",
+      "tier": "under25",
+      "category": "auto-gym",
+      "categoryLabel": "WRX & Gym",
+      "specs": [
+        { "label": "Size", "value": "16 × 16 in (4-Pack)" },
+        { "label": "Color", "value": "Black or Grey" }
+      ],
+      "note": "Plush edgeless microfiber towels for safe WRX paint detailing."
+    },
+    {
+      "id": "wrx-key-fob-cover",
+      "source": "suggested",
+      "name": "2022–2025 Subaru WRX Smart Key Fob Cover",
+      "url": "https://www.amazon.com/s?k=2024+Subaru+WRX+Key+Fob+Cover+Black+Red",
+      "price": "~$15–$22",
+      "tier": "under25",
+      "category": "auto-gym",
+      "categoryLabel": "WRX & Gym",
+      "specs": [
+        { "label": "Fit", "value": "2024 Subaru WRX (4-button smart key)" },
+        { "label": "Color", "value": "Black / Red Stitch (or Carbon / Matte Black)" }
+      ],
+      "note": "Protective sleeve/shell for the WRX TR key fob."
+    },
+    {
+      "id": "gymreapers-wrist-wraps",
+      "source": "suggested",
+      "name": "Gymreapers 18\" Wrist Wraps",
+      "url": "https://www.gymreapers.com/products/wrist-wraps",
+      "price": "~$20",
+      "tier": "under25",
+      "category": "auto-gym",
+      "categoryLabel": "WRX & Gym",
+      "specs": [
+        { "label": "Length", "value": "18-inch" },
+        { "label": "Color", "value": "Black / Black" }
+      ],
+      "note": "Wrist support for heavy barbell & kettlebell presses."
+    },
+    {
+      "id": "gymreapers-lifting-straps",
+      "source": "suggested",
+      "name": "Gymreapers Lifting Straps",
+      "url": "https://www.gymreapers.com/products/gymreapers-weightlifting-straps",
+      "price": "~$15–$20",
+      "tier": "under25",
+      "category": "auto-gym",
+      "categoryLabel": "WRX & Gym",
+      "specs": [
+        { "label": "Style", "value": "Padded Cotton" },
+        { "label": "Color", "value": "Black" }
+      ],
+      "note": "Grip support for heavy barbell pulls & deadlifts."
+    },
+    {
+      "id": "micro-gainz-fractional",
+      "source": "suggested",
+      "name": "Micro Gainz 1.25 lb Olympic Fractional Plates (Pair)",
+      "url": "https://www.amazon.com/s?k=Micro+Gainz+1.25+lb+Fractional+Plates",
+      "price": "~$25",
+      "tier": "under25",
+      "category": "auto-gym",
+      "categoryLabel": "WRX & Gym",
+      "specs": [
+        { "label": "Weight", "value": "1.25 lb pair (2.5 lb total)" },
+        { "label": "Fit", "value": "2-inch Olympic barbell sleeve" },
+        { "label": "Color", "value": "Black" }
+      ],
+      "note": "Micro-loading plates for steady barbell progression."
+    },
+    {
+      "id": "friction-labs-chalk",
+      "source": "suggested",
+      "name": "Friction Labs Secret Stuff Liquid Chalk",
+      "url": "https://www.amazon.com/s?k=Friction+Labs+Secret+Stuff+Liquid+Chalk",
+      "price": "~$19",
+      "tier": "under25",
+      "category": "auto-gym",
+      "categoryLabel": "WRX & Gym",
+      "specs": [
+        { "label": "Size", "value": "75 ml bottle" }
+      ],
+      "note": "Zero-mess grip boost for heavy kettlebell & barbell sessions."
+    },
+    {
+      "id": "boss-fight-chrono-trigger",
+      "source": "suggested",
+      "name": "Boss Fight Books: Chrono Trigger",
+      "url": "https://bossfightbooks.com/products/chrono-trigger-by-michael-p-williams",
+      "price": "~$15",
+      "tier": "under25",
+      "category": "fandom",
+      "categoryLabel": "Gaming & Anime",
+      "specs": [
+        { "label": "Format", "value": "Paperback (Vol. 2 by Michael P. Williams)" }
+      ],
+      "note": "Deep-dive book on Chrono Trigger's design & translation."
+    },
+    {
+      "id": "destiny-grimoire-anthology",
+      "source": "suggested",
+      "name": "Destiny Grimoire Anthology",
+      "url": "https://www.amazon.com/s?k=Destiny+Grimoire+Anthology+Hardcover",
+      "price": "~$20–$25",
+      "tier": "under25",
+      "category": "fandom",
+      "categoryLabel": "Gaming & Anime",
+      "specs": [
+        { "label": "Format", "value": "Hardcover (any volume, Vol. I–VII)" }
+      ],
+      "note": "Official hardcover Bungie lore compendium for Destiny 2."
+    },
+    {
+      "id": "wurkkos-fc11c",
+      "source": "suggested",
+      "name": "Wurkkos FC11C USB-C Flashlight",
+      "url": "https://wurkkos.com/products/wurkkos-fc11c-nichia-519a-buck-circuit-flashlight",
+      "price": "~$24–$30",
+      "tier": "under50",
+      "category": "tools",
+      "categoryLabel": "Tools & Repair",
+      "specs": [
+        { "label": "LED", "value": "Nichia 519A 4000K (or 5000K)" },
+        { "label": "Body", "value": "Black" },
+        { "label": "Bundle", "value": "With 18650 battery included" }
+      ],
+      "note": "Compact, high-CRI USB-C EDC flashlight."
+    },
+    {
+      "id": "pinecil-v2",
+      "source": "suggested",
+      "name": "Pinecil V2 Smart Mini Soldering Iron",
+      "url": "https://pine64.com/product/pinecil-smart-mini-portable-soldering-iron/",
+      "price": "~$26",
+      "tier": "under50",
+      "category": "tech",
+      "categoryLabel": "Open Tech & Compute",
+      "specs": [
+        { "label": "Version", "value": "V2 (USB-C / RISC-V)" },
+        { "label": "Tip", "value": "Standard ST-B2 tip" }
+      ],
+      "note": "Open-source portable USB-C soldering iron."
+    },
+    {
+      "id": "yubikey-c-nfc",
+      "source": "suggested",
+      "name": "YubiKey Security Key C NFC (by Yubico)",
+      "url": "https://www.yubico.com/product/security-key-c-nfc-by-yubico-black/",
+      "price": "~$29",
+      "tier": "under50",
+      "category": "tech",
+      "categoryLabel": "Open Tech & Compute",
+      "specs": [
+        { "label": "Connector", "value": "USB-C + NFC" },
+        { "label": "Color", "value": "Black" }
+      ],
+      "note": "Hardware 2FA / passkey security key."
+    },
+    {
+      "id": "plugable-usbc-meter",
+      "source": "suggested",
+      "name": "Plugable USB-C Voltage & Amperage Power Meter",
+      "url": "https://plugable.com/products/usbc-vameter3",
+      "price": "~$30",
+      "tier": "under50",
+      "category": "tech",
+      "categoryLabel": "Open Tech & Compute",
+      "specs": [
+        { "label": "Model", "value": "USBC-VAMETER3 (inline, up to 240W)" }
+      ],
+      "note": "Measures live voltage/wattage for chargers and hardware projects."
+    },
+    {
+      "id": "arctic-p12-pwm-pst-5pack",
+      "source": "suggested",
+      "name": "ARCTIC P12 PWM PST (5-Pack)",
+      "url": "https://www.arctic.de/us/P12-PWM-PST/ACFAN00137A",
+      "price": "~$28–$31",
+      "tier": "under50",
+      "category": "tech",
+      "categoryLabel": "Open Tech & Compute",
+      "specs": [
+        { "label": "Size", "value": "120mm (5-Pack Value Pack)" },
+        { "label": "Connector", "value": "4-pin PWM PST (daisy-chain)" },
+        { "label": "Color", "value": "Black" }
+      ],
+      "note": "Matches SilverStone cases & ARCTIC fan setup."
+    },
+    {
+      "id": "razer-gigantus-v2-xxl",
+      "source": "suggested",
+      "name": "Razer Gigantus V2 Desk Mat (XXL)",
+      "url": "https://www.razer.com/gaming-mouse-mats/razer-gigantus-v2",
+      "price": "~$30",
+      "tier": "under50",
+      "category": "tech",
+      "categoryLabel": "Open Tech & Compute",
+      "specs": [
+        { "label": "Size", "value": "XXL (940 × 410 mm)" },
+        { "label": "Color", "value": "Black" }
+      ],
+      "note": "Soft micro-weave desk mat matching Razer accessories."
+    },
+    {
+      "id": "nanokvm-lite",
+      "source": "suggested",
+      "name": "Sipeed NanoKVM Lite",
+      "url": "https://www.amazon.com/s?k=Sipeed+NanoKVM+Lite",
+      "price": "~$25–$40",
+      "tier": "under50",
+      "category": "tech",
+      "categoryLabel": "Open Tech & Compute",
+      "specs": [
+        { "label": "Edition", "value": "Lite" }
+      ],
+      "note": "Tiny open-source RISC-V IP-KVM for headless homelab boxes."
+    },
+    {
+      "id": "sensecap-t1000-e",
+      "source": "suggested",
+      "name": "Seeed Studio SenseCAP Card Tracker T1000-E",
+      "url": "https://www.seeedstudio.com/SenseCAP-Card-Tracker-T1000-E-for-Meshtastic-p-5913.html",
+      "price": "~$40–$45",
+      "tier": "under50",
+      "category": "tech",
+      "categoryLabel": "Open Tech & Compute",
+      "specs": [
+        { "label": "Frequency", "value": "US 915 MHz" },
+        { "label": "Firmware", "value": "Meshtastic pre-flashed" }
+      ],
+      "note": "Pocket-sized off-grid open-source LoRa mesh radio."
+    },
+    {
+      "id": "rtl-sdr-v4",
+      "source": "suggested",
+      "name": "RTL-SDR Blog V4 Dongle",
+      "url": "https://www.rtl-sdr.com/buy-rtl-sdr-dvb-t-dongles/",
+      "price": "~$40–$45",
+      "tier": "under50",
+      "category": "tech",
+      "categoryLabel": "Open Tech & Compute",
+      "specs": [
+        { "label": "Option", "value": "V4 Dongle Only (SMA — keeps under $50)" }
+      ],
+      "note": "Software-defined radio USB receiver for RF tinkering."
+    },
+    {
+      "id": "ifixit-essential",
+      "source": "suggested",
+      "name": "iFixit Essential Electronics Toolkit",
+      "url": "https://www.ifixit.com/products/essential-electronics-toolkit",
+      "price": "~$30",
+      "tier": "under50",
+      "category": "tools",
+      "categoryLabel": "Tools & Repair",
+      "specs": [
+        { "label": "Kit", "value": "Standard 16-bit kit" }
+      ],
+      "note": "Compact electronics repair kit (driver, pry tools, tweezers)."
+    },
+    {
+      "id": "ifixit-mako",
+      "source": "suggested",
+      "name": "iFixit Mako Driver Kit (64-Bit)",
+      "url": "https://www.ifixit.com/products/mako-driver-kit-64-precision-bits",
+      "price": "~$35–$40",
+      "tier": "under50",
+      "category": "tools",
+      "categoryLabel": "Tools & Repair",
+      "specs": [
+        { "label": "Kit", "value": "64-bit precision driver set" }
+      ],
+      "note": "Comprehensive precision screwdriver bit set."
+    },
+    {
+      "id": "knipex-cobra-xs",
+      "source": "suggested",
+      "name": "Knipex Cobra XS Water Pump Pliers",
+      "url": "https://www.knipex-tools.com/products/pipe-wrenches-and-water-pump-pliers/knipex-cobra-water-pump-pliers/cobra-xs/8700100",
+      "price": "~$32–$35",
+      "tier": "under50",
+      "category": "tools",
+      "categoryLabel": "Tools & Repair",
+      "specs": [
+        { "label": "Model", "value": "87 00 100 (4-inch / 100mm, bare steel)" }
+      ],
+      "note": "Pocket-sized German-made locking grip pliers."
+    },
+    {
+      "id": "franklin-barbecue-book",
+      "source": "suggested",
+      "name": "Franklin Barbecue: A Meat-Smoking Manifesto",
+      "url": "https://www.amazon.com/Franklin-Barbecue-Meat-Smoking-Manifesto-Cookbook/dp/1607747200",
+      "price": "~$22–$33",
+      "tier": "under50",
+      "category": "food",
+      "categoryLabel": "BBQ & Ramen",
+      "specs": [
+        { "label": "Format", "value": "Hardcover" }
+      ],
+      "note": "Classic beginner-to-pro brisket & meat-smoking guide."
+    },
+    {
+      "id": "thermoworks-thermopop-2",
+      "source": "suggested",
+      "name": "ThermoWorks ThermoPop 2",
+      "url": "https://www.thermoworks.com/products/thermopop-2",
+      "price": "~$35",
+      "tier": "under50",
+      "category": "food",
+      "categoryLabel": "BBQ & Ramen",
+      "specs": [
+        { "label": "Color", "value": "Black" },
+        { "label": "Spec", "value": "Waterproof 2–3s instant-read thermometer" }
+      ],
+      "note": "Accurate instant-read probe for brisket & meat smoking."
+    },
+    {
+      "id": "victorinox-fibrox-boning",
+      "source": "suggested",
+      "name": "Victorinox Fibrox 6\" Curved Boning Knife",
+      "url": "https://www.victorinox.com/en-US/Products/Cutlery/Chef%27s-Knives/Fibrox-Pro-6-inch-Curved-Boning-Knife/p/5.6603.15",
+      "price": "~$25–$38",
+      "tier": "under50",
+      "category": "food",
+      "categoryLabel": "BBQ & Ramen",
+      "specs": [
+        { "label": "Blade", "value": "6-inch curved semi-stiff (5.6603.15)" },
+        { "label": "Handle", "value": "Black Fibrox" }
+      ],
+      "note": "Pitmaster staple for trimming briskets & pork shoulders."
+    },
+    {
+      "id": "ichiran-ramen-kit",
+      "source": "suggested",
+      "name": "Ichiran Take-Home Tonkotsu Ramen Kit",
+      "url": "https://shop.ichiranusa.com/products/official-ichiran-take-home-ramen-kit",
+      "price": "~$29",
+      "tier": "under50",
+      "category": "food",
+      "categoryLabel": "BBQ & Ramen",
+      "specs": [
+        { "label": "Pack", "value": "3-serving box (or 5-pack imported)" },
+        { "label": "Style", "value": "Hakata Straight Noodles + Red Dry Sauce" }
+      ],
+      "note": "Authentic Fukuoka-style tonkotsu ramen at home."
+    },
+    {
+      "id": "japanese-ramen-bowl-set",
+      "source": "suggested",
+      "name": "Japanese Ceramic Ramen Bowl Set (2-Pack)",
+      "url": "https://www.amazon.com/s?k=Japanese+Ceramic+Ramen+Bowl+Set+Matte+Black+36+oz",
+      "price": "~$25–$35",
+      "tier": "under50",
+      "category": "food",
+      "categoryLabel": "BBQ & Ramen",
+      "specs": [
+        { "label": "Size", "value": "Large (34–40 oz deep bowls)" },
+        { "label": "Color", "value": "Matte Black / Dark Glaze" },
+        { "label": "Includes", "value": "2 bowls, chopsticks & spoons" }
+      ],
+      "note": "Deep restaurant-style ceramic ramen bowls."
+    },
+    {
+      "id": "sailor-moon-eternal-vol1",
+      "source": "suggested",
+      "name": "Sailor Moon Eternal Edition (Vol. 1)",
+      "url": "https://kodansha.us/series/pretty-guardian-sailor-moon-eternal-edition/",
+      "price": "~$25–$28",
+      "tier": "under50",
+      "category": "fandom",
+      "categoryLabel": "Gaming & Anime",
+      "specs": [
+        { "label": "Edition", "value": "Eternal Edition Print (English), Vol. 1" }
+      ],
+      "note": "Large-format collector's edition manga."
+    },
+    {
+      "id": "dragon-ball-figure-rise",
+      "source": "suggested",
+      "name": "Bandai Figure-rise Standard Dragon Ball Model Kit",
+      "url": "https://www.bigbadtoystore.com/Search?SearchText=Figure-rise+Standard+Dragon+Ball",
+      "price": "~$28–$35",
+      "tier": "under50",
+      "category": "fandom",
+      "categoryLabel": "Gaming & Anime",
+      "specs": [
+        { "label": "Character", "value": "Goku, Vegeta, Trunks, or Cell" },
+        { "label": "Line", "value": "Figure-rise Standard (snap-fit kit)" }
+      ],
+      "note": "Buildable Dragon Ball poseable figure kit."
+    },
+    {
+      "id": "dragon-ball-visual-history",
+      "source": "suggested",
+      "name": "Dragon Ball: A Visual History (Hardcover)",
+      "url": "https://www.amazon.com/s?k=Dragon+Ball+A+Visual+History+Hardcover",
+      "price": "~$25–$40",
+      "tier": "under50",
+      "category": "fandom",
+      "categoryLabel": "Gaming & Anime",
+      "specs": [
+        { "label": "Format", "value": "Hardcover Art Book (VIZ Media)" }
+      ],
+      "note": "Akira Toriyama's Dragon Ball illustration archive."
+    },
+    {
+      "id": "destiny-official-cookbook",
+      "source": "suggested",
+      "name": "Destiny: The Official Cookbook (Hardcover)",
+      "url": "https://www.amazon.com/s?k=Destiny+The+Official+Cookbook+Hardcover",
+      "price": "~$23–$35",
+      "tier": "under50",
+      "category": "fandom",
+      "categoryLabel": "Gaming & Anime",
+      "specs": [
+        { "label": "Format", "value": "Hardcover" }
+      ],
+      "note": "Destiny 2 cookbook — includes Cayde-6's Spicy Ramen recipe."
+    },
+    {
+      "id": "metroid-amiibo",
+      "source": "suggested",
+      "name": "Nintendo Metroid amiibo",
+      "url": "https://www.amazon.com/s?k=Nintendo+Metroid+Samus+amiibo",
+      "price": "~$20–$30",
+      "tier": "under50",
+      "category": "fandom",
+      "categoryLabel": "Gaming & Anime",
+      "specs": [
+        { "label": "Character", "value": "Samus (Metroid Dread or Metroid Prime 4)" }
+      ],
+      "note": "Collectible Metroid desk figure."
+    },
+    {
+      "id": "manta-sleep-original",
+      "source": "suggested",
+      "name": "Manta Sleep Mask (Original)",
+      "url": "https://mantasleep.com/products/manta-sleep-mask",
+      "price": "~$39",
+      "tier": "under50",
+      "category": "wear",
+      "categoryLabel": "Wear & Sleep",
+      "specs": [
+        { "label": "Model", "value": "Original" },
+        { "label": "Color", "value": "Black, adjustable strap" }
+      ],
+      "note": "100% blackout zero-eye-pressure sleep mask."
+    },
+    {
+      "id": "arcade-a2-belt",
+      "source": "suggested",
+      "name": "Arcade A2 Stretch Belt (Atlas / Cartographer)",
+      "url": "https://arcadebelts.com/collections/adventure-stretch-belts",
+      "price": "~$35–$40",
+      "tier": "under50",
+      "category": "wear",
+      "categoryLabel": "Wear & Sleep",
+      "specs": [
+        { "label": "Size", "value": "Standard / One Size (fits up to 40\" waist)" },
+        { "label": "Color", "value": "Black, Charcoal, or Dark Olive" },
+        { "label": "Buckle", "value": "A2 buckle" }
+      ],
+      "note": "Low-profile metal-free stretch everyday belt."
+    },
+    {
+      "id": "champion-powerblend-joggers",
+      "source": "suggested",
+      "name": "Champion Powerblend Fleece Joggers",
+      "url": "https://www.champion.com/products/champion-powerblend-joggers-script-logo-black",
+      "price": "~$30–$45",
+      "tier": "under50",
+      "category": "wear",
+      "categoryLabel": "Wear & Sleep",
+      "specs": [
+        { "label": "Size", "value": "Men's Large (L)" },
+        { "label": "Color", "value": "Black or Granite Heather / Charcoal" }
+      ],
+      "note": "Comfortable everyday loungewear."
+    },
+    {
+      "id": "darn-tough-socks",
+      "source": "suggested",
+      "name": "Darn Tough Merino Wool Socks",
+      "url": "https://darntough.com/collections/men",
+      "price": "~$25–$28",
+      "tier": "under50",
+      "category": "wear",
+      "categoryLabel": "Wear & Sleep",
+      "specs": [
+        { "label": "Style", "value": "Men's Crew or Micro Crew, Cushion" },
+        { "label": "Color", "value": "Black, Charcoal, or Dark Olive" },
+        { "label": "Size", "value": "Check shoe size (L: 10–12, XL: 12.5–14.5)" }
+      ],
+      "note": "Lifetime-guaranteed merino wool socks."
     }
   ],
   "bigTicket": [

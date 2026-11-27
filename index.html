@@ -7,6 +7,10 @@
   <meta name="theme-color" content="#070c0a" />
   <title>UberMetroid // Wish List (Under $50 Focus)</title>
   <meta name="description" content="Practical gift ideas under $50 with exact sizes, colors, and tech specs listed so there is zero guesswork." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://ubermetroid.github.io/wish-list/" />
+  <meta property="og:title" content="UberMetroid // Christmas 2026 Wish List" />
+  <meta property="og:description" content="Direct wishlist picks and tailored under-$50 gift ideas with exact sizes, colors, and options." />
   <link rel="icon" type="image/svg+xml" href="favicon.svg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -25,7 +29,8 @@
       </div>
       <nav class="nav-cluster" aria-label="Primary">
         <div class="nav-links">
-          <a href="#gifts">Gifts</a>
+          <a href="#my-picks">My Picks</a>
+          <a href="#ideas">Gift Ideas</a>
           <a href="#sizing">Sizing</a>
           <a href="#big-ticket">Big Ticket</a>
         </div>
@@ -35,7 +40,7 @@
           <button class="swatch" type="button" data-theme="gold" style="--sw:#f0b429" aria-label="Holiday gold accent" aria-pressed="false"></button>
           <button class="swatch" type="button" data-theme="frost" style="--sw:#6ad7e1" aria-label="Winter frost accent" aria-pressed="false"></button>
         </div>
-        <a class="btn btn-gh" href="https://github.com/UberMetroid/wish-list" target="_blank" rel="noopener">GitHub</a>
+        <a class="btn btn-gh" href="https://github.com/UberMetroid/wish-list" target="_blank" rel="noopener noreferrer">GitHub</a>
       </nav>
     </div>
   </header>
@@ -47,16 +52,16 @@
           <div class="eyebrow"><span class="pulse" aria-hidden="true"></span>jeryd &middot; christmas 2026 wish list</div>
           <h1>Practical gear, open tech &amp; <em>under-$50</em> wins.</h1>
           <p class="lede">
-            Built for easy gifting: nearly everything here is <strong>$50 or under</strong>, and every item with choices lists the exact size, color, or spec to pick.
+            My direct wishlist picks are separated from tailored under-$50 ideas, and every item lists the exact size, color, or spec to pick.
           </p>
           <div class="cta-row">
-            <a class="btn btn-primary" href="#gifts">Browse Under $50</a>
-            <a class="btn" href="#sizing">Sizing &amp; Fit</a>
+            <a class="btn btn-primary" href="#my-picks">My Picks</a>
+            <a class="btn" href="#ideas">Under-$50 Ideas</a>
             <a class="btn" href="#big-ticket">Big-Ticket Archive</a>
           </div>
           <div class="stat-row">
-            <div class="stat"><strong id="stat-u50">37</strong><span>Under-$50 picks</span></div>
-            <div class="stat"><strong>$50</strong><span>Target cap</span></div>
+            <div class="stat"><strong id="stat-mine">2</strong><span>My direct picks</span></div>
+            <div class="stat"><strong id="stat-ideas">49</strong><span>Under-$50 ideas</span></div>
             <div class="stat"><strong>5'11" &middot; L</strong><span>Height &amp; waist</span></div>
             <div class="stat"><strong>100%</strong><span>Options listed</span></div>
           </div>
@@ -83,37 +88,49 @@
       </div>
     </section>
 
-    <section class="wrap sec" id="gifts">
+    <section class="wrap sec" id="my-picks">
       <div class="sec-head">
         <div>
-          <span class="sec-eyebrow">GIFT IDEAS</span>
-          <h2>Curated picks with exact options</h2>
+          <span class="sec-eyebrow">DIRECTLY FROM MY BOOKMARKS</span>
+          <h2>My Wishlist Picks</h2>
         </div>
-        <span class="count-pill" id="gift-count">Loading items…</span>
+        <span class="count-pill" id="mine-count">Loading picks…</span>
+      </div>
+      <div class="gift-grid" id="mine-grid"></div>
+    </section>
+
+    <section class="wrap sec" id="ideas">
+      <div class="sec-head">
+        <div>
+          <span class="sec-eyebrow">TAILORED IDEAS (UNDER $50)</span>
+          <h2>Suggested Gift Ideas</h2>
+        </div>
+        <span class="count-pill" id="gift-count">Loading ideas…</span>
       </div>
 
       <div class="filter-bar">
         <div class="filter-group" role="group" aria-label="Price tier filter">
-          <button class="pill-btn active" type="button" data-tier="u50">All Under $50</button>
-          <button class="pill-btn" type="button" data-tier="under25">Under $25</button>
-          <button class="pill-btn" type="button" data-tier="under50">$25–$50</button>
-          <button class="pill-btn" type="button" data-tier="stretch">Stretch $50–$100</button>
-          <button class="pill-btn" type="button" data-tier="all">Show All</button>
+          <button class="pill-btn active" type="button" data-tier="u50" aria-pressed="true">All Under $50</button>
+          <button class="pill-btn" type="button" data-tier="under25" aria-pressed="false">Under $25</button>
+          <button class="pill-btn" type="button" data-tier="under50" aria-pressed="false">$25–$50</button>
         </div>
         <div class="filter-group" role="group" aria-label="Category filter">
-          <button class="pill-btn active" type="button" data-cat="all">All Categories</button>
-          <button class="pill-btn" type="button" data-cat="tech">Tech &amp; Compute</button>
-          <button class="pill-btn" type="button" data-cat="tools">Tools</button>
-          <button class="pill-btn" type="button" data-cat="food">BBQ &amp; Ramen</button>
-          <button class="pill-btn" type="button" data-cat="auto-gym">WRX &amp; Gym</button>
-          <button class="pill-btn" type="button" data-cat="fandom">Gaming &amp; Anime</button>
-          <button class="pill-btn" type="button" data-cat="wear">Wear &amp; Sleep</button>
+          <button class="pill-btn active" type="button" data-cat="all" aria-pressed="true">All Categories</button>
+          <button class="pill-btn" type="button" data-cat="tech" aria-pressed="false">Tech &amp; Compute</button>
+          <button class="pill-btn" type="button" data-cat="tools" aria-pressed="false">Tools</button>
+          <button class="pill-btn" type="button" data-cat="food" aria-pressed="false">BBQ &amp; Ramen</button>
+          <button class="pill-btn" type="button" data-cat="auto-gym" aria-pressed="false">WRX &amp; Gym</button>
+          <button class="pill-btn" type="button" data-cat="fandom" aria-pressed="false">Gaming &amp; Anime</button>
+          <button class="pill-btn" type="button" data-cat="wear" aria-pressed="false">Wear &amp; Sleep</button>
         </div>
         <input class="search-input" type="search" id="gift-search" placeholder="Filter by item, spec, color…" aria-label="Filter gift items" />
       </div>
 
       <div class="gift-grid" id="gift-grid"></div>
-      <div class="empty-state" id="empty-state" hidden>No items match that filter. Try clearing the search or switching tiers.</div>
+      <div class="empty-state" id="empty-state" hidden>
+        <span>No ideas match that filter.</span>
+        <button class="copy-btn empty-btn" type="button" id="reset-filters-btn">Reset Filters</button>
+      </div>
     </section>
 
     <section class="wrap sec" id="big-ticket">
@@ -121,13 +138,13 @@
         <summary class="archive-summary">
           <div>
             <span class="sec-eyebrow">FIREFOX BOOKMARKS ARCHIVE ($150+)</span>
-            <h2 class="archive-title">Long-Term / Big-Ticket Wishlist (14 items)</h2>
+            <h2 class="archive-title" id="bt-title">Long-Term / Big-Ticket Wishlist (14 items)</h2>
           </div>
-          <span class="archive-toggle">Expand archive ▾</span>
+          <span class="archive-toggle"></span>
         </summary>
         <p class="archive-note">
           Nobody is expected to buy anything here — this is a personal project tracker imported from my Firefox bookmarks.
-          <a href="https://github.com/UberMetroid/wish-list/blob/main/big-ticket.md" target="_blank" rel="noopener">View Markdown archive ↗</a>
+          <a href="https://github.com/UberMetroid/wish-list/blob/main/big-ticket.md" target="_blank" rel="noopener noreferrer">View Markdown archive ↗</a>
         </p>
         <div class="big-ticket-grid" id="big-ticket-grid"></div>
       </details>
@@ -137,9 +154,9 @@
   <footer class="footer wrap">
     <div>UberMetroid // Wish List &middot; Zero dependencies &middot; <a href="https://ubermetroid.github.io/">ubermetroid.github.io</a></div>
     <div class="footer-links">
-      <a href="https://github.com/UberMetroid/wish-list" target="_blank" rel="noopener">Source Repo</a>
-      <a href="https://github.com/UberMetroid/wish-list/blob/main/README.md" target="_blank" rel="noopener">README.md</a>
-      <a href="https://github.com/UberMetroid/wish-list/blob/main/big-ticket.md" target="_blank" rel="noopener">big-ticket.md</a>
+      <a href="https://github.com/UberMetroid/wish-list" target="_blank" rel="noopener noreferrer">Source Repo</a>
+      <a href="https://github.com/UberMetroid/wish-list/blob/main/README.md" target="_blank" rel="noopener noreferrer">README.md</a>
+      <a href="https://github.com/UberMetroid/wish-list/blob/main/big-ticket.md" target="_blank" rel="noopener noreferrer">big-ticket.md</a>
     </div>
   </footer>
 </body>
