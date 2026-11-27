@@ -12,7 +12,7 @@ Welcome! Everything on this main page is **$50 and under** (plus one optional st
 | :--- | :--- |
 | **Height / Weight** | 5'11", 215 lbs |
 | **Waist / Bottoms / Loungewear** | **Large (L)** |
-| **Shirts / Tops** | **XL** in standard or slim fits; **Large (L)** in loose/relaxed workwear fits (e.g., Carhartt Loose Fit) |
+| **Shirts / Tops** | **XL** in standard or slim fits; **Large (L)** in loose/relaxed workwear fits *(no chest pockets on t-shirts)* |
 | **Colors** | Black, charcoal, dark grey, dark olive/green, earth tones |
 | **PC / Compute Setup** | **ARCTIC fans (not Noctua)**, SilverStone cases, Razer accessories, GPU compute |
 | **Car / Fitness** | **2024 Subaru WRX TR** (Recaro Alcantara seats), kettlebells & barbells |
@@ -26,7 +26,7 @@ Welcome! Everything on this main page is **$50 and under** (plus one optional st
 
 | Item | Approx. Price | Option / Spec to Pick | Notes |
 | :--- | :--- | :--- | :--- |
-| [Carhartt K87 Loose Fit Heavyweight Pocket T-Shirt](https://www.carhartt.com/product/K87/mens-iconic-k87-loose-fit-heavyweight-pocket-t-shirt) | ~$20 | **Size:** Large (L) *(Loose Fit runs big — right for 5'11" / 215 lbs)*<br>**Color:** Black, Charcoal, or Dark Olive / Peat | Heavyweight everyday tee |
+| [Carhartt Relaxed Fit Heavyweight T-Shirt (No Pocket)](https://www.carhartt.com/product/104264/relaxed-fit-heavyweight-short-sleeve-t-shirt) | ~$20 | **Style:** No chest pocket (Style #104264 or no-pocket tee)<br>**Size:** XL (Relaxed Fit) or Large (L) in Loose Fit<br>**Color:** Black, Charcoal, or Dark Olive / Peat | Heavyweight Carhartt tee — no chest pocket |
 | [Carhartt Knit Cuffed Beanie (A18)](https://www.carhartt.com/product/A18/iconic-a18-watch-cap-beanie) | ~$20 | **Size:** One Size<br>**Color:** Black, Charcoal Heather, or Carhartt Brown | Classic everyday winter beanie |
 | [Mission Darkness Faraday Bag for Phones](https://mosequipment.com/collections/faraday-bags) | ~$20–$25 | **Style:** Non-Window<br>**Size:** Phone Size<br>**Color:** Black | Signal-blocking privacy pouch |
 | [Anker 240W Bio-Braided USB-C Cable (2-Pack)](https://www.anker.com/products/a82e2-240w-usb-c-to-usb-c-cable) | ~$18–$22 | **Length:** 6 ft<br>**Color:** Black<br>**Type:** USB-C to USB-C (240W) | High-wattage braided charging cables |

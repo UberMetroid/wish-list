@@ -5,7 +5,7 @@
       { "key": "weight", "val": "215 lbs" },
       { "key": "waist / bottoms", "val": "Large (L)" },
       { "key": "tops (standard)", "val": "XL" },
-      { "key": "tops (loose fit)", "val": "Large (L) — e.g. Carhartt" }
+      { "key": "tops (loose fit)", "val": "Large (L) — Carhartt Loose Fit (no chest pockets)" }
     ],
     "prefs": [
       { "key": "colors", "val": "Black, charcoal, dark grey, olive, earth tones" },
@@ -23,18 +23,19 @@
   },
   "items": [
     {
-      "id": "carhartt-k87",
-      "name": "Carhartt K87 Loose Fit Pocket T-Shirt",
-      "url": "https://www.carhartt.com/product/K87/mens-iconic-k87-loose-fit-heavyweight-pocket-t-shirt",
+      "id": "carhartt-104264",
+      "name": "Carhartt Relaxed Fit Heavyweight T-Shirt (No Pocket)",
+      "url": "https://www.carhartt.com/product/104264/relaxed-fit-heavyweight-short-sleeve-t-shirt",
       "price": "~$20",
       "tier": "under25",
       "category": "wear",
       "categoryLabel": "Wear & Sleep",
       "specs": [
-        { "label": "Size", "value": "Large (L) — Loose Fit runs big" },
+        { "label": "Style", "value": "No chest pocket (Style #104264 or no-pocket tee)" },
+        { "label": "Size", "value": "XL (Relaxed Fit) or Large (L) in Loose Fit" },
         { "label": "Color", "value": "Black, Charcoal, or Dark Olive / Peat" }
       ],
-      "note": "Heavyweight everyday pocket tee."
+      "note": "Heavyweight Carhartt tee — no chest pocket."
     },
     {
       "id": "carhartt-a18",
