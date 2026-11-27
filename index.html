@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="color-scheme" content="dark" />
+  <meta name="theme-color" content="#070a0f" />
+  <title>UberMetroid // Wish List (Under $50 Focus)</title>
+  <meta name="description" content="Practical gift ideas under $50 with exact sizes, colors, and tech specs listed so there is zero guesswork." />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Outfit:wght@400;500;600;700&display=swap" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&display=swap" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="cards.css" />
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap topbar-inner">
+      <div class="brand-group">
+        <a class="brand" href="#top"><img src="favicon.svg" alt="" />UBERMETROID // WISH LIST</a>
+        <span class="status-pill">&#9679; UNDER $50 FOCUS</span>
+      </div>
+      <nav class="nav-cluster" aria-label="Primary">
+        <div class="nav-links">
+          <a href="#gifts">Gifts</a>
+          <a href="#sizing">Sizing</a>
+          <a href="#big-ticket">Big Ticket</a>
+        </div>
+        <div class="swatches" role="group" aria-label="Accent color">
+          <button class="swatch active" type="button" data-theme="cyan" style="--sw:#39d0d8" aria-label="Cyan accent" aria-pressed="true"></button>
+          <button class="swatch" type="button" data-theme="emerald" style="--sw:#2ec27e" aria-label="Emerald accent" aria-pressed="false"></button>
+          <button class="swatch" type="button" data-theme="amber" style="--sw:#f0b429" aria-label="Amber accent" aria-pressed="false"></button>
+          <button class="swatch" type="button" data-theme="rust" style="--sw:#e05a47" aria-label="Rust accent" aria-pressed="false"></button>
+        </div>
+        <a class="btn btn-gh" href="https://github.com/UberMetroid/wish-list" target="_blank" rel="noopener">GitHub</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero wrap">
+      <div class="hero-grid">
+        <div>
+          <div class="eyebrow"><span class="pulse" aria-hidden="true"></span>jeryd &middot; gift wish list</div>
+          <h1>Practical gear, open tech &amp; <em>under-$50</em> wins.</h1>
+          <p class="lede">
+            Built for easy gifting: nearly everything here is <strong>$50 or under</strong>, and every item with choices lists the exact size, color, or spec to pick.
+          </p>
+          <div class="cta-row">
+            <a class="btn btn-primary" href="#gifts">Browse Under $50</a>
+            <a class="btn" href="#sizing">Sizing &amp; Fit</a>
+            <a class="btn" href="#big-ticket">Big-Ticket Archive</a>
+          </div>
+          <div class="stat-row">
+            <div class="stat"><strong>20</strong><span>Under-$50 picks</span></div>
+            <div class="stat"><strong>$50</strong><span>Target cap</span></div>
+            <div class="stat"><strong>5'11" &middot; L</strong><span>Height &amp; waist</span></div>
+            <div class="stat"><strong>100%</strong><span>Options listed</span></div>
+          </div>
+        </div>
+
+        <div class="hero-side" id="sizing">
+          <div class="term-card">
+            <div class="term-bar">
+              <span class="term-ws">[FIT &amp; SPECS &middot; JERYD]</span>
+              <span class="term-title">sizing.spec // zero guesswork</span>
+            </div>
+            <div class="term-tabs" role="group" aria-label="Profile views">
+              <button class="term-tab active" type="button" aria-pressed="true" data-tab="sizing">Sizing</button>
+              <button class="term-tab" type="button" aria-pressed="false" data-tab="prefs">Colors &amp; Tech</button>
+              <button class="term-tab" type="button" aria-pressed="false" data-tab="cards">Gift Cards</button>
+            </div>
+            <div class="spec-list" id="spec-list"></div>
+            <div class="term-foot">
+              <span class="term-note" id="spec-note">5'11", 215 lbs — Large waist / bottoms; XL standard tops.</span>
+              <button class="copy-btn" type="button" id="copy-profile-btn">Copy</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap sec" id="gifts">
+      <div class="sec-head">
+        <div>
+          <span class="sec-eyebrow">GIFT IDEAS</span>
+          <h2>Curated picks with exact options</h2>
+        </div>
+        <span class="count-pill" id="gift-count">Loading items…</span>
+      </div>
+
+      <div class="filter-bar">
+        <div class="filter-group" role="group" aria-label="Price tier filter">
+          <button class="pill-btn active" type="button" data-tier="u50">All Under $50</button>
+          <button class="pill-btn" type="button" data-tier="under25">Under $25</button>
+          <button class="pill-btn" type="button" data-tier="under50">$25–$50</button>
+          <button class="pill-btn" type="button" data-tier="stretch">Stretch $50–$100</button>
+          <button class="pill-btn" type="button" data-tier="all">Show All</button>
+        </div>
+        <div class="filter-group" role="group" aria-label="Category filter">
+          <button class="pill-btn active" type="button" data-cat="all">All Categories</button>
+          <button class="pill-btn" type="button" data-cat="tech">Open Tech</button>
+          <button class="pill-btn" type="button" data-cat="tools">Tools</button>
+          <button class="pill-btn" type="button" data-cat="wear">Wear &amp; Sleep</button>
+        </div>
+        <input class="search-input" type="search" id="gift-search" placeholder="Filter by item, spec, color…" aria-label="Filter gift items" />
+      </div>
+
+      <div class="gift-grid" id="gift-grid"></div>
+      <div class="empty-state" id="empty-state" hidden>No items match that filter. Try clearing the search or switching tiers.</div>
+    </section>
+
+    <section class="wrap sec" id="big-ticket">
+      <details class="archive-box">
+        <summary class="archive-summary">
+          <div>
+            <span class="sec-eyebrow">FIREFOX BOOKMARKS ARCHIVE ($150+)</span>
+            <h2 class="archive-title">Long-Term / Big-Ticket Wishlist (14 items)</h2>
+          </div>
+          <span class="archive-toggle">Expand archive ▾</span>
+        </summary>
+        <p class="archive-note">
+          Nobody is expected to buy anything here — this is a personal project tracker imported from my Firefox bookmarks.
+          <a href="https://github.com/UberMetroid/wish-list/blob/main/big-ticket.md" target="_blank" rel="noopener">View Markdown archive ↗</a>
+        </p>
+        <div class="big-ticket-grid" id="big-ticket-grid"></div>
+      </details>
+    </section>
+  </main>
+
+  <footer class="footer wrap">
+    <div>UberMetroid // Wish List &middot; Zero dependencies &middot; <a href="https://ubermetroid.github.io/">ubermetroid.github.io</a></div>
+    <div class="footer-links">
+      <a href="https://github.com/UberMetroid/wish-list" target="_blank" rel="noopener">Source Repo</a>
+      <a href="https://github.com/UberMetroid/wish-list/blob/main/README.md" target="_blank" rel="noopener">README.md</a>
+      <a href="https://github.com/UberMetroid/wish-list/blob/main/big-ticket.md" target="_blank" rel="noopener">big-ticket.md</a>
+    </div>
+  </footer>
+</body>
+</html>

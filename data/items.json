@@ -1,0 +1,358 @@
+{
+  "profile": {
+    "sizing": [
+      { "key": "height", "val": "5'11\"" },
+      { "key": "weight", "val": "215 lbs" },
+      { "key": "waist / bottoms", "val": "Large (L)" },
+      { "key": "tops (standard)", "val": "XL" },
+      { "key": "tops (loose fit)", "val": "Large (L) — e.g. Carhartt" }
+    ],
+    "prefs": [
+      { "key": "colors", "val": "Black, charcoal, dark grey, olive, earth tones" },
+      { "key": "charging", "val": "USB-C (PD / 240W preferred)" },
+      { "key": "region / RF", "val": "US 120V · 915 MHz LoRa" },
+      { "key": "budget focus", "val": "$50 & under (zero guesswork)" }
+    ],
+    "cards": [
+      { "key": "tech / parts", "val": "Micro Center, iFixit, Adafruit, Pine64" },
+      { "key": "crowdfunding", "val": "Crowd Supply" },
+      { "key": "general", "val": "Amazon (any amount)" },
+      { "key": "gaming", "val": "Steam" }
+    ]
+  },
+  "items": [
+    {
+      "id": "carhartt-k87",
+      "name": "Carhartt K87 Loose Fit Pocket T-Shirt",
+      "url": "https://www.carhartt.com/product/K87/mens-iconic-k87-loose-fit-heavyweight-pocket-t-shirt",
+      "price": "~$20",
+      "tier": "under25",
+      "category": "wear",
+      "categoryLabel": "Wear & Sleep",
+      "specs": [
+        { "label": "Size", "value": "Large (L) — Loose Fit runs big" },
+        { "label": "Color", "value": "Black, Charcoal, or Dark Olive / Peat" }
+      ],
+      "note": "Heavyweight everyday pocket tee."
+    },
+    {
+      "id": "carhartt-a18",
+      "name": "Carhartt Knit Cuffed Beanie (A18)",
+      "url": "https://www.carhartt.com/product/A18/iconic-a18-watch-cap-beanie",
+      "price": "~$20",
+      "tier": "under25",
+      "category": "wear",
+      "categoryLabel": "Wear & Sleep",
+      "specs": [
+        { "label": "Size", "value": "One Size" },
+        { "label": "Color", "value": "Black, Charcoal Heather, or Carhartt Brown" }
+      ],
+      "note": "Classic everyday winter beanie."
+    },
+    {
+      "id": "mission-darkness-faraday",
+      "name": "Mission Darkness Faraday Bag for Phones",
+      "url": "https://mosequipment.com/collections/faraday-bags",
+      "price": "~$20–$25",
+      "tier": "under25",
+      "category": "tech",
+      "categoryLabel": "Open Tech & Privacy",
+      "specs": [
+        { "label": "Style", "value": "Non-Window" },
+        { "label": "Size", "value": "Phone Size" },
+        { "label": "Color", "value": "Black" }
+      ],
+      "note": "Signal-blocking privacy pouch."
+    },
+    {
+      "id": "anker-240w-cable",
+      "name": "Anker 240W Bio-Braided USB-C Cable (2-Pack)",
+      "url": "https://www.anker.com/products/a82e2-240w-usb-c-to-usb-c-cable",
+      "price": "~$18–$22",
+      "tier": "under25",
+      "category": "tech",
+      "categoryLabel": "Open Tech & Privacy",
+      "specs": [
+        { "label": "Length", "value": "6 ft" },
+        { "label": "Color", "value": "Black" },
+        { "label": "Type", "value": "USB-C to USB-C (240W)" }
+      ],
+      "note": "High-wattage braided charging cables."
+    },
+    {
+      "id": "wurkkos-fc11c",
+      "name": "Wurkkos FC11C USB-C Flashlight",
+      "url": "https://wurkkos.com/products/wurkkos-fc11c-nichia-519a-buck-circuit-flashlight",
+      "price": "~$24–$30",
+      "tier": "under25",
+      "category": "tools",
+      "categoryLabel": "Tools & Repair",
+      "specs": [
+        { "label": "LED", "value": "Nichia 519A 4000K (or 5000K)" },
+        { "label": "Body", "value": "Black" },
+        { "label": "Bundle", "value": "With 18650 battery included" }
+      ],
+      "note": "Compact, high-CRI USB-C EDC flashlight."
+    },
+    {
+      "id": "pinecil-v2",
+      "name": "Pinecil V2 Smart Mini Soldering Iron",
+      "url": "https://pine64.com/product/pinecil-smart-mini-portable-soldering-iron/",
+      "price": "~$26",
+      "tier": "under50",
+      "category": "tech",
+      "categoryLabel": "Open Tech & Privacy",
+      "specs": [
+        { "label": "Version", "value": "V2 (USB-C / RISC-V)" },
+        { "label": "Tip", "value": "Standard ST-B2 tip" }
+      ],
+      "note": "Open-source portable USB-C soldering iron."
+    },
+    {
+      "id": "yubikey-c-nfc",
+      "name": "YubiKey Security Key C NFC (by Yubico)",
+      "url": "https://www.yubico.com/product/security-key-c-nfc-by-yubico-black/",
+      "price": "~$29",
+      "tier": "under50",
+      "category": "tech",
+      "categoryLabel": "Open Tech & Privacy",
+      "specs": [
+        { "label": "Connector", "value": "USB-C + NFC" },
+        { "label": "Color", "value": "Black" }
+      ],
+      "note": "Hardware 2FA / passkey security key."
+    },
+    {
+      "id": "plugable-usbc-meter",
+      "name": "Plugable USB-C Voltage & Amperage Power Meter",
+      "url": "https://plugable.com/products/usbc-vameter3",
+      "price": "~$30",
+      "tier": "under50",
+      "category": "tech",
+      "categoryLabel": "Open Tech & Privacy",
+      "specs": [
+        { "label": "Model", "value": "USBC-VAMETER3 (inline, up to 240W)" }
+      ],
+      "note": "Measures live voltage/wattage for chargers and hardware projects."
+    },
+    {
+      "id": "noctua-nf-a12x25",
+      "name": "Noctua NF-A12x25 PWM chromax.black.swap",
+      "url": "https://noctua.at/en/nf-a12x25-pwm-chromax-black-swap",
+      "price": "~$33–$35",
+      "tier": "under50",
+      "category": "tech",
+      "categoryLabel": "Open Tech & Privacy",
+      "specs": [
+        { "label": "Size", "value": "120mm" },
+        { "label": "Connector", "value": "4-pin PWM" },
+        { "label": "Edition", "value": "chromax.black.swap" }
+      ],
+      "note": "Ultra-quiet case fan for NAS / workstation builds."
+    },
+    {
+      "id": "nanokvm-lite",
+      "name": "Sipeed NanoKVM Lite",
+      "url": "https://wiki.sipeed.com/hardware/en/kvm/NanoKVM/introduction.html",
+      "price": "~$25–$40",
+      "tier": "under50",
+      "category": "tech",
+      "categoryLabel": "Open Tech & Privacy",
+      "specs": [
+        { "label": "Edition", "value": "Lite" }
+      ],
+      "note": "Tiny open-source RISC-V IP-KVM for headless homelab boxes."
+    },
+    {
+      "id": "sensecap-t1000-e",
+      "name": "Seeed Studio SenseCAP Card Tracker T1000-E",
+      "url": "https://www.seeedstudio.com/SenseCAP-Card-Tracker-T1000-E-for-Meshtastic-p-5913.html",
+      "price": "~$40–$45",
+      "tier": "under50",
+      "category": "tech",
+      "categoryLabel": "Open Tech & Privacy",
+      "specs": [
+        { "label": "Frequency", "value": "US 915 MHz" },
+        { "label": "Firmware", "value": "Meshtastic pre-flashed" }
+      ],
+      "note": "Pocket-sized off-grid open-source LoRa mesh radio."
+    },
+    {
+      "id": "rtl-sdr-v4",
+      "name": "RTL-SDR Blog V4 Dongle",
+      "url": "https://www.rtl-sdr.com/buy-rtl-sdr-dvb-t-dongles/",
+      "price": "~$40–$45",
+      "tier": "under50",
+      "category": "tech",
+      "categoryLabel": "Open Tech & Privacy",
+      "specs": [
+        { "label": "Option", "value": "V4 Dongle Only (SMA — keeps under $50)" }
+      ],
+      "note": "Software-defined radio USB receiver for RF tinkering."
+    },
+    {
+      "id": "ifixit-essential",
+      "name": "iFixit Essential Electronics Toolkit",
+      "url": "https://www.ifixit.com/products/essential-electronics-toolkit",
+      "price": "~$30",
+      "tier": "under50",
+      "category": "tools",
+      "categoryLabel": "Tools & Repair",
+      "specs": [
+        { "label": "Kit", "value": "Standard 16-bit kit" }
+      ],
+      "note": "Compact electronics repair kit (driver, pry tools, tweezers)."
+    },
+    {
+      "id": "ifixit-mako",
+      "name": "iFixit Mako Driver Kit (64-Bit)",
+      "url": "https://www.ifixit.com/products/mako-driver-kit-64-precision-bits",
+      "price": "~$35–$40",
+      "tier": "under50",
+      "category": "tools",
+      "categoryLabel": "Tools & Repair",
+      "specs": [
+        { "label": "Kit", "value": "64-bit precision driver set" }
+      ],
+      "note": "Comprehensive precision screwdriver bit set."
+    },
+    {
+      "id": "knipex-cobra-xs",
+      "name": "Knipex Cobra XS Water Pump Pliers",
+      "url": "https://www.knipex-tools.com/products/pipe-wrenches-and-water-pump-pliers/knipex-cobra-water-pump-pliers/cobra-xs/8700100",
+      "price": "~$32–$35",
+      "tier": "under50",
+      "category": "tools",
+      "categoryLabel": "Tools & Repair",
+      "specs": [
+        { "label": "Model", "value": "87 00 100 (4-inch / 100mm, bare steel)" }
+      ],
+      "note": "Pocket-sized German-made locking grip pliers."
+    },
+    {
+      "id": "manta-sleep-original",
+      "name": "Manta Sleep Mask (Original)",
+      "url": "https://mantasleep.com/products/manta-sleep-mask",
+      "price": "~$39",
+      "tier": "under50",
+      "category": "wear",
+      "categoryLabel": "Wear & Sleep",
+      "specs": [
+        { "label": "Model", "value": "Original" },
+        { "label": "Color", "value": "Black, adjustable strap" }
+      ],
+      "note": "100% blackout zero-eye-pressure sleep mask."
+    },
+    {
+      "id": "arcade-a2-belt",
+      "name": "Arcade A2 Stretch Belt (Atlas / Cartographer)",
+      "url": "https://arcadebelts.com/collections/adventure-stretch-belts",
+      "price": "~$35–$40",
+      "tier": "under50",
+      "category": "wear",
+      "categoryLabel": "Wear & Sleep",
+      "specs": [
+        { "label": "Size", "value": "Standard / One Size (fits up to 40\" waist)" },
+        { "label": "Color", "value": "Black, Charcoal, or Dark Olive" },
+        { "label": "Buckle", "value": "A2 buckle" }
+      ],
+      "note": "Low-profile metal-free stretch everyday belt."
+    },
+    {
+      "id": "champion-powerblend-joggers",
+      "name": "Champion Powerblend Fleece Joggers",
+      "url": "https://www.champion.com/products/champion-powerblend-joggers-script-logo-black",
+      "price": "~$30–$45",
+      "tier": "under50",
+      "category": "wear",
+      "categoryLabel": "Wear & Sleep",
+      "specs": [
+        { "label": "Size", "value": "Men's Large (L)" },
+        { "label": "Color", "value": "Black or Granite Heather / Charcoal" }
+      ],
+      "note": "Comfortable everyday loungewear."
+    },
+    {
+      "id": "darn-tough-socks",
+      "name": "Darn Tough Merino Wool Socks",
+      "url": "https://darntough.com/collections/men",
+      "price": "~$25–$28",
+      "tier": "under50",
+      "category": "wear",
+      "categoryLabel": "Wear & Sleep",
+      "specs": [
+        { "label": "Style", "value": "Men's Crew or Micro Crew, Cushion" },
+        { "label": "Color", "value": "Black, Charcoal, or Dark Olive" },
+        { "label": "Size", "value": "Check shoe size (L: 10–12, XL: 12.5–14.5)" }
+      ],
+      "note": "Lifetime-guaranteed merino wool socks."
+    },
+    {
+      "id": "mack-weldon-trunks",
+      "name": "Mack Weldon Trunks (18-Hour Jersey / AIRKNITx)",
+      "url": "https://mackweldon.com/collections/trunks",
+      "price": "~$28–$34 / pair",
+      "tier": "under50",
+      "category": "wear",
+      "categoryLabel": "Wear & Sleep",
+      "specs": [
+        { "label": "Size", "value": "Large (L)" },
+        { "label": "Style", "value": "18-Hour Jersey (~$28–$30) or AIRKNITx (~$34)" },
+        { "label": "Color", "value": "Black, Charcoal, or Dark Olive / Navy" }
+      ],
+      "note": "Everyday comfort trunks."
+    },
+    {
+      "id": "ten-thousand-interval",
+      "name": "Ten Thousand Interval Short (7-inch)",
+      "url": "https://www.tenthousand.cc/products/interval-short?variant=44075575509079",
+      "price": "$98",
+      "tier": "stretch",
+      "category": "wear",
+      "categoryLabel": "Wear & Sleep",
+      "specs": [
+        { "label": "Inseam", "value": "7-inch" },
+        { "label": "Color", "value": "Black Camo" },
+        { "label": "Size", "value": "Large (L)" },
+        { "label": "Liner", "value": "Lined" }
+      ],
+      "note": "Performance training shorts (exact variant pre-selected in link)."
+    }
+  ],
+  "bigTicket": [
+    {
+      "title": "1. Hackable Hardware, Compute & Outdoor",
+      "items": [
+        { "name": "BMM 101 · Braiins Forge", "url": "https://braiinsforge.com/products/bmm-101", "price": "~$299", "note": "Desktop mini Bitcoin miner / space heater" },
+        { "name": "Dark Series Model 1894™", "url": "https://www.marlinfirearms.com/s/model_70904/", "price": "~$1,519 MSRP", "note": "Marlin lever-action rifle" },
+        { "name": "Flipper Zero", "url": "https://flipper.net/products/flipper-zero", "price": "~$169–$199", "note": "Portable RF/hardware multi-tool" },
+        { "name": "Tenstorrent", "url": "https://tenstorrent.com/", "price": "~$999–$1,399+", "note": "RISC-V / open AI accelerator dev kits (Wormhole / Blackhole)" }
+      ]
+    },
+    {
+      "title": "2. Privacy & Tactile Minimalist Phones",
+      "items": [
+        { "name": "Brax Global Store", "url": "https://braxtech.net/", "price": "~$379", "note": "De-Googled privacy phone (BraX3)" },
+        { "name": "Clicks Communicator", "url": "https://clicksphone.com/communicator", "price": "~$649", "note": "Physical QWERTY communication companion" },
+        { "name": "MP02 – Minimal Company", "url": "https://minimalcompany.com/pages/mp02", "price": "~$599–$799", "note": "Minimal Phone MP02, E-ink + physical QWERTY (256GB or 512GB)" }
+      ]
+    },
+    {
+      "title": "3. Robotics & AI Workstation Hardware",
+      "items": [
+        { "name": "Autonomous Lamp", "url": "https://www.autonomous.ai/lamp", "price": "~$499–$1,049", "note": "Open-source companion robot desk lamp" },
+        { "name": "Autonomous Computer Studio", "url": "https://www.autonomous.ai/computer-4?p=3", "price": "Big-ticket", "note": "4-GPU AI Workstation" },
+        { "name": "COREPROII | Hizaya", "url": "https://www.hizaya.com/en", "price": "~€569+", "note": "Aluminum multi-GPU workstation chassis" }
+      ]
+    },
+    {
+      "title": "4. Open Hardware, NAS & Lifestyle",
+      "items": [
+        { "name": "Slate Auto", "url": "https://www.slate.auto/en", "price": "Dream / vehicle", "note": "Customizable modular EV truck/SUV" },
+        { "name": "Openprinter (Crowd Supply)", "url": "https://www.crowdsupply.com/open-tools/openprinter", "price": "Pre-launch / TBD", "note": "Open-source, DRM-free inkjet printer" },
+        { "name": "Bía Sleep Mask", "url": "https://getbia.com/", "price": "~$419–$499", "note": "Neurofeedback smart sleep mask" },
+        { "name": "Rosewill THOR NAS Pro (Black)", "url": "https://www.rosewill.com/rosewill-thor-nas-pro-black/p/9SIA072M7D5304", "price": "~$270", "note": "Full-tower 8-bay hot-swap NAS chassis (Black)" }
+      ]
+    }
+  ]
+}

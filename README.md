@@ -1,5 +1,7 @@
 # Wish List (Under $50 Focus)
 
+> **Browse the live page:** https://ubermetroid.github.io/wish-list/
+
 Welcome! Everything on this main page is **$50 and under**, and every item that comes in multiple sizes, colors, or configurations lists the exact option to pick so there's zero guesswork.
 
 ---
