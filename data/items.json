@@ -9,9 +9,10 @@
     ],
     "prefs": [
       { "key": "colors", "val": "Black, charcoal, dark grey, olive, earth tones" },
-      { "key": "charging", "val": "USB-C (PD / 240W preferred)" },
-      { "key": "region / RF", "val": "US 120V · 915 MHz LoRa" },
-      { "key": "budget focus", "val": "$50 & under (zero guesswork)" }
+      { "key": "pc / build", "val": "ARCTIC fans (not Noctua), SilverStone cases, Razer gear, GPU compute" },
+      { "key": "car / gym", "val": "2024 Subaru WRX TR · Kettlebells & barbells" },
+      { "key": "fandoms", "val": "Metroid, Chrono Trigger, Destiny 2, Dragon Ball, Sailor Moon" },
+      { "key": "charging / rf", "val": "USB-C (PD / 240W) · US 120V · 915 MHz LoRa" }
     ],
     "cards": [
       { "key": "tech / parts", "val": "Micro Center, iFixit, Adafruit, Pine64" },
@@ -56,7 +57,7 @@
       "price": "~$20–$25",
       "tier": "under25",
       "category": "tech",
-      "categoryLabel": "Open Tech & Privacy",
+      "categoryLabel": "Open Tech & Compute",
       "specs": [
         { "label": "Style", "value": "Non-Window" },
         { "label": "Size", "value": "Phone Size" },
@@ -71,7 +72,7 @@
       "price": "~$18–$22",
       "tier": "under25",
       "category": "tech",
-      "categoryLabel": "Open Tech & Privacy",
+      "categoryLabel": "Open Tech & Compute",
       "specs": [
         { "label": "Length", "value": "6 ft" },
         { "label": "Color", "value": "Black" },
@@ -95,13 +96,134 @@
       "note": "Compact, high-CRI USB-C EDC flashlight."
     },
     {
+      "id": "thermal-grizzly-kryonaut",
+      "name": "Thermal Grizzly Kryonaut (5.5g)",
+      "url": "https://www.thermal-grizzly.com/en/kryonaut/s-tg-k",
+      "price": "~$15–$22",
+      "tier": "under25",
+      "category": "tech",
+      "categoryLabel": "Open Tech & Compute",
+      "specs": [
+        { "label": "Size", "value": "5.5g syringe" }
+      ],
+      "note": "High-performance thermal paste for GPU compute repasting."
+    },
+    {
+      "id": "meat-church-holy-cow",
+      "name": "Meat Church Holy Cow BBQ Rub",
+      "url": "https://www.meatchurch.com/collections/bbq-rub/products/holy-cow-rub",
+      "price": "~$10–$15",
+      "tier": "under25",
+      "category": "food",
+      "categoryLabel": "BBQ & Ramen",
+      "specs": [
+        { "label": "Size", "value": "12 oz shaker" },
+        { "label": "Flavor", "value": "Holy Cow (or Holy Gospel)" }
+      ],
+      "note": "Texas-style brisket & beef smoking rub."
+    },
+    {
+      "id": "pink-butcher-paper",
+      "name": "Franklin BBQ Pink Butcher Paper Roll",
+      "url": "https://shop.franklinbbq.com/products/franklin-barbecue-pink-butcher-paper",
+      "price": "~$20–$25",
+      "tier": "under25",
+      "category": "food",
+      "categoryLabel": "BBQ & Ramen",
+      "specs": [
+        { "label": "Width", "value": "18-inch roll" },
+        { "label": "Type", "value": "Food-grade unwaxed pink paper" }
+      ],
+      "note": "Essential Texas-crutch wrap for brisket smoking."
+    },
+    {
+      "id": "sonax-alcantara",
+      "name": "Sonax Alcantara & Upholstery Cleaner",
+      "url": "https://www.amazon.com/s?k=Sonax+Alcantara+Cleaner",
+      "price": "~$19–$20",
+      "tier": "under25",
+      "category": "auto-gym",
+      "categoryLabel": "WRX & Gym",
+      "specs": [
+        { "label": "Size", "value": "250 ml" }
+      ],
+      "note": "Safe foam cleaner for 2024 Subaru WRX TR Recaro Alcantara seats."
+    },
+    {
+      "id": "griots-ceramic-speed-shine",
+      "name": "Griot's Garage Ceramic Speed Shine",
+      "url": "https://www.griotsgarage.com/ceramic-speed-shine/",
+      "price": "~$20–$25",
+      "tier": "under25",
+      "category": "auto-gym",
+      "categoryLabel": "WRX & Gym",
+      "specs": [
+        { "label": "Size", "value": "22 oz spray bottle" }
+      ],
+      "note": "SiO2 spray detailer for keeping 2024 WRX TR paint slick."
+    },
+    {
+      "id": "gymreapers-wrist-wraps",
+      "name": "Gymreapers 18\" Wrist Wraps",
+      "url": "https://www.gymreapers.com/products/wrist-wraps",
+      "price": "~$20",
+      "tier": "under25",
+      "category": "auto-gym",
+      "categoryLabel": "WRX & Gym",
+      "specs": [
+        { "label": "Length", "value": "18-inch" },
+        { "label": "Color", "value": "Black / Black" }
+      ],
+      "note": "Wrist support for heavy barbell & kettlebell presses."
+    },
+    {
+      "id": "gymreapers-lifting-straps",
+      "name": "Gymreapers Lifting Straps",
+      "url": "https://www.gymreapers.com/products/gymreapers-weightlifting-straps",
+      "price": "~$15–$20",
+      "tier": "under25",
+      "category": "auto-gym",
+      "categoryLabel": "WRX & Gym",
+      "specs": [
+        { "label": "Style", "value": "Padded Cotton" },
+        { "label": "Color", "value": "Black" }
+      ],
+      "note": "Grip support for heavy barbell pulls & deadlifts."
+    },
+    {
+      "id": "boss-fight-chrono-trigger",
+      "name": "Boss Fight Books: Chrono Trigger",
+      "url": "https://bossfightbooks.com/products/chrono-trigger-by-michael-p-williams",
+      "price": "~$15",
+      "tier": "under25",
+      "category": "fandom",
+      "categoryLabel": "Gaming & Anime",
+      "specs": [
+        { "label": "Format", "value": "Paperback (Vol. 2 by Michael P. Williams)" }
+      ],
+      "note": "Deep-dive book on Chrono Trigger's design & translation."
+    },
+    {
+      "id": "destiny-grimoire-anthology",
+      "name": "Destiny Grimoire Anthology",
+      "url": "https://www.abramsbooks.com/product/destiny-grimoire-anthology-vol-vii_9781957721149/",
+      "price": "~$20–$25",
+      "tier": "under25",
+      "category": "fandom",
+      "categoryLabel": "Gaming & Anime",
+      "specs": [
+        { "label": "Format", "value": "Hardcover (any volume, Vol. I–VII)" }
+      ],
+      "note": "Official hardcover Bungie lore compendium for Destiny 2."
+    },
+    {
       "id": "pinecil-v2",
       "name": "Pinecil V2 Smart Mini Soldering Iron",
       "url": "https://pine64.com/product/pinecil-smart-mini-portable-soldering-iron/",
       "price": "~$26",
       "tier": "under50",
       "category": "tech",
-      "categoryLabel": "Open Tech & Privacy",
+      "categoryLabel": "Open Tech & Compute",
       "specs": [
         { "label": "Version", "value": "V2 (USB-C / RISC-V)" },
         { "label": "Tip", "value": "Standard ST-B2 tip" }
@@ -115,7 +237,7 @@
       "price": "~$29",
       "tier": "under50",
       "category": "tech",
-      "categoryLabel": "Open Tech & Privacy",
+      "categoryLabel": "Open Tech & Compute",
       "specs": [
         { "label": "Connector", "value": "USB-C + NFC" },
         { "label": "Color", "value": "Black" }
@@ -129,26 +251,40 @@
       "price": "~$30",
       "tier": "under50",
       "category": "tech",
-      "categoryLabel": "Open Tech & Privacy",
+      "categoryLabel": "Open Tech & Compute",
       "specs": [
         { "label": "Model", "value": "USBC-VAMETER3 (inline, up to 240W)" }
       ],
       "note": "Measures live voltage/wattage for chargers and hardware projects."
     },
     {
-      "id": "noctua-nf-a12x25",
-      "name": "Noctua NF-A12x25 PWM chromax.black.swap",
-      "url": "https://noctua.at/en/nf-a12x25-pwm-chromax-black-swap",
-      "price": "~$33–$35",
+      "id": "arctic-p12-pwm-pst-5pack",
+      "name": "ARCTIC P12 PWM PST (5-Pack)",
+      "url": "https://www.arctic.de/us/P12-PWM-PST/ACFAN00137A",
+      "price": "~$28–$31",
       "tier": "under50",
       "category": "tech",
-      "categoryLabel": "Open Tech & Privacy",
+      "categoryLabel": "Open Tech & Compute",
       "specs": [
-        { "label": "Size", "value": "120mm" },
-        { "label": "Connector", "value": "4-pin PWM" },
-        { "label": "Edition", "value": "chromax.black.swap" }
+        { "label": "Size", "value": "120mm (5-Pack Value Pack)" },
+        { "label": "Connector", "value": "4-pin PWM PST (daisy-chain)" },
+        { "label": "Color", "value": "Black" }
       ],
-      "note": "Ultra-quiet case fan for NAS / workstation builds."
+      "note": "Matches SilverStone cases & ARCTIC fan setup."
+    },
+    {
+      "id": "razer-gigantus-v2-xxl",
+      "name": "Razer Gigantus V2 Desk Mat (XXL)",
+      "url": "https://www.razer.com/gaming-mouse-mats/razer-gigantus-v2",
+      "price": "~$30",
+      "tier": "under50",
+      "category": "tech",
+      "categoryLabel": "Open Tech & Compute",
+      "specs": [
+        { "label": "Size", "value": "XXL (940 × 410 mm)" },
+        { "label": "Color", "value": "Black" }
+      ],
+      "note": "Soft micro-weave desk mat matching Razer accessories."
     },
     {
       "id": "nanokvm-lite",
@@ -157,7 +293,7 @@
       "price": "~$25–$40",
       "tier": "under50",
       "category": "tech",
-      "categoryLabel": "Open Tech & Privacy",
+      "categoryLabel": "Open Tech & Compute",
       "specs": [
         { "label": "Edition", "value": "Lite" }
       ],
@@ -170,7 +306,7 @@
       "price": "~$40–$45",
       "tier": "under50",
       "category": "tech",
-      "categoryLabel": "Open Tech & Privacy",
+      "categoryLabel": "Open Tech & Compute",
       "specs": [
         { "label": "Frequency", "value": "US 915 MHz" },
         { "label": "Firmware", "value": "Meshtastic pre-flashed" }
@@ -184,7 +320,7 @@
       "price": "~$40–$45",
       "tier": "under50",
       "category": "tech",
-      "categoryLabel": "Open Tech & Privacy",
+      "categoryLabel": "Open Tech & Compute",
       "specs": [
         { "label": "Option", "value": "V4 Dongle Only (SMA — keeps under $50)" }
       ],
@@ -228,6 +364,102 @@
         { "label": "Model", "value": "87 00 100 (4-inch / 100mm, bare steel)" }
       ],
       "note": "Pocket-sized German-made locking grip pliers."
+    },
+    {
+      "id": "franklin-barbecue-book",
+      "name": "Franklin Barbecue: A Meat-Smoking Manifesto",
+      "url": "https://www.penguinrandomhouse.com/books/237722/franklin-barbecue-by-aaron-franklin-and-jordan-mackay/",
+      "price": "~$22–$33",
+      "tier": "under50",
+      "category": "food",
+      "categoryLabel": "BBQ & Ramen",
+      "specs": [
+        { "label": "Format", "value": "Hardcover" }
+      ],
+      "note": "Classic beginner-to-pro brisket & meat-smoking guide."
+    },
+    {
+      "id": "thermoworks-thermopop-2",
+      "name": "ThermoWorks ThermoPop 2",
+      "url": "https://www.thermoworks.com/products/thermopop-2",
+      "price": "~$35",
+      "tier": "under50",
+      "category": "food",
+      "categoryLabel": "BBQ & Ramen",
+      "specs": [
+        { "label": "Color", "value": "Black" },
+        { "label": "Spec", "value": "Waterproof 2–3s instant-read thermometer" }
+      ],
+      "note": "Accurate instant-read probe for brisket & meat smoking."
+    },
+    {
+      "id": "ichiran-ramen-kit",
+      "name": "Ichiran Take-Home Tonkotsu Ramen Kit",
+      "url": "https://shop.ichiranusa.com/products/official-ichiran-take-home-ramen-kit",
+      "price": "~$29",
+      "tier": "under50",
+      "category": "food",
+      "categoryLabel": "BBQ & Ramen",
+      "specs": [
+        { "label": "Pack", "value": "3-serving box (or 5-pack imported)" },
+        { "label": "Style", "value": "Hakata Straight Noodles + Red Dry Sauce" }
+      ],
+      "note": "Authentic Fukuoka-style tonkotsu ramen at home."
+    },
+    {
+      "id": "japanese-ramen-bowl-set",
+      "name": "Japanese Ceramic Ramen Bowl Set (2-Pack)",
+      "url": "https://www.miyacompany.com/collections/ramen-bowls",
+      "price": "~$25–$35",
+      "tier": "under50",
+      "category": "food",
+      "categoryLabel": "BBQ & Ramen",
+      "specs": [
+        { "label": "Size", "value": "Large (34–40 oz deep bowls)" },
+        { "label": "Color", "value": "Matte Black / Dark Glaze" },
+        { "label": "Includes", "value": "2 bowls, chopsticks & spoons" }
+      ],
+      "note": "Deep restaurant-style ceramic ramen bowls."
+    },
+    {
+      "id": "sailor-moon-eternal-vol1",
+      "name": "Sailor Moon Eternal Edition (Vol. 1)",
+      "url": "https://kodansha.us/series/pretty-guardian-sailor-moon-eternal-edition/",
+      "price": "~$25–$28",
+      "tier": "under50",
+      "category": "fandom",
+      "categoryLabel": "Gaming & Anime",
+      "specs": [
+        { "label": "Edition", "value": "Eternal Edition Print (English), Vol. 1" }
+      ],
+      "note": "Large-format collector's edition manga."
+    },
+    {
+      "id": "dragon-ball-figure-rise",
+      "name": "Bandai Figure-rise Standard Dragon Ball Model Kit",
+      "url": "https://www.bigbadtoystore.com/Search?SearchText=Figure-rise+Standard+Dragon+Ball",
+      "price": "~$28–$35",
+      "tier": "under50",
+      "category": "fandom",
+      "categoryLabel": "Gaming & Anime",
+      "specs": [
+        { "label": "Character", "value": "Goku, Vegeta, Trunks, or Cell" },
+        { "label": "Line", "value": "Figure-rise Standard (snap-fit kit)" }
+      ],
+      "note": "Buildable Dragon Ball poseable figure kit."
+    },
+    {
+      "id": "metroid-amiibo",
+      "name": "Nintendo Metroid amiibo",
+      "url": "https://www.nintendo.com/us/amiibo/",
+      "price": "~$20–$30",
+      "tier": "under50",
+      "category": "fandom",
+      "categoryLabel": "Gaming & Anime",
+      "specs": [
+        { "label": "Character", "value": "Samus (Metroid Dread or Metroid Prime 4)" }
+      ],
+      "note": "Collectible Metroid desk figure."
     },
     {
       "id": "manta-sleep-original",

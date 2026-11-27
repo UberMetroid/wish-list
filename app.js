@@ -8,8 +8,8 @@ const THEMES = {
 const STORAGE_KEY = "ubermetroid_accent";
 const TAB_NOTES = {
   sizing: "5'11\", 215 lbs — Large waist / bottoms; XL standard tops.",
-  prefs: "Stick to black, charcoal, olive, USB-C, and US 915 MHz specs.",
-  cards: "Any amount helps toward homelab, tools, or open hardware.",
+  prefs: "ARCTIC fans (not Noctua), SilverStone, Razer, 2024 WRX TR, USB-C.",
+  cards: "Any amount helps toward homelab, tools, BBQ, or open hardware.",
 };
 
 const state = { data: null, tier: "u50", cat: "all", query: "", tab: "sizing" };
@@ -189,6 +189,8 @@ document.addEventListener("DOMContentLoaded", () => {
     .then((r) => r.json())
     .then((data) => {
       state.data = data;
+      const statU50 = document.getElementById("stat-u50");
+      if (statU50) statU50.textContent = String(data.items.filter((i) => i.tier !== "stretch").length);
       renderProfileTab("sizing");
       renderGifts();
       renderBigTicket();
