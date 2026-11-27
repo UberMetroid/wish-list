@@ -56,6 +56,20 @@
       "note": "Performance training shorts (exact variant pre-selected in link)."
     },
     {
+      "id": "boss-fight-chrono-trigger",
+      "source": "mine",
+      "name": "Boss Fight Books: Chrono Trigger",
+      "url": "https://bossfightbooks.com/products/chrono-trigger-by-michael-p-williams",
+      "price": "~$15",
+      "tier": "under25",
+      "category": "fandom",
+      "categoryLabel": "Gaming & Anime",
+      "specs": [
+        { "label": "Format", "value": "Paperback (Vol. 2 by Michael P. Williams)" }
+      ],
+      "note": "Deep-dive book on Chrono Trigger's design & translation."
+    },
+    {
       "id": "carhartt-104264",
       "source": "suggested",
       "name": "Carhartt Relaxed Fit Heavyweight T-Shirt (No Pocket)",
@@ -117,49 +131,6 @@
         { "label": "Type", "value": "USB-C to USB-C (240W)" }
       ],
       "note": "High-wattage braided charging cables."
-    },
-    {
-      "id": "thermal-grizzly-kryonaut",
-      "source": "suggested",
-      "name": "Thermal Grizzly Kryonaut (5.5g)",
-      "url": "https://www.thermal-grizzly.com/en/kryonaut/s-tg-k",
-      "price": "~$15–$22",
-      "tier": "under25",
-      "category": "tech",
-      "categoryLabel": "Open Tech & Compute",
-      "specs": [
-        { "label": "Size", "value": "5.5g syringe" }
-      ],
-      "note": "High-performance thermal paste for GPU compute repasting."
-    },
-    {
-      "id": "arctic-mx6-8g",
-      "source": "suggested",
-      "name": "ARCTIC MX-6 Thermal Compound (8g)",
-      "url": "https://www.arctic.de/us/MX-6/ACTCP00081A",
-      "price": "~$13–$19",
-      "tier": "under25",
-      "category": "tech",
-      "categoryLabel": "Open Tech & Compute",
-      "specs": [
-        { "label": "Size", "value": "8g syringe (ACTCP00081A)" }
-      ],
-      "note": "Non-conductive high-viscosity paste for GPUs & compute rigs."
-    },
-    {
-      "id": "gpu-anti-sag-bracket",
-      "source": "suggested",
-      "name": "Aluminum GPU Anti-Sag Support Bracket",
-      "url": "https://www.amazon.com/s?k=GPU+Support+Bracket+Aluminum+Black",
-      "price": "~$10–$15",
-      "tier": "under25",
-      "category": "tech",
-      "categoryLabel": "Open Tech & Compute",
-      "specs": [
-        { "label": "Material", "value": "Anodized Aluminum" },
-        { "label": "Color", "value": "Black" }
-      ],
-      "note": "Telescoping stand to keep heavy GPUs level in SilverStone cases."
     },
     {
       "id": "meat-church-holy-cow",
@@ -323,37 +294,6 @@
       "note": "Wrist support for heavy barbell & kettlebell presses."
     },
     {
-      "id": "gymreapers-lifting-straps",
-      "source": "suggested",
-      "name": "Gymreapers Lifting Straps",
-      "url": "https://www.gymreapers.com/products/gymreapers-weightlifting-straps",
-      "price": "~$15–$20",
-      "tier": "under25",
-      "category": "auto-gym",
-      "categoryLabel": "WRX & Gym",
-      "specs": [
-        { "label": "Style", "value": "Padded Cotton" },
-        { "label": "Color", "value": "Black" }
-      ],
-      "note": "Grip support for heavy barbell pulls & deadlifts."
-    },
-    {
-      "id": "micro-gainz-fractional",
-      "source": "suggested",
-      "name": "Micro Gainz 1.25 lb Olympic Fractional Plates (Pair)",
-      "url": "https://www.amazon.com/s?k=Micro+Gainz+1.25+lb+Fractional+Plates",
-      "price": "~$25",
-      "tier": "under25",
-      "category": "auto-gym",
-      "categoryLabel": "WRX & Gym",
-      "specs": [
-        { "label": "Weight", "value": "1.25 lb pair (2.5 lb total)" },
-        { "label": "Fit", "value": "2-inch Olympic barbell sleeve" },
-        { "label": "Color", "value": "Black" }
-      ],
-      "note": "Micro-loading plates for steady barbell progression."
-    },
-    {
       "id": "friction-labs-chalk",
       "source": "suggested",
       "name": "Friction Labs Secret Stuff Liquid Chalk",
@@ -366,20 +306,6 @@
         { "label": "Size", "value": "75 ml bottle" }
       ],
       "note": "Zero-mess grip boost for heavy kettlebell & barbell sessions."
-    },
-    {
-      "id": "boss-fight-chrono-trigger",
-      "source": "suggested",
-      "name": "Boss Fight Books: Chrono Trigger",
-      "url": "https://bossfightbooks.com/products/chrono-trigger-by-michael-p-williams",
-      "price": "~$15",
-      "tier": "under25",
-      "category": "fandom",
-      "categoryLabel": "Gaming & Anime",
-      "specs": [
-        { "label": "Format", "value": "Paperback (Vol. 2 by Michael P. Williams)" }
-      ],
-      "note": "Deep-dive book on Chrono Trigger's design & translation."
     },
     {
       "id": "destiny-grimoire-anthology",
@@ -647,20 +573,6 @@
       "note": "Deep restaurant-style ceramic ramen bowls."
     },
     {
-      "id": "sailor-moon-eternal-vol1",
-      "source": "suggested",
-      "name": "Sailor Moon Eternal Edition (Vol. 1)",
-      "url": "https://kodansha.us/series/pretty-guardian-sailor-moon-eternal-edition/",
-      "price": "~$25–$28",
-      "tier": "under50",
-      "category": "fandom",
-      "categoryLabel": "Gaming & Anime",
-      "specs": [
-        { "label": "Edition", "value": "Eternal Edition Print (English), Vol. 1" }
-      ],
-      "note": "Large-format collector's edition manga."
-    },
-    {
       "id": "dragon-ball-figure-rise",
       "source": "suggested",
       "name": "Bandai Figure-rise Standard Dragon Ball Model Kit",
@@ -674,20 +586,6 @@
         { "label": "Line", "value": "Figure-rise Standard (snap-fit kit)" }
       ],
       "note": "Buildable Dragon Ball poseable figure kit."
-    },
-    {
-      "id": "dragon-ball-visual-history",
-      "source": "suggested",
-      "name": "Dragon Ball: A Visual History (Hardcover)",
-      "url": "https://www.amazon.com/s?k=Dragon+Ball+A+Visual+History+Hardcover",
-      "price": "~$25–$40",
-      "tier": "under50",
-      "category": "fandom",
-      "categoryLabel": "Gaming & Anime",
-      "specs": [
-        { "label": "Format", "value": "Hardcover Art Book (VIZ Media)" }
-      ],
-      "note": "Akira Toriyama's Dragon Ball illustration archive."
     },
     {
       "id": "destiny-official-cookbook",

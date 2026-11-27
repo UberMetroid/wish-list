@@ -30,6 +30,7 @@ Items pulled directly from my own bookmarks (Amazon picks will be added here as 
 | :--- | :--- | :--- | :--- |
 | [Mack Weldon Trunks (18-Hour Jersey / AIRKNITx)](https://mackweldon.com/collections/trunks) | ~$28–$34 / pair | **Size:** Large (L) *(Large waist, 5'11" / 215 lbs)*<br>**Style:** 18-Hour Jersey (~$28–$30) or AIRKNITx (~$34) Trunk<br>**Color:** Black, Charcoal, or Dark Olive / Navy | Everyday comfort trunks |
 | [Ten Thousand Interval Short (7-inch)](https://www.tenthousand.cc/products/interval-short?variant=44075575509079) | $98 | **Inseam:** 7-inch<br>**Color:** Black Camo<br>**Size:** Large (L)<br>**Liner:** Lined | Performance training shorts *(exact variant pre-selected in link)* |
+| [Boss Fight Books: Chrono Trigger](https://bossfightbooks.com/products/chrono-trigger-by-michael-p-williams) | ~$15 | **Format:** Paperback (Vol. 2 by Michael P. Williams) | Deep-dive book on Chrono Trigger's design & translation |
 
 ---
 
@@ -41,9 +42,6 @@ Items pulled directly from my own bookmarks (Amazon picks will be added here as 
 | [Carhartt Knit Cuffed Beanie (A18)](https://www.carhartt.com/product/A18/iconic-a18-watch-cap-beanie) | ~$20 | **Size:** One Size<br>**Color:** Black, Charcoal Heather, or Carhartt Brown | Classic everyday winter beanie |
 | [Mission Darkness Faraday Bag for Phones](https://mosequipment.com/collections/faraday-bags) | ~$20–$25 | **Style:** Non-Window<br>**Size:** Phone Size<br>**Color:** Black | Signal-blocking privacy pouch |
 | [Anker 240W Bio-Braided USB-C Cable (2-Pack)](https://www.anker.com/products/a82e2-240w-usb-c-to-usb-c-cable) | ~$18–$22 | **Length:** 6 ft<br>**Color:** Black<br>**Type:** USB-C to USB-C (240W) | High-wattage braided charging cables |
-| [Thermal Grizzly Kryonaut (5.5g)](https://www.thermal-grizzly.com/en/kryonaut/s-tg-k) | ~$15–$22 | **Size:** 5.5g syringe | High-performance thermal paste for GPU compute repasting |
-| [ARCTIC MX-6 Thermal Compound (8g)](https://www.arctic.de/us/MX-6/ACTCP00081A) | ~$13–$19 | **Size:** 8g syringe (`ACTCP00081A`) | Non-conductive high-viscosity paste for GPUs & compute rigs |
-| [Aluminum GPU Anti-Sag Support Bracket](https://www.amazon.com/s?k=GPU+Support+Bracket+Aluminum+Black) | ~$10–$15 | **Material:** Anodized Aluminum<br>**Color:** Black | Telescoping stand to keep heavy GPUs level in SilverStone cases |
 | [Meat Church Holy Cow BBQ Rub](https://www.meatchurch.com/collections/bbq-rub/products/holy-cow-rub) | ~$10–$15 | **Size:** 12 oz shaker<br>**Flavor:** Holy Cow (or Holy Gospel) | Texas-style brisket & beef smoking rub |
 | [Franklin BBQ Pink Butcher Paper Roll](https://shop.franklinbbq.com/products/franklin-barbecue-pink-butcher-paper) | ~$20–$25 | **Width:** 18-inch roll<br>**Type:** Food-grade unwaxed pink paper | Essential Texas-crutch wrap for brisket smoking |
 | [Lodge 10.25" Pre-Seasoned Cast Iron Skillet](https://www.amazon.com/s?k=Lodge+10.25+Inch+Cast+Iron+Skillet) | ~$20–$25 | **Size:** 10.25-inch (Classic) | Versatile skillet for searing steaks, smash burgers & ramen toppings |
@@ -55,10 +53,7 @@ Items pulled directly from my own bookmarks (Amazon picks will be added here as 
 | [The Rag Company Eagle Edgeless 500 Towels (4-Pack)](https://www.amazon.com/s?k=The+Rag+Company+Eagle+Edgeless+500) | ~$21–$24 | **Size:** 16 × 16 in (4-Pack)<br>**Color:** Black or Grey | Plush edgeless microfiber towels for safe WRX paint detailing |
 | [2022–2025 Subaru WRX Smart Key Fob Cover](https://www.amazon.com/s?k=2024+Subaru+WRX+Key+Fob+Cover+Black+Red) | ~$15–$22 | **Fit:** 2024 Subaru WRX (4-button smart key)<br>**Color:** Black / Red Stitch (or Carbon / Matte Black) | Protective sleeve/shell for the WRX TR key fob |
 | [Gymreapers 18" Wrist Wraps](https://www.gymreapers.com/products/wrist-wraps) | ~$20 | **Length:** 18-inch<br>**Color:** Black / Black | Wrist support for heavy barbell & kettlebell presses |
-| [Gymreapers Lifting Straps](https://www.gymreapers.com/products/gymreapers-weightlifting-straps) | ~$15–$20 | **Style:** Padded Cotton<br>**Color:** Black | Grip support for heavy barbell pulls & deadlifts |
-| [Micro Gainz 1.25 lb Olympic Fractional Plates (Pair)](https://www.amazon.com/s?k=Micro+Gainz+1.25+lb+Fractional+Plates) | ~$25 | **Weight:** 1.25 lb pair (2.5 lb total)<br>**Fit:** 2-inch Olympic barbell sleeve<br>**Color:** Black | Micro-loading plates for steady barbell progression |
 | [Friction Labs Secret Stuff Liquid Chalk](https://www.amazon.com/s?k=Friction+Labs+Secret+Stuff+Liquid+Chalk) | ~$19 | **Size:** 75 ml bottle | Zero-mess grip boost for heavy kettlebell & barbell sessions |
-| [Boss Fight Books: Chrono Trigger](https://bossfightbooks.com/products/chrono-trigger-by-michael-p-williams) | ~$15 | **Format:** Paperback (Vol. 2 by Michael P. Williams) | Deep-dive book on Chrono Trigger's design & translation |
 | [Destiny Grimoire Anthology](https://www.amazon.com/s?k=Destiny+Grimoire+Anthology+Hardcover) | ~$20–$25 | **Format:** Hardcover (any volume, Vol. I–VII) | Official hardcover Bungie lore compendium for Destiny 2 |
 
 ---
@@ -101,9 +96,7 @@ Items pulled directly from my own bookmarks (Amazon picks will be added here as 
 
 | Item | Approx. Price | Option / Spec to Pick | Notes |
 | :--- | :--- | :--- | :--- |
-| [Sailor Moon Eternal Edition (Vol. 1)](https://kodansha.us/series/pretty-guardian-sailor-moon-eternal-edition/) | ~$25–$28 | **Edition:** Eternal Edition Print (English), Vol. 1 | Large-format collector's edition manga |
 | [Bandai Figure-rise Standard Dragon Ball Model Kit](https://www.bigbadtoystore.com/Search?SearchText=Figure-rise+Standard+Dragon+Ball) | ~$28–$35 | **Character:** Goku, Vegeta, Trunks, or Cell<br>**Line:** Figure-rise Standard | Buildable Dragon Ball poseable figure kit |
-| [Dragon Ball: A Visual History (Hardcover)](https://www.amazon.com/s?k=Dragon+Ball+A+Visual+History+Hardcover) | ~$25–$40 | **Format:** Hardcover Art Book (VIZ Media) | Akira Toriyama's Dragon Ball illustration archive |
 | [Destiny: The Official Cookbook (Hardcover)](https://www.amazon.com/s?k=Destiny+The+Official+Cookbook+Hardcover) | ~$23–$35 | **Format:** Hardcover | Destiny 2 cookbook — includes Cayde-6's Spicy Ramen recipe |
 | [Nintendo Metroid amiibo](https://www.amazon.com/s?k=Nintendo+Metroid+Samus+amiibo) | ~$20–$30 | **Character:** Samus (Metroid Dread or Metroid Prime 4) | Collectible Metroid desk figure |
 
