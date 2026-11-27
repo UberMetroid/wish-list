@@ -1,11 +1,11 @@
 const THEMES = {
-  cyan: ["#39d0d8", "57, 208, 216"],
-  emerald: ["#2ec27e", "46, 194, 126"],
-  amber: ["#f0b429", "240, 180, 41"],
-  rust: ["#e05a47", "224, 90, 71"],
+  holly: ["#e5484d", "229, 72, 77", "#ffffff"],
+  pine: ["#2ec27e", "46, 194, 126", "#05110a"],
+  gold: ["#f0b429", "240, 180, 41", "#120d02"],
+  frost: ["#6ad7e1", "106, 215, 225", "#041013"],
 };
 
-const STORAGE_KEY = "ubermetroid_accent";
+const STORAGE_KEY = "ubermetroid_wishlist_xmas_accent";
 const TAB_NOTES = {
   sizing: "5'11\", 215 lbs — Large waist / bottoms; XL standard tops.",
   prefs: "ARCTIC fans (not Noctua), SilverStone, Razer, 2024 WRX TR, USB-C.",
@@ -22,10 +22,11 @@ function el(tag, className, text) {
 }
 
 function applyTheme(name) {
-  const key = THEMES[name] ? name : "cyan";
-  const [hex, rgb] = THEMES[key];
+  const key = THEMES[name] ? name : "holly";
+  const [hex, rgb, ink] = THEMES[key];
   document.documentElement.style.setProperty("--primary", hex);
   document.documentElement.style.setProperty("--primary-rgb", rgb);
+  document.documentElement.style.setProperty("--primary-ink", ink);
   for (const btn of document.querySelectorAll(".swatch")) {
     const active = btn.dataset.theme === key;
     btn.classList.toggle("active", active);
@@ -183,7 +184,7 @@ function wireControls() {
 }
 
 document.addEventListener("DOMContentLoaded", () => {
-  try { applyTheme(localStorage.getItem(STORAGE_KEY) || "cyan"); } catch (e) { applyTheme("cyan"); }
+  try { applyTheme(localStorage.getItem(STORAGE_KEY) || "holly"); } catch (e) { applyTheme("holly"); }
   wireControls();
   fetch("data/items.json")
     .then((r) => r.json())
