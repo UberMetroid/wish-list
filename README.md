@@ -59,6 +59,17 @@ Welcome! Everything on this main page is **$50 and under**, and every item that 
 | [Arcade A2 Stretch Belt (Atlas / Cartographer)](https://arcadebelts.com/collections/adventure-stretch-belts) | ~$35–$40 | **Size:** Standard / One Size *(fits up to 40" waist — great for Large waist)*<br>**Color:** Black, Charcoal, or Dark Olive<br>**Buckle:** A2 buckle | Low-profile metal-free stretch everyday belt |
 | [Champion Powerblend Fleece Joggers](https://www.champion.com/products/champion-powerblend-joggers-script-logo-black) | ~$30–$45 | **Size:** Men's Large (L) *(Large waist, 5'11" / 215 lbs)*<br>**Color:** Black or Granite Heather / Charcoal | Comfortable everyday loungewear |
 | [Darn Tough Merino Wool Socks](https://darntough.com/collections/men) | ~$25–$28 | **Style:** Men's Crew or Micro Crew, Cushion<br>**Color:** Black, Charcoal, or Dark Olive<br>**Size:** *Check shoe size — L fits US 10–12, XL fits 12.5–14.5* | Lifetime-guaranteed merino wool socks |
+| [Mack Weldon Trunks (18-Hour Jersey / AIRKNITx)](https://mackweldon.com/collections/trunks) | ~$28–$34 / pair | **Size:** Large (L) *(Large waist, 5'11" / 215 lbs)*<br>**Style:** 18-Hour Jersey (~$28–$30) or AIRKNITx (~$34) Trunk<br>**Color:** Black, Charcoal, or Dark Olive / Navy | Everyday comfort trunks |
+
+---
+
+## Stretch Ideas ($50–$100)
+
+Optional slightly-over-$50 gift ideas — no pressure!
+
+| Item | Approx. Price | Option / Spec to Pick | Notes |
+| :--- | :--- | :--- | :--- |
+| [Ten Thousand Interval Short (7-inch)](https://www.tenthousand.cc/products/interval-short?variant=44075575509079) | $98 | **Inseam:** 7-inch<br>**Color:** Black Camo<br>**Size:** Large (L)<br>**Liner:** Lined | Performance training shorts *(exact variant pre-selected in link)* |
 
 ---
 
