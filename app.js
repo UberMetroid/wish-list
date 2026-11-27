@@ -7,9 +7,9 @@ const THEMES = {
 
 const STORAGE_KEY = "ubermetroid_wishlist_xmas_accent";
 const TAB_NOTES = {
-  sizing: "5'11\", 215 lbs — Large waist / bottoms; XL standard tops.",
-  prefs: "ARCTIC fans (not Noctua), SilverStone, Razer, 2024 WRX TR, USB-C.",
-  cards: "Any amount helps toward homelab, tools, BBQ, or open hardware.",
+  sizing: "5'11\", 215 lbs — Large waist / bottoms; XL Mack Weldon / clean no-pocket tees.",
+  prefs: "AI-connectable robots/ESP32/Pi, 8BitDo, Mack Weldon, ARCTIC, 2024 WRX TR.",
+  cards: "Any amount helps toward Mack Weldon, AI/robot hardware, BBQ, or Steam.",
 };
 
 const state = { data: null, tier: "u50", cat: "all", query: "", tab: "sizing" };

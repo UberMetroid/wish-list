@@ -4,21 +4,22 @@
       { "key": "height", "val": "5'11\"" },
       { "key": "weight", "val": "215 lbs" },
       { "key": "waist / bottoms", "val": "Large (L)" },
-      { "key": "tops (standard)", "val": "XL" },
-      { "key": "tops (loose fit)", "val": "Large (L) — Carhartt Loose Fit (no chest pockets)" }
+      { "key": "tops (standard)", "val": "XL — Mack Weldon / clean no-pocket tees" },
+      { "key": "wardrobe", "val": "Mack Weldon elevated basics (no Carhartt, no chest pockets)" }
     ],
     "prefs": [
       { "key": "colors", "val": "Black, charcoal, dark grey, olive, earth tones" },
+      { "key": "ai / robots", "val": "Hackable ESP32, Pi, voice/vision AI & programmable desk robots" },
       { "key": "pc / build", "val": "ARCTIC fans (not Noctua), SilverStone cases, Razer gear, GPU compute" },
       { "key": "car / gym", "val": "2024 Subaru WRX TR · Kettlebells & barbells" },
-      { "key": "fandoms", "val": "Metroid, Chrono Trigger, Destiny 2, Dragon Ball, Sailor Moon" },
+      { "key": "gaming / 8bitdo", "val": "8BitDo controllers & numpads · Metroid, Chrono Trigger, Destiny 2, DB" },
       { "key": "charging / rf", "val": "USB-C (PD / 240W) · US 120V · 915 MHz LoRa" }
     ],
     "cards": [
-      { "key": "tech / parts", "val": "Micro Center, iFixit, Adafruit, Pine64" },
-      { "key": "crowdfunding", "val": "Crowd Supply" },
-      { "key": "general", "val": "Amazon (any amount)" },
-      { "key": "gaming", "val": "Steam" }
+      { "key": "apparel", "val": "Mack Weldon (elevated basics)" },
+      { "key": "ai & robots", "val": "M5Stack, Seeed Studio, Adafruit, Pine64" },
+      { "key": "tech / parts", "val": "Micro Center, iFixit, Crowd Supply" },
+      { "key": "general / gaming", "val": "Amazon (any amount), Steam" }
     ]
   },
   "items": [
@@ -63,42 +64,67 @@
       "price": "~$15",
       "tier": "under25",
       "category": "fandom",
-      "categoryLabel": "Gaming & Anime",
+      "categoryLabel": "8BitDo & Gaming",
       "specs": [
         { "label": "Format", "value": "Paperback (Vol. 2 by Michael P. Williams)" }
       ],
       "note": "Deep-dive book on Chrono Trigger's design & translation."
     },
     {
-      "id": "carhartt-104264",
+      "id": "m5stack-atom-echo",
       "source": "suggested",
-      "name": "Carhartt Relaxed Fit Heavyweight T-Shirt (No Pocket)",
-      "url": "https://www.carhartt.com/product/104264/relaxed-fit-heavyweight-short-sleeve-t-shirt",
-      "price": "~$20",
+      "name": "M5Stack Atom Echo Smart Speaker Dev Kit",
+      "url": "https://www.amazon.com/s?k=M5Stack+Atom+Echo",
+      "price": "~$15",
       "tier": "under25",
-      "category": "wear",
-      "categoryLabel": "Wear & Sleep",
+      "category": "tech",
+      "categoryLabel": "AI, Robots & Tech",
       "specs": [
-        { "label": "Style", "value": "No chest pocket (Style #104264 or no-pocket tee)" },
-        { "label": "Size", "value": "XL (Relaxed Fit) or Large (L) in Loose Fit" },
-        { "label": "Color", "value": "Black, Charcoal, or Dark Olive / Peat" }
+        { "label": "Edition", "value": "Standard ESP32 Smart Speaker Dev Kit (USB-C, mic + speaker + RGB LED)" }
       ],
-      "note": "Heavyweight Carhartt tee — no chest pocket."
+      "note": "Pocket Wi-Fi voice endpoint for local LLM / Home Assistant AI."
     },
     {
-      "id": "carhartt-a18",
+      "id": "xiao-esp32s3-sense",
       "source": "suggested",
-      "name": "Carhartt Knit Cuffed Beanie (A18)",
-      "url": "https://www.carhartt.com/product/A18/iconic-a18-watch-cap-beanie",
-      "price": "~$20",
+      "name": "Seeed Studio XIAO ESP32S3 Sense (Camera + Mic)",
+      "url": "https://www.seeedstudio.com/XIAO-ESP32S3-Sense-p-5639.html",
+      "price": "~$19",
       "tier": "under25",
-      "category": "wear",
-      "categoryLabel": "Wear & Sleep",
+      "category": "tech",
+      "categoryLabel": "AI, Robots & Tech",
       "specs": [
-        { "label": "Size", "value": "One Size" },
-        { "label": "Color", "value": "Black, Charcoal Heather, or Carhartt Brown" }
+        { "label": "Spec", "value": "Pre-soldered w/ OV2640 Camera + Digital Mic" }
       ],
-      "note": "Classic everyday winter beanie."
+      "note": "Tiny vision & voice AI edge node for robots and sensors."
+    },
+    {
+      "id": "waveshare-bus-servo-driver",
+      "source": "suggested",
+      "name": "Waveshare ESP32 Serial Bus Servo Driver Board",
+      "url": "https://www.waveshare.com/servo-driver-with-esp32.htm",
+      "price": "~$15–$22",
+      "tier": "under25",
+      "category": "tech",
+      "categoryLabel": "AI, Robots & Tech",
+      "specs": [
+        { "label": "Spec", "value": "ESP32 Wi-Fi/USB driver for ST/SC serial bus servos" }
+      ],
+      "note": "Control multi-axis AI desk arms, pan-tilt heads & custom robots."
+    },
+    {
+      "id": "rpi-zero-2-w",
+      "source": "suggested",
+      "name": "Raspberry Pi Zero 2 W",
+      "url": "https://www.amazon.com/s?k=Raspberry+Pi+Zero+2+W",
+      "price": "~$15",
+      "tier": "under25",
+      "category": "tech",
+      "categoryLabel": "AI, Robots & Tech",
+      "specs": [
+        { "label": "Spec", "value": "Standard board (quad-core ARM, Wi-Fi/BLE)" }
+      ],
+      "note": "Compact Linux brain for physical AI & robot builds."
     },
     {
       "id": "mission-darkness-faraday",
@@ -108,7 +134,7 @@
       "price": "~$20–$25",
       "tier": "under25",
       "category": "tech",
-      "categoryLabel": "Open Tech & Compute",
+      "categoryLabel": "AI, Robots & Tech",
       "specs": [
         { "label": "Style", "value": "Non-Window" },
         { "label": "Size", "value": "Phone Size" },
@@ -124,7 +150,7 @@
       "price": "~$18–$22",
       "tier": "under25",
       "category": "tech",
-      "categoryLabel": "Open Tech & Compute",
+      "categoryLabel": "AI, Robots & Tech",
       "specs": [
         { "label": "Length", "value": "6 ft" },
         { "label": "Color", "value": "Black" },
@@ -205,20 +231,6 @@
         { "label": "Size", "value": "5.3 oz jar" }
       ],
       "note": "Crispy chili oil condiment — killer upgrade for ramen bowls."
-    },
-    {
-      "id": "lets-make-ramen-book",
-      "source": "suggested",
-      "name": "Let's Make Ramen!: A Comic Book Cookbook",
-      "url": "https://www.amazon.com/s?k=Lets+Make+Ramen+Comic+Book+Cookbook",
-      "price": "~$17–$22",
-      "tier": "under25",
-      "category": "food",
-      "categoryLabel": "BBQ & Ramen",
-      "specs": [
-        { "label": "Format", "value": "Paperback / Hardcover (by Hugh Amano)" }
-      ],
-      "note": "Illustrated guide to broths, tare, noodles & chashu."
     },
     {
       "id": "sonax-alcantara",
@@ -308,18 +320,62 @@
       "note": "Zero-mess grip boost for heavy kettlebell & barbell sessions."
     },
     {
-      "id": "destiny-grimoire-anthology",
+      "id": "mack-weldon-silver-socks",
       "source": "suggested",
-      "name": "Destiny Grimoire Anthology",
-      "url": "https://www.amazon.com/s?k=Destiny+Grimoire+Anthology+Hardcover",
-      "price": "~$20–$25",
+      "name": "Mack Weldon SILVER Crew Socks",
+      "url": "https://mackweldon.com/collections/socks",
+      "price": "~$24",
       "tier": "under25",
-      "category": "fandom",
-      "categoryLabel": "Gaming & Anime",
+      "category": "wear",
+      "categoryLabel": "Wear & Sleep",
       "specs": [
-        { "label": "Format", "value": "Hardcover (any volume, Vol. I–VII)" }
+        { "label": "Size", "value": "Large (L)" },
+        { "label": "Style", "value": "Crew / Extended Crew" },
+        { "label": "Color", "value": "Black, Charcoal, or Navy" }
       ],
-      "note": "Official hardcover Bungie lore compendium for Destiny 2."
+      "note": "Anti-odor silver-infused dress/everyday socks."
+    },
+    {
+      "id": "respeaker-lite-kit",
+      "source": "suggested",
+      "name": "Seeed Studio ReSpeaker Lite Voice Assistant Kit",
+      "url": "https://www.seeedstudio.com/ReSpeaker-Lite-Voice-Assistant-Kit-p-5929.html",
+      "price": "~$37",
+      "tier": "under50",
+      "category": "tech",
+      "categoryLabel": "AI, Robots & Tech",
+      "specs": [
+        { "label": "Kit", "value": "Full Kit (2-Mic Array + XIAO ESP32S3 + Speaker + Enclosure)" }
+      ],
+      "note": "Ready for local LLM / Whisper / ESPHome voice agents."
+    },
+    {
+      "id": "m5stack-cardputer",
+      "source": "suggested",
+      "name": "M5Stack Cardputer (ESP32-S3 Pocket Computer)",
+      "url": "https://shop.m5stack.com/search?q=cardputer",
+      "price": "~$25–$30",
+      "tier": "under50",
+      "category": "tech",
+      "categoryLabel": "AI, Robots & Tech",
+      "specs": [
+        { "label": "Version", "value": "v1.1 / Adv (ESP32-S3, QWERTY, screen, mic, speaker, Grove)" }
+      ],
+      "note": "Credit-card ESP32-S3 computer for AI agent interfaces & tools."
+    },
+    {
+      "id": "m5stack-bugc2",
+      "source": "suggested",
+      "name": "M5Stack BugC2 Programmable Robot (w/ M5StickC PLUS2)",
+      "url": "https://shop.m5stack.com/search?q=bugc2",
+      "price": "~$45",
+      "tier": "under50",
+      "category": "tech",
+      "categoryLabel": "AI, Robots & Tech",
+      "specs": [
+        { "label": "Bundle", "value": "BugC2 Robot Base + M5StickC PLUS2" }
+      ],
+      "note": "Programmable 4-wheel omni robot controllable over Wi-Fi/APIs."
     },
     {
       "id": "pinecil-v2",
@@ -329,7 +385,7 @@
       "price": "~$26",
       "tier": "under50",
       "category": "tech",
-      "categoryLabel": "Open Tech & Compute",
+      "categoryLabel": "AI, Robots & Tech",
       "specs": [
         { "label": "Version", "value": "V2 (USB-C / RISC-V)" },
         { "label": "Tip", "value": "Standard ST-B2 tip" }
@@ -344,7 +400,7 @@
       "price": "~$29",
       "tier": "under50",
       "category": "tech",
-      "categoryLabel": "Open Tech & Compute",
+      "categoryLabel": "AI, Robots & Tech",
       "specs": [
         { "label": "Connector", "value": "USB-C + NFC" },
         { "label": "Color", "value": "Black" }
@@ -359,7 +415,7 @@
       "price": "~$30",
       "tier": "under50",
       "category": "tech",
-      "categoryLabel": "Open Tech & Compute",
+      "categoryLabel": "AI, Robots & Tech",
       "specs": [
         { "label": "Model", "value": "USBC-VAMETER3 (inline, up to 240W)" }
       ],
@@ -373,7 +429,7 @@
       "price": "~$40–$45",
       "tier": "under50",
       "category": "tech",
-      "categoryLabel": "Open Tech & Compute",
+      "categoryLabel": "AI, Robots & Tech",
       "specs": [
         { "label": "Frequency", "value": "US 915 MHz" },
         { "label": "Firmware", "value": "Meshtastic pre-flashed" }
@@ -388,11 +444,55 @@
       "price": "~$40–$45",
       "tier": "under50",
       "category": "tech",
-      "categoryLabel": "Open Tech & Compute",
+      "categoryLabel": "AI, Robots & Tech",
       "specs": [
         { "label": "Option", "value": "V4 Dongle Only (SMA — keeps under $50)" }
       ],
       "note": "Software-defined radio USB receiver for RF tinkering."
+    },
+    {
+      "id": "8bitdo-sn30-pro",
+      "source": "suggested",
+      "name": "8BitDo SN30 Pro Bluetooth Controller (Hall Effect)",
+      "url": "https://www.8bitdo.com/sn30-pro-g-classic-or-sn30-pro-sn/",
+      "price": "~$40–$45",
+      "tier": "under50",
+      "category": "fandom",
+      "categoryLabel": "8BitDo & Gaming",
+      "specs": [
+        { "label": "Edition", "value": "Gray / SNES Edition (or Black)" },
+        { "label": "Model", "value": "Hall Effect Joysticks (USB-C / Bluetooth)" }
+      ],
+      "note": "Classic SNES layout made for Chrono Trigger & Metroid."
+    },
+    {
+      "id": "8bitdo-ultimate-2c",
+      "source": "suggested",
+      "name": "8BitDo Ultimate 2C Wireless Controller",
+      "url": "https://www.8bitdo.com/ultimate-2c-wireless-controller/",
+      "price": "~$30",
+      "tier": "under50",
+      "category": "fandom",
+      "categoryLabel": "8BitDo & Gaming",
+      "specs": [
+        { "label": "Color", "value": "Black Myth / Dark or Mint" },
+        { "label": "Spec", "value": "2.4GHz + Bluetooth, Hall-effect sticks" }
+      ],
+      "note": "Modern ergonomic PC/Linux controller with extra bumpers."
+    },
+    {
+      "id": "8bitdo-retro-18-numpad",
+      "source": "suggested",
+      "name": "8BitDo Retro 18 Mechanical Numpad",
+      "url": "https://www.8bitdo.com/retro-18-mechanical-numpad/",
+      "price": "~$45",
+      "tier": "under50",
+      "category": "fandom",
+      "categoryLabel": "8BitDo & Gaming",
+      "specs": [
+        { "label": "Edition", "value": "N Edition, M Edition, or C64 Edition" }
+      ],
+      "note": "Wireless hot-swap mechanical numpad + standalone desk calculator."
     },
     {
       "id": "ifixit-essential",
@@ -498,18 +598,19 @@
       "note": "Deep restaurant-style ceramic ramen bowls."
     },
     {
-      "id": "destiny-official-cookbook",
+      "id": "mack-weldon-pima-tee",
       "source": "suggested",
-      "name": "Destiny: The Official Cookbook (Hardcover)",
-      "url": "https://www.amazon.com/s?k=Destiny+The+Official+Cookbook+Hardcover",
-      "price": "~$23–$35",
+      "name": "Mack Weldon Pima Crew Neck T-Shirt",
+      "url": "https://mackweldon.com/products/pima-crew-neck-t-shirt",
+      "price": "$48",
       "tier": "under50",
-      "category": "fandom",
-      "categoryLabel": "Gaming & Anime",
+      "category": "wear",
+      "categoryLabel": "Wear & Sleep",
       "specs": [
-        { "label": "Format", "value": "Hardcover" }
+        { "label": "Size", "value": "XL (5'11\" / 215 lbs, no chest pocket)" },
+        { "label": "Color", "value": "Black, Charcoal, or True Navy" }
       ],
-      "note": "Destiny 2 cookbook — includes Cayde-6's Spicy Ramen recipe."
+      "note": "Elevated, tailored pima cotton tee — no chest pocket."
     },
     {
       "id": "manta-sleep-original",
