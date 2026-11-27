@@ -71,6 +71,21 @@
       "note": "Deep-dive book on Chrono Trigger's design & translation."
     },
     {
+      "id": "valve-steam-controller",
+      "source": "mine",
+      "name": "Valve Steam Controller",
+      "url": "https://store.steampowered.com/hardware/steamcontroller",
+      "price": "$99",
+      "tier": "stretch",
+      "category": "fandom",
+      "categoryLabel": "8BitDo & Gaming",
+      "specs": [
+        { "label": "Model", "value": "Steam Controller (Official Valve Store)" },
+        { "label": "Note", "value": "Steam gift cards also go straight toward this" }
+      ],
+      "note": "Valve's second-gen Steam Controller for PC / Linux gaming."
+    },
+    {
       "id": "m5stack-atom-echo",
       "source": "suggested",
       "name": "M5Stack Atom Echo Smart Speaker Dev Kit",
@@ -464,21 +479,6 @@
         { "label": "Model", "value": "Hall Effect Joysticks (USB-C / Bluetooth)" }
       ],
       "note": "Classic SNES layout made for Chrono Trigger & Metroid."
-    },
-    {
-      "id": "8bitdo-ultimate-2c",
-      "source": "suggested",
-      "name": "8BitDo Ultimate 2C Wireless Controller",
-      "url": "https://www.8bitdo.com/ultimate-2c-wireless-controller/",
-      "price": "~$30",
-      "tier": "under50",
-      "category": "fandom",
-      "categoryLabel": "8BitDo & Gaming",
-      "specs": [
-        { "label": "Color", "value": "Black Myth / Dark or Mint" },
-        { "label": "Spec", "value": "2.4GHz + Bluetooth, Hall-effect sticks" }
-      ],
-      "note": "Modern ergonomic PC/Linux controller with extra bumpers."
     },
     {
       "id": "8bitdo-retro-18-numpad",

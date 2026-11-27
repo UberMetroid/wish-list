@@ -32,6 +32,7 @@ Items pulled directly from my own bookmarks (Amazon picks will be added here as 
 | [Mack Weldon Trunks (18-Hour Jersey / AIRKNITx)](https://mackweldon.com/collections/trunks) | ~$28–$34 / pair | **Size:** Large (L) *(Large waist, 5'11" / 215 lbs)*<br>**Style:** 18-Hour Jersey (~$28–$30) or AIRKNITx (~$34) Trunk<br>**Color:** Black, Charcoal, or Dark Olive / Navy | Everyday comfort trunks |
 | [Ten Thousand Interval Short (7-inch)](https://www.tenthousand.cc/products/interval-short?variant=44075575509079) | $98 | **Inseam:** 7-inch<br>**Color:** Black Camo<br>**Size:** Large (L)<br>**Liner:** Lined | Performance training shorts *(exact variant pre-selected in link)* |
 | [Boss Fight Books: Chrono Trigger](https://bossfightbooks.com/products/chrono-trigger-by-michael-p-williams) | ~$15 | **Format:** Paperback (Vol. 2 by Michael P. Williams) | Deep-dive book on Chrono Trigger's design & translation |
+| [Valve Steam Controller](https://store.steampowered.com/hardware/steamcontroller) | $99 | **Model:** Steam Controller (Official Valve Store)<br>**Note:** Steam gift cards also go straight toward this | Valve's second-gen Steam Controller for PC / Linux gaming |
 
 ---
 
@@ -80,7 +81,6 @@ Items pulled directly from my own bookmarks (Amazon picks will be added here as 
 | Item | Approx. Price | Option / Spec to Pick | Notes |
 | :--- | :--- | :--- | :--- |
 | [8BitDo SN30 Pro Bluetooth Controller (Hall Effect)](https://www.8bitdo.com/sn30-pro-g-classic-or-sn30-pro-sn/) | ~$40–$45 | **Edition:** Gray / SNES Edition (or Black)<br>**Model:** Hall Effect Joysticks (USB-C / Bluetooth) | Classic SNES layout made for Chrono Trigger & Metroid |
-| [8BitDo Ultimate 2C Wireless Controller](https://www.8bitdo.com/ultimate-2c-wireless-controller/) | ~$30 | **Color:** Black Myth / Dark or Mint<br>**Spec:** 2.4GHz + Bluetooth, Hall-effect sticks | Modern ergonomic PC/Linux controller with extra bumpers |
 | [8BitDo Retro 18 Mechanical Numpad](https://www.8bitdo.com/retro-18-mechanical-numpad/) | ~$45 | **Edition:** N Edition, M Edition, or C64 Edition | Wireless hot-swap mechanical numpad + standalone desk calculator |
 
 ### Tools & Right-to-Repair
