@@ -322,22 +322,6 @@
       "note": "Official hardcover Bungie lore compendium for Destiny 2."
     },
     {
-      "id": "wurkkos-fc11c",
-      "source": "suggested",
-      "name": "Wurkkos FC11C USB-C Flashlight",
-      "url": "https://wurkkos.com/products/wurkkos-fc11c-nichia-519a-buck-circuit-flashlight",
-      "price": "~$24–$30",
-      "tier": "under50",
-      "category": "tools",
-      "categoryLabel": "Tools & Repair",
-      "specs": [
-        { "label": "LED", "value": "Nichia 519A 4000K (or 5000K)" },
-        { "label": "Body", "value": "Black" },
-        { "label": "Bundle", "value": "With 18650 battery included" }
-      ],
-      "note": "Compact, high-CRI USB-C EDC flashlight."
-    },
-    {
       "id": "pinecil-v2",
       "source": "suggested",
       "name": "Pinecil V2 Smart Mini Soldering Iron",
@@ -380,51 +364,6 @@
         { "label": "Model", "value": "USBC-VAMETER3 (inline, up to 240W)" }
       ],
       "note": "Measures live voltage/wattage for chargers and hardware projects."
-    },
-    {
-      "id": "arctic-p12-pwm-pst-5pack",
-      "source": "suggested",
-      "name": "ARCTIC P12 PWM PST (5-Pack)",
-      "url": "https://www.arctic.de/us/P12-PWM-PST/ACFAN00137A",
-      "price": "~$28–$31",
-      "tier": "under50",
-      "category": "tech",
-      "categoryLabel": "Open Tech & Compute",
-      "specs": [
-        { "label": "Size", "value": "120mm (5-Pack Value Pack)" },
-        { "label": "Connector", "value": "4-pin PWM PST (daisy-chain)" },
-        { "label": "Color", "value": "Black" }
-      ],
-      "note": "Matches SilverStone cases & ARCTIC fan setup."
-    },
-    {
-      "id": "razer-gigantus-v2-xxl",
-      "source": "suggested",
-      "name": "Razer Gigantus V2 Desk Mat (XXL)",
-      "url": "https://www.razer.com/gaming-mouse-mats/razer-gigantus-v2",
-      "price": "~$30",
-      "tier": "under50",
-      "category": "tech",
-      "categoryLabel": "Open Tech & Compute",
-      "specs": [
-        { "label": "Size", "value": "XXL (940 × 410 mm)" },
-        { "label": "Color", "value": "Black" }
-      ],
-      "note": "Soft micro-weave desk mat matching Razer accessories."
-    },
-    {
-      "id": "nanokvm-lite",
-      "source": "suggested",
-      "name": "Sipeed NanoKVM Lite",
-      "url": "https://www.amazon.com/s?k=Sipeed+NanoKVM+Lite",
-      "price": "~$25–$40",
-      "tier": "under50",
-      "category": "tech",
-      "categoryLabel": "Open Tech & Compute",
-      "specs": [
-        { "label": "Edition", "value": "Lite" }
-      ],
-      "note": "Tiny open-source RISC-V IP-KVM for headless homelab boxes."
     },
     {
       "id": "sensecap-t1000-e",
@@ -498,20 +437,6 @@
       "note": "Pocket-sized German-made locking grip pliers."
     },
     {
-      "id": "franklin-barbecue-book",
-      "source": "suggested",
-      "name": "Franklin Barbecue: A Meat-Smoking Manifesto",
-      "url": "https://www.amazon.com/Franklin-Barbecue-Meat-Smoking-Manifesto-Cookbook/dp/1607747200",
-      "price": "~$22–$33",
-      "tier": "under50",
-      "category": "food",
-      "categoryLabel": "BBQ & Ramen",
-      "specs": [
-        { "label": "Format", "value": "Hardcover" }
-      ],
-      "note": "Classic beginner-to-pro brisket & meat-smoking guide."
-    },
-    {
       "id": "thermoworks-thermopop-2",
       "source": "suggested",
       "name": "ThermoWorks ThermoPop 2",
@@ -573,21 +498,6 @@
       "note": "Deep restaurant-style ceramic ramen bowls."
     },
     {
-      "id": "dragon-ball-figure-rise",
-      "source": "suggested",
-      "name": "Bandai Figure-rise Standard Dragon Ball Model Kit",
-      "url": "https://www.bigbadtoystore.com/Search?SearchText=Figure-rise+Standard+Dragon+Ball",
-      "price": "~$28–$35",
-      "tier": "under50",
-      "category": "fandom",
-      "categoryLabel": "Gaming & Anime",
-      "specs": [
-        { "label": "Character", "value": "Goku, Vegeta, Trunks, or Cell" },
-        { "label": "Line", "value": "Figure-rise Standard (snap-fit kit)" }
-      ],
-      "note": "Buildable Dragon Ball poseable figure kit."
-    },
-    {
       "id": "destiny-official-cookbook",
       "source": "suggested",
       "name": "Destiny: The Official Cookbook (Hardcover)",
@@ -600,20 +510,6 @@
         { "label": "Format", "value": "Hardcover" }
       ],
       "note": "Destiny 2 cookbook — includes Cayde-6's Spicy Ramen recipe."
-    },
-    {
-      "id": "metroid-amiibo",
-      "source": "suggested",
-      "name": "Nintendo Metroid amiibo",
-      "url": "https://www.amazon.com/s?k=Nintendo+Metroid+Samus+amiibo",
-      "price": "~$20–$30",
-      "tier": "under50",
-      "category": "fandom",
-      "categoryLabel": "Gaming & Anime",
-      "specs": [
-        { "label": "Character", "value": "Samus (Metroid Dread or Metroid Prime 4)" }
-      ],
-      "note": "Collectible Metroid desk figure."
     },
     {
       "id": "manta-sleep-original",

@@ -204,7 +204,7 @@ function wireControls() {
 document.addEventListener("DOMContentLoaded", () => {
   try { applyTheme(localStorage.getItem(STORAGE_KEY) || "holly"); } catch (e) { applyTheme("holly"); }
   wireControls();
-  fetch("data/items.json")
+  fetch("data/items.json", { cache: "no-cache" })
     .then((r) => { if (!r.ok) throw new Error(`HTTP ${r.status}`); return r.json(); })
     .then((data) => {
       state.data = data;

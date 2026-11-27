@@ -67,9 +67,6 @@ Items pulled directly from my own bookmarks (Amazon picks will be added here as 
 | [Pinecil V2 Smart Mini Soldering Iron](https://pine64.com/product/pinecil-smart-mini-portable-soldering-iron/) | ~$26 | **Version:** V2 (USB-C / RISC-V)<br>**Tip:** Standard ST-B2 tip | Open-source portable USB-C soldering iron |
 | [YubiKey Security Key C NFC (by Yubico)](https://www.yubico.com/product/security-key-c-nfc-by-yubico-black/) | ~$29 | **Connector:** USB-C + NFC<br>**Color:** Black | Hardware 2FA / passkey security key |
 | [Plugable USB-C Voltage & Amperage Power Meter](https://plugable.com/products/usbc-vameter3) | ~$30 | **Model:** `USBC-VAMETER3` (USB-C inline tester, up to 240W) | Measures live voltage/wattage for chargers and hardware projects |
-| [ARCTIC P12 PWM PST (5-Pack)](https://www.arctic.de/us/P12-PWM-PST/ACFAN00137A) | ~$28–$31 | **Size:** 120mm (5-Pack Value Pack)<br>**Connector:** 4-pin PWM PST<br>**Color:** Black | Matches SilverStone cases & ARCTIC fan setup |
-| [Razer Gigantus V2 Desk Mat (XXL)](https://www.razer.com/gaming-mouse-mats/razer-gigantus-v2) | ~$30 | **Size:** XXL (940 × 410 mm)<br>**Color:** Black | Soft micro-weave desk mat matching Razer accessories |
-| [Sipeed NanoKVM Lite](https://www.amazon.com/s?k=Sipeed+NanoKVM+Lite) | ~$25–$40 | **Edition:** Lite | Tiny open-source RISC-V IP-KVM for headless homelab boxes |
 | [Seeed Studio SenseCAP Card Tracker T1000-E](https://www.seeedstudio.com/SenseCAP-Card-Tracker-T1000-E-for-Meshtastic-p-5913.html) | ~$40–$45 | **Frequency:** US 915 MHz<br>**Firmware:** Meshtastic pre-flashed | Pocket-sized off-grid open-source LoRa mesh radio |
 | [RTL-SDR Blog V4 Dongle](https://www.rtl-sdr.com/buy-rtl-sdr-dvb-t-dongles/) | ~$40–$45 | **Option:** V4 Dongle Only (SMA connector — keeps it under $50) | Software-defined radio USB receiver for RF tinkering |
 
@@ -77,7 +74,6 @@ Items pulled directly from my own bookmarks (Amazon picks will be added here as 
 
 | Item | Approx. Price | Option / Spec to Pick | Notes |
 | :--- | :--- | :--- | :--- |
-| [Wurkkos FC11C USB-C Flashlight](https://wurkkos.com/products/wurkkos-fc11c-nichia-519a-buck-circuit-flashlight) | ~$24–$30 | **LED:** Nichia 519A 4000K (or 5000K)<br>**Body:** Black<br>**Bundle:** With 18650 battery included | Compact, high-CRI USB-C EDC flashlight |
 | [iFixit Essential Electronics Toolkit](https://www.ifixit.com/products/essential-electronics-toolkit) | ~$30 | **Kit:** Standard 16-bit kit | Compact electronics repair kit (driver, pry tools, tweezers) |
 | [iFixit Mako Driver Kit (64-Bit)](https://www.ifixit.com/products/mako-driver-kit-64-precision-bits) | ~$35–$40 | **Kit:** 64-bit precision driver set | Comprehensive precision screwdriver bit set |
 | [Knipex Cobra XS Water Pump Pliers](https://www.knipex-tools.com/products/pipe-wrenches-and-water-pump-pliers/knipex-cobra-water-pump-pliers/cobra-xs/8700100) | ~$32–$35 | **Model:** `87 00 100` (4-inch / 100mm, bare steel) | Pocket-sized German-made locking grip pliers |
@@ -86,7 +82,6 @@ Items pulled directly from my own bookmarks (Amazon picks will be added here as 
 
 | Item | Approx. Price | Option / Spec to Pick | Notes |
 | :--- | :--- | :--- | :--- |
-| [Franklin Barbecue: A Meat-Smoking Manifesto](https://www.amazon.com/Franklin-Barbecue-Meat-Smoking-Manifesto-Cookbook/dp/1607747200) | ~$22–$33 | **Format:** Hardcover | Classic beginner-to-pro brisket & meat-smoking guide |
 | [ThermoWorks ThermoPop 2](https://www.thermoworks.com/products/thermopop-2) | ~$35 | **Color:** Black<br>**Spec:** Waterproof 2–3s instant-read thermometer | Accurate instant-read probe for brisket & meat smoking |
 | [Victorinox Fibrox 6" Curved Boning Knife](https://www.victorinox.com/en-US/Products/Cutlery/Chef%27s-Knives/Fibrox-Pro-6-inch-Curved-Boning-Knife/p/5.6603.15) | ~$25–$38 | **Blade:** 6-inch curved semi-stiff (`5.6603.15`)<br>**Handle:** Black Fibrox | Pitmaster staple for trimming briskets & pork shoulders |
 | [Ichiran Take-Home Tonkotsu Ramen Kit](https://shop.ichiranusa.com/products/official-ichiran-take-home-ramen-kit) | ~$29 | **Pack:** 3-serving box (or 5-pack imported)<br>**Style:** Hakata Straight Noodles + Red Dry Sauce | Authentic Fukuoka-style tonkotsu ramen at home |
@@ -96,9 +91,7 @@ Items pulled directly from my own bookmarks (Amazon picks will be added here as 
 
 | Item | Approx. Price | Option / Spec to Pick | Notes |
 | :--- | :--- | :--- | :--- |
-| [Bandai Figure-rise Standard Dragon Ball Model Kit](https://www.bigbadtoystore.com/Search?SearchText=Figure-rise+Standard+Dragon+Ball) | ~$28–$35 | **Character:** Goku, Vegeta, Trunks, or Cell<br>**Line:** Figure-rise Standard | Buildable Dragon Ball poseable figure kit |
 | [Destiny: The Official Cookbook (Hardcover)](https://www.amazon.com/s?k=Destiny+The+Official+Cookbook+Hardcover) | ~$23–$35 | **Format:** Hardcover | Destiny 2 cookbook — includes Cayde-6's Spicy Ramen recipe |
-| [Nintendo Metroid amiibo](https://www.amazon.com/s?k=Nintendo+Metroid+Samus+amiibo) | ~$20–$30 | **Character:** Samus (Metroid Dread or Metroid Prime 4) | Collectible Metroid desk figure |
 
 ### Sleep, Comfort & Everyday Wear
 
