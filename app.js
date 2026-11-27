@@ -7,7 +7,7 @@ const THEMES = {
 
 const STORAGE_KEY = "ubermetroid_wishlist_xmas_accent";
 const TAB_NOTES = {
-  sizing: "5'11\", 215 lbs — Large waist / bottoms; XL Mack Weldon / clean no-pocket tees.",
+  sizing: "5'11\", 215 lbs — Large (L) tops & Large (L) bottoms (clean no-pocket tees).",
   prefs: "AI-connectable robots/ESP32/Pi, 8BitDo, Mack Weldon, ARCTIC, 2024 WRX TR.",
   cards: "Any amount helps toward Mack Weldon, AI/robot hardware, BBQ, or Steam.",
 };

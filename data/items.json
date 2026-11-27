@@ -4,7 +4,7 @@
       { "key": "height", "val": "5'11\"" },
       { "key": "weight", "val": "215 lbs" },
       { "key": "waist / bottoms", "val": "Large (L)" },
-      { "key": "tops (standard)", "val": "XL — Mack Weldon / clean no-pocket tees" },
+      { "key": "tops", "val": "Large (L) — Mack Weldon / clean no-pocket tees" },
       { "key": "wardrobe", "val": "Mack Weldon elevated basics (no Carhartt, no chest pockets)" }
     ],
     "prefs": [
@@ -607,7 +607,7 @@
       "category": "wear",
       "categoryLabel": "Wear & Sleep",
       "specs": [
-        { "label": "Size", "value": "XL (5'11\" / 215 lbs, no chest pocket)" },
+        { "label": "Size", "value": "Large (L) (5'11\" / 215 lbs, no chest pocket)" },
         { "label": "Color", "value": "Black, Charcoal, or True Navy" }
       ],
       "note": "Elevated, tailored pima cotton tee — no chest pocket."

@@ -12,7 +12,7 @@ Welcome! This list separates **my direct wishlist picks** from **suggested gift 
 | :--- | :--- |
 | **Height / Weight** | 5'11", 215 lbs |
 | **Waist / Bottoms / Loungewear** | **Large (L)** |
-| **Shirts / Tops** | **XL** — Mack Weldon / clean no-pocket tees *(no Carhartt, no chest pockets)* |
+| **Shirts / Tops** | **Large (L)** — Mack Weldon / clean no-pocket tees *(no Carhartt, no chest pockets)* |
 | **Colors** | Black, charcoal, dark grey, dark olive/green, earth tones |
 | **AI & Robotics** | Hackable ESP32, Pi, voice/vision AI & programmable desk robots |
 | **PC / Compute Setup** | **ARCTIC fans (not Noctua)**, SilverStone cases, Razer accessories, GPU compute |
@@ -104,7 +104,7 @@ Items pulled directly from my own bookmarks (Amazon picks will be added here as 
 
 | Item | Approx. Price | Option / Spec to Pick | Notes |
 | :--- | :--- | :--- | :--- |
-| [Mack Weldon Pima Crew Neck T-Shirt](https://mackweldon.com/products/pima-crew-neck-t-shirt) | $48 | **Size:** XL *(5'11" / 215 lbs, no chest pocket)*<br>**Color:** Black, Charcoal, or True Navy | Elevated, tailored pima cotton tee — no chest pocket |
+| [Mack Weldon Pima Crew Neck T-Shirt](https://mackweldon.com/products/pima-crew-neck-t-shirt) | $48 | **Size:** Large (L) *(5'11" / 215 lbs, no chest pocket)*<br>**Color:** Black, Charcoal, or True Navy | Elevated, tailored pima cotton tee — no chest pocket |
 | [Manta Sleep Mask (Original)](https://mantasleep.com/products/manta-sleep-mask) | ~$39 | **Model:** Original<br>**Color:** Black, adjustable strap | 100% blackout zero-eye-pressure sleep mask |
 | [Arcade A2 Stretch Belt (Atlas / Cartographer)](https://arcadebelts.com/collections/adventure-stretch-belts) | ~$35–$40 | **Size:** Standard / One Size *(fits up to 40" waist — great for Large waist)*<br>**Color:** Black, Charcoal, or Dark Olive<br>**Buckle:** A2 buckle | Low-profile metal-free stretch everyday belt |
 | [Champion Powerblend Fleece Joggers](https://www.champion.com/products/champion-powerblend-joggers-script-logo-black) | ~$30–$45 | **Size:** Men's Large (L) *(Large waist, 5'11" / 215 lbs)*<br>**Color:** Black or Granite Heather / Charcoal | Comfortable everyday loungewear |
