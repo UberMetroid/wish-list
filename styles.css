@@ -106,16 +106,6 @@ a:hover { text-decoration: underline; }
 .nav-links a { color: var(--muted); font-size: 0.88rem; font-weight: 500; }
 .nav-links a:hover { color: var(--text); text-decoration: none; }
 
-.swatches {
-  display: inline-flex; align-items: center; gap: 7px; padding: 4px 8px;
-  background: var(--surface); border: 1px solid var(--border); border-radius: 999px;
-}
-.swatch {
-  width: 14px; height: 14px; border-radius: 50%; border: 2px solid rgba(255, 255, 255, 0.24);
-  background: var(--sw); cursor: pointer; transition: transform 130ms ease, border-color 130ms ease;
-}
-.swatch:hover, .swatch.active { transform: scale(1.2); border-color: #fff; }
-
 .btn {
   display: inline-flex; align-items: center; justify-content: center; gap: 7px;
   padding: 9px 16px; border-radius: 10px; border: 1px solid var(--border-hi);

@@ -1,18 +1,11 @@
-const THEMES = {
-  holly: ["#e5484d", "229, 72, 77", "#ffffff"],
-  pine: ["#2ec27e", "46, 194, 126", "#05110a"],
-  gold: ["#f0b429", "240, 180, 41", "#120d02"],
-  frost: ["#6ad7e1", "106, 215, 225", "#041013"],
-};
-
-const STORAGE_KEY = "ubermetroid_wishlist_xmas_accent";
 const TAB_NOTES = {
   sizing: "5'11\", 215 lbs — Large (L) tops & Large (L) bottoms (clean no-pocket tees).",
   prefs: "AI-connectable robots/ESP32/Pi, 8BitDo, Mack Weldon, ARCTIC, 2024 WRX TR.",
   cards: "Any amount helps toward Mack Weldon, AI/robot hardware, BBQ, or Steam.",
 };
 
-const state = { data: null, tier: "u50", cat: "all", query: "", tab: "sizing" };
+const state = { data: null, tier: "u50", sort: "random", source: "all", cat: "all", query: "", tab: "sizing", order: new Map() };
+window.WISHLIST_STATE = state;
 
 function el(tag, className, text) {
   const node = document.createElement(tag);
@@ -25,18 +18,31 @@ function safeUrl(u) {
   return typeof u === "string" && u.startsWith("https://") ? u : "#";
 }
 
-function applyTheme(name) {
-  const key = THEMES[name] ? name : "holly";
-  const [hex, rgb, ink] = THEMES[key];
-  document.documentElement.style.setProperty("--primary", hex);
-  document.documentElement.style.setProperty("--primary-rgb", rgb);
-  document.documentElement.style.setProperty("--primary-ink", ink);
-  for (const btn of document.querySelectorAll(".swatch")) {
-    const active = btn.dataset.theme === key;
-    btn.classList.toggle("active", active);
-    btn.setAttribute("aria-pressed", String(active));
+function shuffleOrder(items) {
+  const ids = items.map((i) => i.id);
+  for (let i = ids.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [ids[i], ids[j]] = [ids[j], ids[i]];
   }
-  try { localStorage.setItem(STORAGE_KEY, key); } catch (e) { void e; }
+  state.order = new Map(ids.map((id, idx) => [id, idx]));
+}
+
+function priceValue(str) {
+  const m = String(str || "").match(/[\d,]+(?:\.\d+)?/);
+  return m ? parseFloat(m[0].replace(/,/g, "")) : null;
+}
+
+function sortItems(list, mode) {
+  if (mode === "random") {
+    return list.slice().sort((a, b) => (state.order.get(a.id) ?? 9999) - (state.order.get(b.id) ?? 9999));
+  }
+  return list.slice().sort((a, b) => {
+    const pa = priceValue(a.price), pb = priceValue(b.price);
+    if (pa === null && pb === null) return 0;
+    if (pa === null) return 1;
+    if (pb === null) return -1;
+    return mode === "asc" ? pa - pb : pb - pa;
+  });
 }
 
 function flashCopied(btn, resetLabel) {
@@ -77,9 +83,15 @@ function renderProfileTab(tabKey) {
   }
 }
 
-function matchesIdeaFilter(item) {
-  if (state.tier === "u50" && item.tier === "stretch") return false;
-  if (state.tier !== "u50" && item.tier !== state.tier) return false;
+function matchesTier(item, tier) {
+  if (tier === "all") return true;
+  if (tier === "u50") return item.tier !== "stretch";
+  return item.tier === tier;
+}
+
+function matchesFilter(item) {
+  if (!matchesTier(item, state.tier)) return false;
+  if (state.source !== "all" && item.source !== state.source) return false;
   if (state.cat !== "all" && item.category !== state.cat) return false;
   if (!state.query) return true;
   const haystack = [item.name, item.note, item.categoryLabel, item.price, ...item.specs.map((s) => `${s.label} ${s.value}`)].join(" ").toLowerCase();
@@ -123,54 +135,34 @@ function buildGiftCard(item) {
     card.appendChild(media);
   }
   card.append(top, el("h3", "card-title", item.name), el("p", "card-note", item.note), box, actions);
+  if (window.LOCAL_CURATION) window.LOCAL_CURATION.attachControls(card, item, refreshAll);
   return card;
 }
 
-function renderMyPicks() {
-  const grid = document.getElementById("mine-grid");
-  const count = document.getElementById("mine-count");
-  if (!grid || !state.data) return;
-  const mine = state.data.items.filter((i) => i.source === "mine");
-  grid.replaceChildren(...mine.map(buildGiftCard));
-  if (count) count.textContent = `${mine.length} direct picks`;
+function refreshAll() {
+  if (!state.data) return;
+  const items = state.data.items;
+  for (const it of items) {
+    if (!state.order.has(it.id)) state.order.set(it.id, state.order.size);
+  }
+  const statU50 = document.getElementById("stat-u50");
+  const statTotal = document.getElementById("stat-total");
+  if (statU50) statU50.textContent = String(items.filter((i) => i.tier !== "stretch").length);
+  if (statTotal) statTotal.textContent = String(items.length);
+  renderList();
 }
+window.WISHLIST_REFRESH = refreshAll;
 
-function renderIdeas() {
+function renderList() {
   const grid = document.getElementById("gift-grid");
   const empty = document.getElementById("empty-state");
   const count = document.getElementById("gift-count");
   if (!grid || !state.data) return;
-  const ideas = state.data.items.filter((i) => i.source !== "mine");
-  const filtered = ideas.filter(matchesIdeaFilter);
+  const items = state.data.items;
+  const filtered = sortItems(items.filter(matchesFilter), state.sort);
   grid.replaceChildren(...filtered.map(buildGiftCard));
   if (empty) empty.hidden = filtered.length > 0;
-  if (count) count.textContent = `${filtered.length} of ${ideas.length} ideas shown`;
-}
-
-function renderBigTicket() {
-  const grid = document.getElementById("big-ticket-grid");
-  const btTitle = document.getElementById("bt-title");
-  if (!grid || !state.data) return;
-  let total = 0;
-  const groups = state.data.bigTicket.map((grp) => {
-    total += grp.items.length;
-    const card = el("div", "bt-group");
-    card.appendChild(el("h3", "", grp.title));
-    const ul = el("ul", "bt-list");
-    for (const item of grp.items) {
-      const li = el("li", "bt-item");
-      const left = el("div");
-      const a = el("a", "", item.name);
-      Object.assign(a, { href: safeUrl(item.url), target: "_blank", rel: "noopener noreferrer" });
-      left.append(a, el("span", "bt-note", item.note));
-      li.append(left, el("span", "bt-price", item.price));
-      ul.appendChild(li);
-    }
-    card.appendChild(ul);
-    return card;
-  });
-  if (btTitle) btTitle.textContent = `Long-Term / Big-Ticket Wishlist (${total} items)`;
-  grid.replaceChildren(...groups);
+  if (count) count.textContent = `${filtered.length} of ${items.length} items shown`;
 }
 
 function syncButtonGroup(selector, activeVal, attr) {
@@ -182,7 +174,6 @@ function syncButtonGroup(selector, activeVal, attr) {
 }
 
 function wireControls() {
-  for (const btn of document.querySelectorAll(".swatch")) btn.addEventListener("click", () => applyTheme(btn.dataset.theme));
   for (const tab of document.querySelectorAll(".term-tab")) tab.addEventListener("click", () => renderProfileTab(tab.dataset.tab));
   const copyProfile = document.getElementById("copy-profile-btn");
   if (copyProfile) {
@@ -192,42 +183,48 @@ function wireControls() {
     });
   }
   for (const btn of document.querySelectorAll("[data-tier]")) {
-    btn.addEventListener("click", () => { state.tier = btn.dataset.tier; syncButtonGroup("[data-tier]", state.tier, "tier"); renderIdeas(); });
+    btn.addEventListener("click", () => { state.tier = btn.dataset.tier; syncButtonGroup("[data-tier]", state.tier, "tier"); renderList(); });
+  }
+  for (const btn of document.querySelectorAll("[data-sort]")) {
+    btn.addEventListener("click", () => {
+      state.sort = btn.dataset.sort;
+      if (state.sort === "random" && state.data) shuffleOrder(state.data.items);
+      syncButtonGroup("[data-sort]", state.sort, "sort");
+      renderList();
+    });
+  }
+  for (const btn of document.querySelectorAll("[data-source]")) {
+    btn.addEventListener("click", () => { state.source = btn.dataset.source; syncButtonGroup("[data-source]", state.source, "source"); renderList(); });
   }
   for (const btn of document.querySelectorAll("[data-cat]")) {
-    btn.addEventListener("click", () => { state.cat = btn.dataset.cat; syncButtonGroup("[data-cat]", state.cat, "cat"); renderIdeas(); });
+    btn.addEventListener("click", () => { state.cat = btn.dataset.cat; syncButtonGroup("[data-cat]", state.cat, "cat"); renderList(); });
   }
   const search = document.getElementById("gift-search");
-  if (search) search.addEventListener("input", () => { state.query = search.value.trim().toLowerCase(); renderIdeas(); });
+  if (search) search.addEventListener("input", () => { state.query = search.value.trim().toLowerCase(); renderList(); });
   const reset = document.getElementById("reset-filters-btn");
   if (reset) {
     reset.addEventListener("click", () => {
-      state.tier = "u50"; state.cat = "all"; state.query = "";
+      state.tier = "u50"; state.sort = "random"; state.source = "all"; state.cat = "all"; state.query = "";
       if (search) search.value = "";
+      if (state.data) shuffleOrder(state.data.items);
       syncButtonGroup("[data-tier]", "u50", "tier");
+      syncButtonGroup("[data-sort]", "random", "sort");
+      syncButtonGroup("[data-source]", "all", "source");
       syncButtonGroup("[data-cat]", "all", "cat");
-      renderIdeas();
+      renderList();
     });
   }
 }
 
 document.addEventListener("DOMContentLoaded", () => {
-  try { applyTheme(localStorage.getItem(STORAGE_KEY) || "holly"); } catch (e) { applyTheme("holly"); }
   wireControls();
   fetch("data/items.json", { cache: "no-cache" })
     .then((r) => { if (!r.ok) throw new Error(`HTTP ${r.status}`); return r.json(); })
     .then((data) => {
       state.data = data;
-      const mine = data.items.filter((i) => i.source === "mine");
-      const ideas = data.items.filter((i) => i.source !== "mine");
-      const statMine = document.getElementById("stat-mine");
-      const statIdeas = document.getElementById("stat-ideas");
-      if (statMine) statMine.textContent = String(mine.length);
-      if (statIdeas) statIdeas.textContent = String(ideas.length);
+      shuffleOrder(data.items);
       renderProfileTab("sizing");
-      renderMyPicks();
-      renderIdeas();
-      renderBigTicket();
+      refreshAll();
     })
     .catch(() => { const c = document.getElementById("gift-count"); if (c) c.textContent = "Failed to load items.json"; });
 });
