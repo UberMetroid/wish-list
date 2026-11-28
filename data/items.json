@@ -1,25 +1,70 @@
 {
   "profile": {
     "sizing": [
-      { "key": "height", "val": "5'11\"" },
-      { "key": "weight", "val": "215 lbs" },
-      { "key": "waist / bottoms", "val": "Large (L)" },
-      { "key": "tops", "val": "Large (L) — Mack Weldon / clean no-pocket tees" },
-      { "key": "wardrobe", "val": "Mack Weldon elevated basics (no Carhartt, no chest pockets)" }
+      {
+        "key": "height",
+        "val": "5'11\""
+      },
+      {
+        "key": "weight",
+        "val": "215 lbs"
+      },
+      {
+        "key": "waist / bottoms",
+        "val": "Large (L)"
+      },
+      {
+        "key": "tops",
+        "val": "Large (L) — Mack Weldon / clean no-pocket tees"
+      },
+      {
+        "key": "wardrobe",
+        "val": "Mack Weldon elevated basics (no Carhartt, no chest pockets)"
+      }
     ],
     "prefs": [
-      { "key": "colors", "val": "Black, charcoal, dark grey, olive, earth tones" },
-      { "key": "ai / robots", "val": "Hackable ESP32, Pi, voice/vision AI & programmable desk robots" },
-      { "key": "pc / build", "val": "ARCTIC fans (not Noctua), SilverStone cases, Razer gear, GPU compute" },
-      { "key": "car / gym", "val": "2024 Subaru WRX TR · Kettlebells & barbells" },
-      { "key": "gaming / 8bitdo", "val": "8BitDo controllers & numpads · Metroid, Chrono Trigger, Destiny 2, DB" },
-      { "key": "charging / rf", "val": "USB-C (PD / 240W) · US 120V · 915 MHz LoRa" }
+      {
+        "key": "colors",
+        "val": "Black, charcoal, dark grey, olive, earth tones"
+      },
+      {
+        "key": "ai / robots",
+        "val": "Hackable ESP32, Pi, voice/vision AI & programmable desk robots"
+      },
+      {
+        "key": "pc / build",
+        "val": "ARCTIC fans (not Noctua), SilverStone cases, Razer gear, GPU compute"
+      },
+      {
+        "key": "car / gym",
+        "val": "2024 Subaru WRX TR · Kettlebells & barbells"
+      },
+      {
+        "key": "gaming / 8bitdo",
+        "val": "8BitDo controllers & numpads · Metroid, Chrono Trigger, Destiny 2, DB"
+      },
+      {
+        "key": "charging / rf",
+        "val": "USB-C (PD / 240W) · US 120V · 915 MHz LoRa"
+      }
     ],
     "cards": [
-      { "key": "apparel", "val": "Mack Weldon (elevated basics)" },
-      { "key": "ai & robots", "val": "M5Stack, Seeed Studio, Adafruit, Pine64" },
-      { "key": "tech / parts", "val": "Micro Center, iFixit, Crowd Supply" },
-      { "key": "general / gaming", "val": "Amazon (any amount), Steam" }
+      {
+        "key": "apparel",
+        "val": "Mack Weldon (elevated basics)"
+      },
+      {
+        "key": "ai & robots",
+        "val": "M5Stack, Seeed Studio, Adafruit, Pine64"
+      },
+      {
+        "key": "tech / parts",
+        "val": "Micro Center, iFixit, Crowd Supply"
+      },
+      {
+        "key": "general / gaming",
+        "val": "Amazon (any amount), Steam"
+      }
     ]
   },
   "items": [
@@ -33,11 +78,21 @@
       "category": "wear",
       "categoryLabel": "Wear & Sleep",
       "specs": [
-        { "label": "Size", "value": "Large (L)" },
-        { "label": "Style", "value": "18-Hour Jersey (~$28–$30) or AIRKNITx (~$34)" },
-        { "label": "Color", "value": "Black, Charcoal, or Dark Olive / Navy" }
+        {
+          "label": "Size",
+          "value": "Large (L)"
+        },
+        {
+          "label": "Style",
+          "value": "18-Hour Jersey (~$28–$30) or AIRKNITx (~$34)"
+        },
+        {
+          "label": "Color",
+          "value": "Black, Charcoal, or Dark Olive / Navy"
+        }
       ],
-      "note": "Everyday comfort trunks."
+      "note": "Everyday comfort trunks.",
+      "image": "https://cdn.shopify.com/s/files/1/0078/6825/2273/files/BA_MackWeldon_05_Look_0885.jpg?v=1789593091"
     },
     {
       "id": "ten-thousand-interval",
@@ -49,12 +104,25 @@
       "category": "wear",
       "categoryLabel": "Wear & Sleep",
       "specs": [
-        { "label": "Inseam", "value": "7-inch" },
-        { "label": "Color", "value": "Black Camo" },
-        { "label": "Size", "value": "Large (L)" },
-        { "label": "Liner", "value": "Lined" }
+        {
+          "label": "Inseam",
+          "value": "7-inch"
+        },
+        {
+          "label": "Color",
+          "value": "Black Camo"
+        },
+        {
+          "label": "Size",
+          "value": "Large (L)"
+        },
+        {
+          "label": "Liner",
+          "value": "Lined"
+        }
       ],
-      "note": "Performance training shorts (exact variant pre-selected in link)."
+      "note": "Performance training shorts (exact variant pre-selected in link).",
+      "image": "https://www.tenthousand.cc/cdn/shop/files/IntervalShort_7in_Black_Front_84731_PDP_v03_91424cc5-23fe-46b7-9f07-a919291e6739.jpg?crop=center&height=480&v=1760294305&width=480"
     },
     {
       "id": "boss-fight-chrono-trigger",
@@ -66,9 +134,13 @@
       "category": "fandom",
       "categoryLabel": "8BitDo & Gaming",
       "specs": [
-        { "label": "Format", "value": "Paperback (Vol. 2 by Michael P. Williams)" }
+        {
+          "label": "Format",
+          "value": "Paperback (Vol. 2 by Michael P. Williams)"
+        }
       ],
-      "note": "Deep-dive book on Chrono Trigger's design & translation."
+      "note": "Deep-dive book on Chrono Trigger's design & translation.",
+      "image": "https://bossfightbooks.com/cdn/shop/files/BFB_Covers_with_Color_Background_47.png?v=1739581315"
     },
     {
       "id": "valve-steam-controller",
@@ -80,10 +152,17 @@
       "category": "fandom",
       "categoryLabel": "8BitDo & Gaming",
       "specs": [
-        { "label": "Model", "value": "Steam Controller (Official Valve Store)" },
-        { "label": "Note", "value": "Steam gift cards also go straight toward this" }
+        {
+          "label": "Model",
+          "value": "Steam Controller (Official Valve Store)"
+        },
+        {
+          "label": "Note",
+          "value": "Steam gift cards also go straight toward this"
+        }
       ],
-      "note": "Valve's second-gen Steam Controller for PC / Linux gaming."
+      "note": "Valve's second-gen Steam Controller for PC / Linux gaming.",
+      "image": "https://clan.akamai.steamstatic.com/images/45479024/f32de91a43a351c831d1fad012ce22fad0889470.jpg"
     },
     {
       "id": "m5stack-atom-echo",
@@ -95,9 +174,13 @@
       "category": "tech",
       "categoryLabel": "AI, Robots & Tech",
       "specs": [
-        { "label": "Edition", "value": "Standard ESP32 Smart Speaker Dev Kit (USB-C, mic + speaker + RGB LED)" }
+        {
+          "label": "Edition",
+          "value": "Standard ESP32 Smart Speaker Dev Kit (USB-C, mic + speaker + RGB LED)"
+        }
       ],
-      "note": "Pocket Wi-Fi voice endpoint for local LLM / Home Assistant AI."
+      "note": "Pocket Wi-Fi voice endpoint for local LLM / Home Assistant AI.",
+      "image": "https://shop.m5stack.com/cdn/shop/files/1_da8f77ce-1545-4a44-99c5-e82fd385cdc4_1200x1200.webp?v=1775210554"
     },
     {
       "id": "xiao-esp32s3-sense",
@@ -109,9 +192,13 @@
       "category": "tech",
       "categoryLabel": "AI, Robots & Tech",
       "specs": [
-        { "label": "Spec", "value": "Pre-soldered w/ OV2640 Camera + Digital Mic" }
+        {
+          "label": "Spec",
+          "value": "Pre-soldered w/ OV2640 Camera + Digital Mic"
+        }
       ],
-      "note": "Tiny vision & voice AI edge node for robots and sensors."
+      "note": "Tiny vision & voice AI edge node for robots and sensors.",
+      "image": "https://mm.digikey.com/Volume0/opasdata/d220001/derivates/1/002/138/951/MFG_113991115_sml(200x200).jpg"
     },
     {
       "id": "waveshare-bus-servo-driver",
@@ -123,9 +210,13 @@
       "category": "tech",
       "categoryLabel": "AI, Robots & Tech",
       "specs": [
-        { "label": "Spec", "value": "ESP32 Wi-Fi/USB driver for ST/SC serial bus servos" }
+        {
+          "label": "Spec",
+          "value": "ESP32 Wi-Fi/USB driver for ST/SC serial bus servos"
+        }
       ],
-      "note": "Control multi-axis AI desk arms, pan-tilt heads & custom robots."
+      "note": "Control multi-axis AI desk arms, pan-tilt heads & custom robots.",
+      "image": "https://www.waveshare.com/media/catalog/product/cache/1/image/800x800/9df78eab33525d08d6e5fb8d27136e95/s/e/servo-driver-with-esp32-1.jpg"
     },
     {
       "id": "rpi-zero-2-w",
@@ -137,9 +228,13 @@
       "category": "tech",
       "categoryLabel": "AI, Robots & Tech",
       "specs": [
-        { "label": "Spec", "value": "Standard board (quad-core ARM, Wi-Fi/BLE)" }
+        {
+          "label": "Spec",
+          "value": "Standard board (quad-core ARM, Wi-Fi/BLE)"
+        }
       ],
-      "note": "Compact Linux brain for physical AI & robot builds."
+      "note": "Compact Linux brain for physical AI & robot builds.",
+      "image": "https://www.adafruit.com/images/480x360/5291-00.jpg"
     },
     {
       "id": "mission-darkness-faraday",
@@ -151,11 +246,21 @@
       "category": "tech",
       "categoryLabel": "AI, Robots & Tech",
       "specs": [
-        { "label": "Style", "value": "Non-Window" },
-        { "label": "Size", "value": "Phone Size" },
-        { "label": "Color", "value": "Black" }
+        {
+          "label": "Style",
+          "value": "Non-Window"
+        },
+        {
+          "label": "Size",
+          "value": "Phone Size"
+        },
+        {
+          "label": "Color",
+          "value": "Black"
+        }
       ],
-      "note": "Signal-blocking privacy pouch."
+      "note": "Signal-blocking privacy pouch.",
+      "image": "https://cdn.shopify.com/s/files/1/1018/3105/files/MOS-S-NW-Front.png?v=1727470600"
     },
     {
       "id": "anker-240w-cable",
@@ -167,11 +272,21 @@
       "category": "tech",
       "categoryLabel": "AI, Robots & Tech",
       "specs": [
-        { "label": "Length", "value": "6 ft" },
-        { "label": "Color", "value": "Black" },
-        { "label": "Type", "value": "USB-C to USB-C (240W)" }
+        {
+          "label": "Length",
+          "value": "6 ft"
+        },
+        {
+          "label": "Color",
+          "value": "Black"
+        },
+        {
+          "label": "Type",
+          "value": "USB-C to USB-C (240W)"
+        }
       ],
-      "note": "High-wattage braided charging cables."
+      "note": "High-wattage braided charging cables.",
+      "image": "https://cdn.shopify.com/s/files/1/0493/9834/9974/files/SKU-06-3ft_Black.png?v=1768185584"
     },
     {
       "id": "meat-church-holy-cow",
@@ -183,10 +298,17 @@
       "category": "food",
       "categoryLabel": "BBQ & Ramen",
       "specs": [
-        { "label": "Size", "value": "12 oz shaker" },
-        { "label": "Flavor", "value": "Holy Cow (or Holy Gospel)" }
+        {
+          "label": "Size",
+          "value": "12 oz shaker"
+        },
+        {
+          "label": "Flavor",
+          "value": "Holy Cow (or Holy Gospel)"
+        }
       ],
-      "note": "Texas-style brisket & beef smoking rub."
+      "note": "Texas-style brisket & beef smoking rub.",
+      "image": "https://www.meatchurch.com/cdn/shop/files/Holy_Cow_1200x1200.jpg?v=1751389883"
     },
     {
       "id": "pink-butcher-paper",
@@ -198,10 +320,17 @@
       "category": "food",
       "categoryLabel": "BBQ & Ramen",
       "specs": [
-        { "label": "Width", "value": "18-inch roll" },
-        { "label": "Type", "value": "Food-grade unwaxed pink paper" }
+        {
+          "label": "Width",
+          "value": "18-inch roll"
+        },
+        {
+          "label": "Type",
+          "value": "Food-grade unwaxed pink paper"
+        }
       ],
-      "note": "Essential Texas-crutch wrap for brisket smoking."
+      "note": "Essential Texas-crutch wrap for brisket smoking.",
+      "image": "https://shop.franklinbbq.com/cdn/shop/products/butcherpapernew1_1200x1200.jpg?v=1638897232"
     },
     {
       "id": "lodge-cast-iron-10",
@@ -213,9 +342,13 @@
       "category": "food",
       "categoryLabel": "BBQ & Ramen",
       "specs": [
-        { "label": "Size", "value": "10.25-inch (Classic)" }
+        {
+          "label": "Size",
+          "value": "10.25-inch (Classic)"
+        }
       ],
-      "note": "Versatile skillet for searing steaks, smash burgers & ramen toppings."
+      "note": "Versatile skillet for searing steaks, smash burgers & ramen toppings.",
+      "image": "https://www.lodgecastiron.com/cdn/shop/files/L14SK3_L.jpg?v=1742328297"
     },
     {
       "id": "bbq-smoking-gloves",
@@ -227,10 +360,17 @@
       "category": "food",
       "categoryLabel": "BBQ & Ramen",
       "specs": [
-        { "label": "Size", "value": "Large / XL" },
-        { "label": "Style", "value": "Black nitrile shells + reusable cotton liners" }
+        {
+          "label": "Size",
+          "value": "Large / XL"
+        },
+        {
+          "label": "Style",
+          "value": "Black nitrile shells + reusable cotton liners"
+        }
       ],
-      "note": "For handling hot briskets and pulled pork right off the smoker."
+      "note": "For handling hot briskets and pulled pork right off the smoker.",
+      "image": "https://images.thdstatic.com/productImages/e1d4d3e6-38a9-4d75-8273-a2a60e1ec8ef/svn/oklahoma-joe-s-grilling-gloves-3339484r06-64_600.jpg"
     },
     {
       "id": "momofuku-chili-crunch",
@@ -242,10 +382,17 @@
       "category": "food",
       "categoryLabel": "BBQ & Ramen",
       "specs": [
-        { "label": "Flavor", "value": "Original (or Extra Spicy)" },
-        { "label": "Size", "value": "5.3 oz jar" }
+        {
+          "label": "Flavor",
+          "value": "Original (or Extra Spicy)"
+        },
+        {
+          "label": "Size",
+          "value": "5.3 oz jar"
+        }
       ],
-      "note": "Crispy chili oil condiment — killer upgrade for ramen bowls."
+      "note": "Crispy chili oil condiment — killer upgrade for ramen bowls.",
+      "image": "https://shop.momofuku.com/cdn/shop/files/2025-06-20_CC-Family_06_1024x1024.png?v=1771971000"
     },
     {
       "id": "sonax-alcantara",
@@ -257,9 +404,13 @@
       "category": "auto-gym",
       "categoryLabel": "WRX & Gym",
       "specs": [
-        { "label": "Size", "value": "250 ml" }
+        {
+          "label": "Size",
+          "value": "250 ml"
+        }
       ],
-      "note": "Safe foam cleaner for 2024 Subaru WRX TR Recaro Alcantara seats."
+      "note": "Safe foam cleaner for 2024 Subaru WRX TR Recaro Alcantara seats.",
+      "image": "https://cdn11.bigcommerce.com/s-ndtdat03b2/images/stencil/1280x1280/products/11429/22302/SON-206141__45124.1724960402.jpg?c=1"
     },
     {
       "id": "griots-ceramic-speed-shine",
@@ -271,9 +422,13 @@
       "category": "auto-gym",
       "categoryLabel": "WRX & Gym",
       "specs": [
-        { "label": "Size", "value": "22 oz spray bottle" }
+        {
+          "label": "Size",
+          "value": "22 oz spray bottle"
+        }
       ],
-      "note": "SiO2 spray detailer for keeping 2024 WRX TR paint slick."
+      "note": "SiO2 spray detailer for keeping 2024 WRX TR paint slick.",
+      "image": "https://cdn11.bigcommerce.com/s-k4cw9d5dn9/products/271/images/532/10945_lead__92890.1695162325.386.513.jpg?c=1"
     },
     {
       "id": "rag-company-eagle-500",
@@ -285,10 +440,17 @@
       "category": "auto-gym",
       "categoryLabel": "WRX & Gym",
       "specs": [
-        { "label": "Size", "value": "16 × 16 in (4-Pack)" },
-        { "label": "Color", "value": "Black or Grey" }
+        {
+          "label": "Size",
+          "value": "16 × 16 in (4-Pack)"
+        },
+        {
+          "label": "Color",
+          "value": "Black or Grey"
+        }
       ],
-      "note": "Plush edgeless microfiber towels for safe WRX paint detailing."
+      "note": "Plush edgeless microfiber towels for safe WRX paint detailing.",
+      "image": "https://theragcompany.com/cdn/shop/products/eagle-edgeless-500-16x16-stack_470c7f73-2bda-4dcd-95d4-7945fc200ade.jpg?crop=center&height=1200&v=1762198062&width=1200"
     },
     {
       "id": "wrx-key-fob-cover",
@@ -300,10 +462,17 @@
       "category": "auto-gym",
       "categoryLabel": "WRX & Gym",
       "specs": [
-        { "label": "Fit", "value": "2024 Subaru WRX (4-button smart key)" },
-        { "label": "Color", "value": "Black / Red Stitch (or Carbon / Matte Black)" }
+        {
+          "label": "Fit",
+          "value": "2024 Subaru WRX (4-button smart key)"
+        },
+        {
+          "label": "Color",
+          "value": "Black / Red Stitch (or Carbon / Matte Black)"
+        }
       ],
-      "note": "Protective sleeve/shell for the WRX TR key fob."
+      "note": "Protective sleeve/shell for the WRX TR key fob.",
+      "image": "https://www.rexpeed.net/images/product/product_img/resize/1711963883768.jpg"
     },
     {
       "id": "gymreapers-wrist-wraps",
@@ -315,10 +484,17 @@
       "category": "auto-gym",
       "categoryLabel": "WRX & Gym",
       "specs": [
-        { "label": "Length", "value": "18-inch" },
-        { "label": "Color", "value": "Black / Black" }
+        {
+          "label": "Length",
+          "value": "18-inch"
+        },
+        {
+          "label": "Color",
+          "value": "Black / Black"
+        }
       ],
-      "note": "Wrist support for heavy barbell & kettlebell presses."
+      "note": "Wrist support for heavy barbell & kettlebell presses.",
+      "image": "https://www.gymreapers.com/cdn/shop/files/wrist-wraps-black-main.jpg?v=1702586698&width=2048"
     },
     {
       "id": "friction-labs-chalk",
@@ -330,9 +506,13 @@
       "category": "auto-gym",
       "categoryLabel": "WRX & Gym",
       "specs": [
-        { "label": "Size", "value": "75 ml bottle" }
+        {
+          "label": "Size",
+          "value": "75 ml bottle"
+        }
       ],
-      "note": "Zero-mess grip boost for heavy kettlebell & barbell sessions."
+      "note": "Zero-mess grip boost for heavy kettlebell & barbell sessions.",
+      "image": "https://frictionlabs.com/cdn/shop/files/Sports_All_Gymnastics.png?v=1745861471&width=1200"
     },
     {
       "id": "mack-weldon-silver-socks",
@@ -344,11 +524,21 @@
       "category": "wear",
       "categoryLabel": "Wear & Sleep",
       "specs": [
-        { "label": "Size", "value": "Large (L)" },
-        { "label": "Style", "value": "Crew / Extended Crew" },
-        { "label": "Color", "value": "Black, Charcoal, or Navy" }
+        {
+          "label": "Size",
+          "value": "Large (L)"
+        },
+        {
+          "label": "Style",
+          "value": "Crew / Extended Crew"
+        },
+        {
+          "label": "Color",
+          "value": "Black, Charcoal, or Navy"
+        }
       ],
-      "note": "Anti-odor silver-infused dress/everyday socks."
+      "note": "Anti-odor silver-infused dress/everyday socks.",
+      "image": "https://cdn.shopify.com/s/files/1/0078/6825/2273/files/SILVER_Extended_Crew_Dress_Sock_43a4418b-2f41-42f2-8cf4-133a903446b9.png?v=1762269430"
     },
     {
       "id": "respeaker-lite-kit",
@@ -360,9 +550,13 @@
       "category": "tech",
       "categoryLabel": "AI, Robots & Tech",
       "specs": [
-        { "label": "Kit", "value": "Full Kit (2-Mic Array + XIAO ESP32S3 + Speaker + Enclosure)" }
+        {
+          "label": "Kit",
+          "value": "Full Kit (2-Mic Array + XIAO ESP32S3 + Speaker + Enclosure)"
+        }
       ],
-      "note": "Ready for local LLM / Whisper / ESPHome voice agents."
+      "note": "Ready for local LLM / Whisper / ESPHome voice agents.",
+      "image": "https://mm.digikey.com/Volume0/opasdata/d220001/derivates/1/002/222/572/MFG_110061601_sml(200x200).jpg"
     },
     {
       "id": "m5stack-cardputer",
@@ -374,9 +568,13 @@
       "category": "tech",
       "categoryLabel": "AI, Robots & Tech",
       "specs": [
-        { "label": "Version", "value": "v1.1 / Adv (ESP32-S3, QWERTY, screen, mic, speaker, Grove)" }
+        {
+          "label": "Version",
+          "value": "v1.1 / Adv (ESP32-S3, QWERTY, screen, mic, speaker, Grove)"
+        }
       ],
-      "note": "Credit-card ESP32-S3 computer for AI agent interfaces & tools."
+      "note": "Credit-card ESP32-S3 computer for AI agent interfaces & tools.",
+      "image": "https://shop.m5stack.com/cdn/shop/files/1_ff9086d2-ae2f-44b6-8153-aa879898adbb_1200x1200.webp?v=1697161445"
     },
     {
       "id": "m5stack-bugc2",
@@ -388,9 +586,13 @@
       "category": "tech",
       "categoryLabel": "AI, Robots & Tech",
       "specs": [
-        { "label": "Bundle", "value": "BugC2 Robot Base + M5StickC PLUS2" }
+        {
+          "label": "Bundle",
+          "value": "BugC2 Robot Base + M5StickC PLUS2"
+        }
       ],
-      "note": "Programmable 4-wheel omni robot controllable over Wi-Fi/APIs."
+      "note": "Programmable 4-wheel omni robot controllable over Wi-Fi/APIs.",
+      "image": "https://shop.m5stack.com/cdn/shop/files/1_a1389bca-09a8-4677-96e2-4b06cf9576c8_1200x1200.webp?v=1711697649"
     },
     {
       "id": "pinecil-v2",
@@ -402,10 +604,17 @@
       "category": "tech",
       "categoryLabel": "AI, Robots & Tech",
       "specs": [
-        { "label": "Version", "value": "V2 (USB-C / RISC-V)" },
-        { "label": "Tip", "value": "Standard ST-B2 tip" }
+        {
+          "label": "Version",
+          "value": "V2 (USB-C / RISC-V)"
+        },
+        {
+          "label": "Tip",
+          "value": "Standard ST-B2 tip"
+        }
       ],
-      "note": "Open-source portable USB-C soldering iron."
+      "note": "Open-source portable USB-C soldering iron.",
+      "image": "https://pine64.com/wp-content/uploads/2020/11/Pinecilv2-4.jpg"
     },
     {
       "id": "yubikey-c-nfc",
@@ -417,10 +626,17 @@
       "category": "tech",
       "categoryLabel": "AI, Robots & Tech",
       "specs": [
-        { "label": "Connector", "value": "USB-C + NFC" },
-        { "label": "Color", "value": "Black" }
+        {
+          "label": "Connector",
+          "value": "USB-C + NFC"
+        },
+        {
+          "label": "Color",
+          "value": "Black"
+        }
       ],
-      "note": "Hardware 2FA / passkey security key."
+      "note": "Hardware 2FA / passkey security key.",
+      "image": "https://resources.yubico.com/53ZDUYE6/at/kxfg6htrnhvj5xk69p3tpssn/securitykeycnfc-hero-ns.png?auto=webp&format=png&width=200&height=200"
     },
     {
       "id": "plugable-usbc-meter",
@@ -432,9 +648,13 @@
       "category": "tech",
       "categoryLabel": "AI, Robots & Tech",
       "specs": [
-        { "label": "Model", "value": "USBC-VAMETER3 (inline, up to 240W)" }
+        {
+          "label": "Model",
+          "value": "USBC-VAMETER3 (inline, up to 240W)"
+        }
       ],
-      "note": "Measures live voltage/wattage for chargers and hardware projects."
+      "note": "Measures live voltage/wattage for chargers and hardware projects.",
+      "image": "https://plugable.com/cdn/shop/files/main-max_4c343488-fa9a-441e-bcb0-3d0e08972e47.jpg?v=1782433765"
     },
     {
       "id": "sensecap-t1000-e",
@@ -446,10 +666,17 @@
       "category": "tech",
       "categoryLabel": "AI, Robots & Tech",
       "specs": [
-        { "label": "Frequency", "value": "US 915 MHz" },
-        { "label": "Firmware", "value": "Meshtastic pre-flashed" }
+        {
+          "label": "Frequency",
+          "value": "US 915 MHz"
+        },
+        {
+          "label": "Firmware",
+          "value": "Meshtastic pre-flashed"
+        }
       ],
-      "note": "Pocket-sized off-grid open-source LoRa mesh radio."
+      "note": "Pocket-sized off-grid open-source LoRa mesh radio.",
+      "image": "https://mm.digikey.com/Volume0/opasdata/d220001/derivates/1/002/222/573/MFG_114993369_sml(200x200).jpg"
     },
     {
       "id": "rtl-sdr-v4",
@@ -461,9 +688,13 @@
       "category": "tech",
       "categoryLabel": "AI, Robots & Tech",
       "specs": [
-        { "label": "Option", "value": "V4 Dongle Only (SMA — keeps under $50)" }
+        {
+          "label": "Option",
+          "value": "V4 Dongle Only (SMA — keeps under $50)"
+        }
       ],
-      "note": "Software-defined radio USB receiver for RF tinkering."
+      "note": "Software-defined radio USB receiver for RF tinkering.",
+      "image": "https://www.rtl-sdr.com/wp-content/uploads/2023/03/improvements_v3.jpg"
     },
     {
       "id": "8bitdo-sn30-pro",
@@ -475,10 +706,17 @@
       "category": "fandom",
       "categoryLabel": "8BitDo & Gaming",
       "specs": [
-        { "label": "Edition", "value": "Gray / SNES Edition (or Black)" },
-        { "label": "Model", "value": "Hall Effect Joysticks (USB-C / Bluetooth)" }
+        {
+          "label": "Edition",
+          "value": "Gray / SNES Edition (or Black)"
+        },
+        {
+          "label": "Model",
+          "value": "Hall Effect Joysticks (USB-C / Bluetooth)"
+        }
       ],
-      "note": "Classic SNES layout made for Chrono Trigger & Metroid."
+      "note": "Classic SNES layout made for Chrono Trigger & Metroid.",
+      "image": "https://www.8bitdo.com/images/2018/sn30pro/01-l.jpg?0228"
     },
     {
       "id": "8bitdo-retro-18-numpad",
@@ -490,9 +728,13 @@
       "category": "fandom",
       "categoryLabel": "8BitDo & Gaming",
       "specs": [
-        { "label": "Edition", "value": "N Edition, M Edition, or C64 Edition" }
+        {
+          "label": "Edition",
+          "value": "N Edition, M Edition, or C64 Edition"
+        }
       ],
-      "note": "Wireless hot-swap mechanical numpad + standalone desk calculator."
+      "note": "Wireless hot-swap mechanical numpad + standalone desk calculator.",
+      "image": "https://www.8bitdo.com/images/2024/retro-18-numpad/01-l.jpg"
     },
     {
       "id": "ifixit-essential",
@@ -504,9 +746,13 @@
       "category": "tools",
       "categoryLabel": "Tools & Repair",
       "specs": [
-        { "label": "Kit", "value": "Standard 16-bit kit" }
+        {
+          "label": "Kit",
+          "value": "Standard 16-bit kit"
+        }
       ],
-      "note": "Compact electronics repair kit (driver, pry tools, tweezers)."
+      "note": "Compact electronics repair kit (driver, pry tools, tweezers).",
+      "image": "https://cdn.shopify.com/s/files/1/0045/4092/4007/files/6JwXuUWvBHYYrIRj_c64177b3-3839-4cba-8134-ac16b9d7fa19.jpg?v=1738158384"
     },
     {
       "id": "ifixit-mako",
@@ -518,9 +764,13 @@
       "category": "tools",
       "categoryLabel": "Tools & Repair",
       "specs": [
-        { "label": "Kit", "value": "64-bit precision driver set" }
+        {
+          "label": "Kit",
+          "value": "64-bit precision driver set"
+        }
       ],
-      "note": "Comprehensive precision screwdriver bit set."
+      "note": "Comprehensive precision screwdriver bit set.",
+      "image": "https://cdn.shopify.com/s/files/1/0045/4092/4007/files/WqPHdEQElATwTkhB.jpg?v=1743459037"
     },
     {
       "id": "knipex-cobra-xs",
@@ -532,9 +782,13 @@
       "category": "tools",
       "categoryLabel": "Tools & Repair",
       "specs": [
-        { "label": "Model", "value": "87 00 100 (4-inch / 100mm, bare steel)" }
+        {
+          "label": "Model",
+          "value": "87 00 100 (4-inch / 100mm, bare steel)"
+        }
       ],
-      "note": "Pocket-sized German-made locking grip pliers."
+      "note": "Pocket-sized German-made locking grip pliers.",
+      "image": "https://kctool.com/cdn/shop/files/WR020228_2_With_Shape.jpg?v=1794942264&width=1100"
     },
     {
       "id": "thermoworks-thermopop-2",
@@ -546,10 +800,17 @@
       "category": "food",
       "categoryLabel": "BBQ & Ramen",
       "specs": [
-        { "label": "Color", "value": "Black" },
-        { "label": "Spec", "value": "Waterproof 2–3s instant-read thermometer" }
+        {
+          "label": "Color",
+          "value": "Black"
+        },
+        {
+          "label": "Spec",
+          "value": "Waterproof 2–3s instant-read thermometer"
+        }
       ],
-      "note": "Accurate instant-read probe for brisket & meat smoking."
+      "note": "Accurate instant-read probe for brisket & meat smoking.",
+      "image": "https://www.thermoworks.com/cdn/shop/files/ThermoPop-2-thermopop-2-g01.jpg?v=1762382771"
     },
     {
       "id": "victorinox-fibrox-boning",
@@ -561,10 +822,17 @@
       "category": "food",
       "categoryLabel": "BBQ & Ramen",
       "specs": [
-        { "label": "Blade", "value": "6-inch curved semi-stiff (5.6603.15)" },
-        { "label": "Handle", "value": "Black Fibrox" }
+        {
+          "label": "Blade",
+          "value": "6-inch curved semi-stiff (5.6603.15)"
+        },
+        {
+          "label": "Handle",
+          "value": "Black Fibrox"
+        }
       ],
-      "note": "Pitmaster staple for trimming briskets & pork shoulders."
+      "note": "Pitmaster staple for trimming briskets & pork shoulders.",
+      "image": "https://imageengine.victorinox.com/transform/47ff6e6b-4da2-47c7-b82c-a48d31e00c65/CUT_5-6603-15_S1"
     },
     {
       "id": "ichiran-ramen-kit",
@@ -576,10 +844,17 @@
       "category": "food",
       "categoryLabel": "BBQ & Ramen",
       "specs": [
-        { "label": "Pack", "value": "3-serving box (or 5-pack imported)" },
-        { "label": "Style", "value": "Hakata Straight Noodles + Red Dry Sauce" }
+        {
+          "label": "Pack",
+          "value": "3-serving box (or 5-pack imported)"
+        },
+        {
+          "label": "Style",
+          "value": "Hakata Straight Noodles + Red Dry Sauce"
+        }
       ],
-      "note": "Authentic Fukuoka-style tonkotsu ramen at home."
+      "note": "Authentic Fukuoka-style tonkotsu ramen at home.",
+      "image": "https://shop.ichiranusa.com/cdn/shop/files/Ramenkit3.2024copy.jpg?v=1710278932"
     },
     {
       "id": "japanese-ramen-bowl-set",
@@ -591,11 +866,21 @@
       "category": "food",
       "categoryLabel": "BBQ & Ramen",
       "specs": [
-        { "label": "Size", "value": "Large (34–40 oz deep bowls)" },
-        { "label": "Color", "value": "Matte Black / Dark Glaze" },
-        { "label": "Includes", "value": "2 bowls, chopsticks & spoons" }
+        {
+          "label": "Size",
+          "value": "Large (34–40 oz deep bowls)"
+        },
+        {
+          "label": "Color",
+          "value": "Matte Black / Dark Glaze"
+        },
+        {
+          "label": "Includes",
+          "value": "2 bowls, chopsticks & spoons"
+        }
       ],
-      "note": "Deep restaurant-style ceramic ramen bowls."
+      "note": "Deep restaurant-style ceramic ramen bowls.",
+      "image": "https://cdn.shopify.com/s/files/1/0559/9667/8234/files/96271_c.jpg?v=1752861232"
     },
     {
       "id": "mack-weldon-pima-tee",
@@ -607,10 +892,17 @@
       "category": "wear",
       "categoryLabel": "Wear & Sleep",
       "specs": [
-        { "label": "Size", "value": "Large (L) (5'11\" / 215 lbs, no chest pocket)" },
-        { "label": "Color", "value": "Black, Charcoal, or True Navy" }
+        {
+          "label": "Size",
+          "value": "Large (L) (5'11\" / 215 lbs, no chest pocket)"
+        },
+        {
+          "label": "Color",
+          "value": "Black, Charcoal, or True Navy"
+        }
       ],
-      "note": "Elevated, tailored pima cotton tee — no chest pocket."
+      "note": "Elevated, tailored pima cotton tee — no chest pocket.",
+      "image": "https://cdn.shopify.com/s/files/1/0078/6825/2273/files/Pima_Crew_Neck_T-Shirt_Steam_M03T25-STM.png?v=1768427222"
     },
     {
       "id": "manta-sleep-original",
@@ -622,10 +914,17 @@
       "category": "wear",
       "categoryLabel": "Wear & Sleep",
       "specs": [
-        { "label": "Model", "value": "Original" },
-        { "label": "Color", "value": "Black, adjustable strap" }
+        {
+          "label": "Model",
+          "value": "Original"
+        },
+        {
+          "label": "Color",
+          "value": "Black, adjustable strap"
+        }
       ],
-      "note": "100% blackout zero-eye-pressure sleep mask."
+      "note": "100% blackout zero-eye-pressure sleep mask.",
+      "image": "https://mantasleep.com/cdn/shop/products/1.5-Mask-Buy-Box-1.png?v=1627037557"
     },
     {
       "id": "arcade-a2-belt",
@@ -637,11 +936,21 @@
       "category": "wear",
       "categoryLabel": "Wear & Sleep",
       "specs": [
-        { "label": "Size", "value": "Standard / One Size (fits up to 40\" waist)" },
-        { "label": "Color", "value": "Black, Charcoal, or Dark Olive" },
-        { "label": "Buckle", "value": "A2 buckle" }
+        {
+          "label": "Size",
+          "value": "Standard / One Size (fits up to 40\" waist)"
+        },
+        {
+          "label": "Color",
+          "value": "Black, Charcoal, or Dark Olive"
+        },
+        {
+          "label": "Buckle",
+          "value": "A2 buckle"
+        }
       ],
-      "note": "Low-profile metal-free stretch everyday belt."
+      "note": "Low-profile metal-free stretch everyday belt.",
+      "image": "https://arcadebelts.com/cdn/shop/collections/Collection-Adventure_geostar_optimized_geostar_optimized.webp?v=1785866712"
     },
     {
       "id": "champion-powerblend-joggers",
@@ -653,10 +962,17 @@
       "category": "wear",
       "categoryLabel": "Wear & Sleep",
       "specs": [
-        { "label": "Size", "value": "Men's Large (L)" },
-        { "label": "Color", "value": "Black or Granite Heather / Charcoal" }
+        {
+          "label": "Size",
+          "value": "Men's Large (L)"
+        },
+        {
+          "label": "Color",
+          "value": "Black or Granite Heather / Charcoal"
+        }
       ],
-      "note": "Comfortable everyday loungewear."
+      "note": "Comfortable everyday loungewear.",
+      "image": "https://www.champion.com/cdn/shop/files/CPM253PA58_S143-FRONT_27e9d9fd-3d85-423e-b971-122c23187427.jpg?v=1770283361&width=1024"
     },
     {
       "id": "darn-tough-socks",
@@ -668,46 +984,126 @@
       "category": "wear",
       "categoryLabel": "Wear & Sleep",
       "specs": [
-        { "label": "Style", "value": "Men's Crew or Micro Crew, Cushion" },
-        { "label": "Color", "value": "Black, Charcoal, or Dark Olive" },
-        { "label": "Size", "value": "Check shoe size (L: 10–12, XL: 12.5–14.5)" }
+        {
+          "label": "Style",
+          "value": "Men's Crew or Micro Crew, Cushion"
+        },
+        {
+          "label": "Color",
+          "value": "Black, Charcoal, or Dark Olive"
+        },
+        {
+          "label": "Size",
+          "value": "Check shoe size (L: 10–12, XL: 12.5–14.5)"
+        }
       ],
-      "note": "Lifetime-guaranteed merino wool socks."
+      "note": "Lifetime-guaranteed merino wool socks.",
+      "image": "https://darntough.com/cdn/shop/collections/men_header1.jpg?v=1663939920"
     }
   ],
   "bigTicket": [
     {
       "title": "1. Hackable Hardware, Compute & Outdoor",
       "items": [
-        { "name": "BMM 101 · Braiins Forge", "url": "https://braiinsforge.com/products/bmm-101", "price": "~$299", "note": "Desktop mini Bitcoin miner / space heater" },
-        { "name": "Dark Series Model 1894™", "url": "https://www.marlinfirearms.com/s/model_70904/", "price": "~$1,519 MSRP", "note": "Marlin lever-action rifle" },
-        { "name": "Flipper Zero", "url": "https://flipper.net/products/flipper-zero", "price": "~$169–$199", "note": "Portable RF/hardware multi-tool" },
-        { "name": "Tenstorrent", "url": "https://tenstorrent.com/", "price": "~$999–$1,399+", "note": "RISC-V / open AI accelerator dev kits (Wormhole / Blackhole)" }
+        {
+          "name": "BMM 101 · Braiins Forge",
+          "url": "https://braiinsforge.com/products/bmm-101",
+          "price": "~$299",
+          "note": "Desktop mini Bitcoin miner / space heater"
+        },
+        {
+          "name": "Dark Series Model 1894™",
+          "url": "https://www.marlinfirearms.com/s/model_70904/",
+          "price": "~$1,519 MSRP",
+          "note": "Marlin lever-action rifle"
+        },
+        {
+          "name": "Flipper Zero",
+          "url": "https://flipper.net/products/flipper-zero",
+          "price": "~$169–$199",
+          "note": "Portable RF/hardware multi-tool"
+        },
+        {
+          "name": "Tenstorrent",
+          "url": "https://tenstorrent.com/",
+          "price": "~$999–$1,399+",
+          "note": "RISC-V / open AI accelerator dev kits (Wormhole / Blackhole)"
+        }
       ]
     },
     {
       "title": "2. Privacy & Tactile Minimalist Phones",
       "items": [
-        { "name": "Brax Global Store", "url": "https://braxtech.net/", "price": "~$379", "note": "De-Googled privacy phone (BraX3)" },
-        { "name": "Clicks Communicator", "url": "https://clicksphone.com/communicator", "price": "~$649", "note": "Physical QWERTY communication companion" },
-        { "name": "MP02 – Minimal Company", "url": "https://minimalcompany.com/pages/mp02", "price": "~$599–$799", "note": "Minimal Phone MP02, E-ink + physical QWERTY (256GB or 512GB)" }
+        {
+          "name": "Brax Global Store",
+          "url": "https://braxtech.net/",
+          "price": "~$379",
+          "note": "De-Googled privacy phone (BraX3)"
+        },
+        {
+          "name": "Clicks Communicator",
+          "url": "https://clicksphone.com/communicator",
+          "price": "~$649",
+          "note": "Physical QWERTY communication companion"
+        },
+        {
+          "name": "MP02 – Minimal Company",
+          "url": "https://minimalcompany.com/pages/mp02",
+          "price": "~$599–$799",
+          "note": "Minimal Phone MP02, E-ink + physical QWERTY (256GB or 512GB)"
+        }
       ]
     },
     {
       "title": "3. Robotics & AI Workstation Hardware",
       "items": [
-        { "name": "Autonomous Lamp", "url": "https://www.autonomous.ai/lamp", "price": "~$499–$1,049", "note": "Open-source companion robot desk lamp" },
-        { "name": "Autonomous Computer Studio", "url": "https://www.autonomous.ai/computer-4?p=3", "price": "Big-ticket", "note": "4-GPU AI Workstation" },
-        { "name": "COREPROII | Hizaya", "url": "https://www.hizaya.com/en", "price": "~€569+", "note": "Aluminum multi-GPU workstation chassis" }
+        {
+          "name": "Autonomous Lamp",
+          "url": "https://www.autonomous.ai/lamp",
+          "price": "~$499–$1,049",
+          "note": "Open-source companion robot desk lamp"
+        },
+        {
+          "name": "Autonomous Computer Studio",
+          "url": "https://www.autonomous.ai/computer-4?p=3",
+          "price": "Big-ticket",
+          "note": "4-GPU AI Workstation"
+        },
+        {
+          "name": "COREPROII | Hizaya",
+          "url": "https://www.hizaya.com/en",
+          "price": "~€569+",
+          "note": "Aluminum multi-GPU workstation chassis"
+        }
       ]
     },
     {
       "title": "4. Open Hardware, NAS & Lifestyle",
       "items": [
-        { "name": "Slate Auto", "url": "https://www.slate.auto/en", "price": "Dream / vehicle", "note": "Customizable modular EV truck/SUV" },
-        { "name": "Openprinter (Crowd Supply)", "url": "https://www.crowdsupply.com/open-tools/openprinter", "price": "Pre-launch / TBD", "note": "Open-source, DRM-free inkjet printer" },
-        { "name": "Bía Sleep Mask", "url": "https://getbia.com/", "price": "~$419–$499", "note": "Neurofeedback smart sleep mask" },
-        { "name": "Rosewill THOR NAS Pro (Black)", "url": "https://www.rosewill.com/rosewill-thor-nas-pro-black/p/9SIA072M7D5304", "price": "~$270", "note": "Full-tower 8-bay hot-swap NAS chassis (Black)" }
+        {
+          "name": "Slate Auto",
+          "url": "https://www.slate.auto/en",
+          "price": "Dream / vehicle",
+          "note": "Customizable modular EV truck/SUV"
+        },
+        {
+          "name": "Openprinter (Crowd Supply)",
+          "url": "https://www.crowdsupply.com/open-tools/openprinter",
+          "price": "Pre-launch / TBD",
+          "note": "Open-source, DRM-free inkjet printer"
+        },
+        {
+          "name": "Bía Sleep Mask",
+          "url": "https://getbia.com/",
+          "price": "~$419–$499",
+          "note": "Neurofeedback smart sleep mask"
+        },
+        {
+          "name": "Rosewill THOR NAS Pro (Black)",
+          "url": "https://www.rosewill.com/rosewill-thor-nas-pro-black/p/9SIA072M7D5304",
+          "price": "~$270",
+          "note": "Full-tower 8-bay hot-swap NAS chassis (Black)"
+        }
       ]
     }
   ]

@@ -112,6 +112,16 @@ function buildGiftCard(item) {
   copyBtn.addEventListener("click", () => copyText(summary, copyBtn, "Copy Spec"));
 
   actions.append(link, copyBtn);
+  const imgUrl = safeUrl(item.image);
+  if (imgUrl !== "#") {
+    const media = el("a", "card-media");
+    Object.assign(media, { href: safeUrl(item.url), target: "_blank", rel: "noopener noreferrer" });
+    const img = el("img", "card-img");
+    Object.assign(img, { src: imgUrl, alt: item.name, loading: "lazy", decoding: "async", referrerPolicy: "no-referrer" });
+    img.addEventListener("error", () => media.remove());
+    media.appendChild(img);
+    card.appendChild(media);
+  }
   card.append(top, el("h3", "card-title", item.name), el("p", "card-note", item.note), box, actions);
   return card;
 }
